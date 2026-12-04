@@ -1,48 +1,318 @@
 public_health_unit,virus,surveillance_period,surveillance_week,start_of_time_period,end_of_time_period,positive_tests,total_tests
+Algoma Public Health,Adenovirus,2026-27,47,2026-11-22,2026-11-28,0,74
+Algoma Public Health,Entero/Rhinovirus,2026-27,47,2026-11-22,2026-11-28,8,74
+Algoma Public Health,Human metapneumovirus,2026-27,47,2026-11-22,2026-11-28,0,74
+Algoma Public Health,Influenza A,2026-27,47,2026-11-22,2026-11-28,4,106
+Algoma Public Health,Influenza B,2026-27,47,2026-11-22,2026-11-28,0,106
+Algoma Public Health,Parainfluenza (all types),2026-27,47,2026-11-22,2026-11-28,0,74
+Algoma Public Health,Respiratory syncytial virus,2026-27,47,2026-11-22,2026-11-28,0,95
+Algoma Public Health,SARS-CoV-2,2026-27,47,2026-11-22,2026-11-28,6,113
+Algoma Public Health,Seasonal human coronavirus,2026-27,47,2026-11-22,2026-11-28,0,74
+Chatham-Kent Public Health,Adenovirus,2026-27,47,2026-11-22,2026-11-28,0,9
+Chatham-Kent Public Health,Entero/Rhinovirus,2026-27,47,2026-11-22,2026-11-28,3,9
+Chatham-Kent Public Health,Human metapneumovirus,2026-27,47,2026-11-22,2026-11-28,0,9
+Chatham-Kent Public Health,Influenza A,2026-27,47,2026-11-22,2026-11-28,4,40
+Chatham-Kent Public Health,Influenza B,2026-27,47,2026-11-22,2026-11-28,1,40
+Chatham-Kent Public Health,Parainfluenza (all types),2026-27,47,2026-11-22,2026-11-28,1,9
+Chatham-Kent Public Health,Respiratory syncytial virus,2026-27,47,2026-11-22,2026-11-28,0,40
+Chatham-Kent Public Health,SARS-CoV-2,2026-27,47,2026-11-22,2026-11-28,3,40
+Chatham-Kent Public Health,Seasonal human coronavirus,2026-27,47,2026-11-22,2026-11-28,0,9
+City of Hamilton Public Health Services,Adenovirus,2026-27,47,2026-11-22,2026-11-28,1,505
+City of Hamilton Public Health Services,Entero/Rhinovirus,2026-27,47,2026-11-22,2026-11-28,21,505
+City of Hamilton Public Health Services,Human metapneumovirus,2026-27,47,2026-11-22,2026-11-28,9,503
+City of Hamilton Public Health Services,Influenza A,2026-27,47,2026-11-22,2026-11-28,21,527
+City of Hamilton Public Health Services,Influenza B,2026-27,47,2026-11-22,2026-11-28,0,527
+City of Hamilton Public Health Services,Parainfluenza (all types),2026-27,47,2026-11-22,2026-11-28,4,505
+City of Hamilton Public Health Services,Respiratory syncytial virus,2026-27,47,2026-11-22,2026-11-28,0,527
+City of Hamilton Public Health Services,SARS-CoV-2,2026-27,47,2026-11-22,2026-11-28,33,535
+City of Hamilton Public Health Services,Seasonal human coronavirus,2026-27,47,2026-11-22,2026-11-28,5,502
+Durham Region Health Department,Adenovirus,2026-27,47,2026-11-22,2026-11-28,1,78
+Durham Region Health Department,Entero/Rhinovirus,2026-27,47,2026-11-22,2026-11-28,12,86
+Durham Region Health Department,Human metapneumovirus,2026-27,47,2026-11-22,2026-11-28,0,86
+Durham Region Health Department,Influenza A,2026-27,47,2026-11-22,2026-11-28,55,390
+Durham Region Health Department,Influenza B,2026-27,47,2026-11-22,2026-11-28,0,390
+Durham Region Health Department,Parainfluenza (all types),2026-27,47,2026-11-22,2026-11-28,3,86
+Durham Region Health Department,Respiratory syncytial virus,2026-27,47,2026-11-22,2026-11-28,6,387
+Durham Region Health Department,SARS-CoV-2,2026-27,47,2026-11-22,2026-11-28,12,387
+Durham Region Health Department,Seasonal human coronavirus,2026-27,47,2026-11-22,2026-11-28,0,86
+Eastern Ontario Health Unit,Adenovirus,2026-27,47,2026-11-22,2026-11-28,1,24
+Eastern Ontario Health Unit,Entero/Rhinovirus,2026-27,47,2026-11-22,2026-11-28,7,24
+Eastern Ontario Health Unit,Human metapneumovirus,2026-27,47,2026-11-22,2026-11-28,0,24
+Eastern Ontario Health Unit,Influenza A,2026-27,47,2026-11-22,2026-11-28,19,216
+Eastern Ontario Health Unit,Influenza B,2026-27,47,2026-11-22,2026-11-28,0,216
+Eastern Ontario Health Unit,Parainfluenza (all types),2026-27,47,2026-11-22,2026-11-28,0,24
+Eastern Ontario Health Unit,Respiratory syncytial virus,2026-27,47,2026-11-22,2026-11-28,1,216
+Eastern Ontario Health Unit,SARS-CoV-2,2026-27,47,2026-11-22,2026-11-28,22,218
+Eastern Ontario Health Unit,Seasonal human coronavirus,2026-27,47,2026-11-22,2026-11-28,0,24
+Grand Erie Public Health,Adenovirus,2026-27,47,2026-11-22,2026-11-28,3,179
+Grand Erie Public Health,Entero/Rhinovirus,2026-27,47,2026-11-22,2026-11-28,11,179
+Grand Erie Public Health,Human metapneumovirus,2026-27,47,2026-11-22,2026-11-28,2,78
+Grand Erie Public Health,Influenza A,2026-27,47,2026-11-22,2026-11-28,7,197
+Grand Erie Public Health,Influenza B,2026-27,47,2026-11-22,2026-11-28,0,197
+Grand Erie Public Health,Parainfluenza (all types),2026-27,47,2026-11-22,2026-11-28,5,179
+Grand Erie Public Health,Respiratory syncytial virus,2026-27,47,2026-11-22,2026-11-28,2,197
+Grand Erie Public Health,SARS-CoV-2,2026-27,47,2026-11-22,2026-11-28,18,200
+Grand Erie Public Health,Seasonal human coronavirus,2026-27,47,2026-11-22,2026-11-28,1,77
+Grey Bruce Public Health,Adenovirus,2026-27,47,2026-11-22,2026-11-28,0,17
+Grey Bruce Public Health,Entero/Rhinovirus,2026-27,47,2026-11-22,2026-11-28,2,17
+Grey Bruce Public Health,Human metapneumovirus,2026-27,47,2026-11-22,2026-11-28,0,17
+Grey Bruce Public Health,Influenza A,2026-27,47,2026-11-22,2026-11-28,9,107
+Grey Bruce Public Health,Influenza B,2026-27,47,2026-11-22,2026-11-28,0,107
+Grey Bruce Public Health,Parainfluenza (all types),2026-27,47,2026-11-22,2026-11-28,1,17
+Grey Bruce Public Health,Respiratory syncytial virus,2026-27,47,2026-11-22,2026-11-28,0,107
+Grey Bruce Public Health,SARS-CoV-2,2026-27,47,2026-11-22,2026-11-28,4,107
+Grey Bruce Public Health,Seasonal human coronavirus,2026-27,47,2026-11-22,2026-11-28,1,16
+Halton Region Public Health,Adenovirus,2026-27,47,2026-11-22,2026-11-28,2,130
+Halton Region Public Health,Entero/Rhinovirus,2026-27,47,2026-11-22,2026-11-28,11,131
+Halton Region Public Health,Human metapneumovirus,2026-27,47,2026-11-22,2026-11-28,1,131
+Halton Region Public Health,Influenza A,2026-27,47,2026-11-22,2026-11-28,41,287
+Halton Region Public Health,Influenza B,2026-27,47,2026-11-22,2026-11-28,1,285
+Halton Region Public Health,Parainfluenza (all types),2026-27,47,2026-11-22,2026-11-28,5,131
+Halton Region Public Health,Respiratory syncytial virus,2026-27,47,2026-11-22,2026-11-28,4,286
+Halton Region Public Health,SARS-CoV-2,2026-27,47,2026-11-22,2026-11-28,15,286
+Halton Region Public Health,Seasonal human coronavirus,2026-27,47,2026-11-22,2026-11-28,1,130
+Huron Perth Public Health,Adenovirus,2026-27,47,2026-11-22,2026-11-28,0,11
+Huron Perth Public Health,Entero/Rhinovirus,2026-27,47,2026-11-22,2026-11-28,2,11
+Huron Perth Public Health,Human metapneumovirus,2026-27,47,2026-11-22,2026-11-28,0,11
+Huron Perth Public Health,Influenza A,2026-27,47,2026-11-22,2026-11-28,4,64
+Huron Perth Public Health,Influenza B,2026-27,47,2026-11-22,2026-11-28,0,63
+Huron Perth Public Health,Parainfluenza (all types),2026-27,47,2026-11-22,2026-11-28,1,11
+Huron Perth Public Health,Respiratory syncytial virus,2026-27,47,2026-11-22,2026-11-28,0,61
+Huron Perth Public Health,SARS-CoV-2,2026-27,47,2026-11-22,2026-11-28,2,62
+Huron Perth Public Health,Seasonal human coronavirus,2026-27,47,2026-11-22,2026-11-28,2,10
+Lakelands Public Health,Adenovirus,2026-27,47,2026-11-22,2026-11-28,0,22
+Lakelands Public Health,Entero/Rhinovirus,2026-27,47,2026-11-22,2026-11-28,32,289
+Lakelands Public Health,Human metapneumovirus,2026-27,47,2026-11-22,2026-11-28,2,289
+Lakelands Public Health,Influenza A,2026-27,47,2026-11-22,2026-11-28,24,354
+Lakelands Public Health,Influenza B,2026-27,47,2026-11-22,2026-11-28,0,354
+Lakelands Public Health,Parainfluenza (all types),2026-27,47,2026-11-22,2026-11-28,0,289
+Lakelands Public Health,Respiratory syncytial virus,2026-27,47,2026-11-22,2026-11-28,0,353
+Lakelands Public Health,SARS-CoV-2,2026-27,47,2026-11-22,2026-11-28,13,353
+Lakelands Public Health,Seasonal human coronavirus,2026-27,47,2026-11-22,2026-11-28,2,288
+Lambton Public Health,Adenovirus,2026-27,47,2026-11-22,2026-11-28,0,8
+Lambton Public Health,Entero/Rhinovirus,2026-27,47,2026-11-22,2026-11-28,0,8
+Lambton Public Health,Human metapneumovirus,2026-27,47,2026-11-22,2026-11-28,0,8
+Lambton Public Health,Influenza A,2026-27,47,2026-11-22,2026-11-28,6,36
+Lambton Public Health,Influenza B,2026-27,47,2026-11-22,2026-11-28,1,36
+Lambton Public Health,Parainfluenza (all types),2026-27,47,2026-11-22,2026-11-28,0,8
+Lambton Public Health,Respiratory syncytial virus,2026-27,47,2026-11-22,2026-11-28,0,36
+Lambton Public Health,SARS-CoV-2,2026-27,47,2026-11-22,2026-11-28,0,36
+Lambton Public Health,Seasonal human coronavirus,2026-27,47,2026-11-22,2026-11-28,0,7
+Middlesex-London Health Unit,Adenovirus,2026-27,47,2026-11-22,2026-11-28,4,71
+Middlesex-London Health Unit,Entero/Rhinovirus,2026-27,47,2026-11-22,2026-11-28,8,71
+Middlesex-London Health Unit,Human metapneumovirus,2026-27,47,2026-11-22,2026-11-28,5,71
+Middlesex-London Health Unit,Influenza A,2026-27,47,2026-11-22,2026-11-28,48,372
+Middlesex-London Health Unit,Influenza B,2026-27,47,2026-11-22,2026-11-28,0,368
+Middlesex-London Health Unit,Parainfluenza (all types),2026-27,47,2026-11-22,2026-11-28,3,71
+Middlesex-London Health Unit,Respiratory syncytial virus,2026-27,47,2026-11-22,2026-11-28,4,367
+Middlesex-London Health Unit,SARS-CoV-2,2026-27,47,2026-11-22,2026-11-28,18,369
+Middlesex-London Health Unit,Seasonal human coronavirus,2026-27,47,2026-11-22,2026-11-28,1,66
+Niagara Region Public Health,Adenovirus,2026-27,47,2026-11-22,2026-11-28,5,380
+Niagara Region Public Health,Entero/Rhinovirus,2026-27,47,2026-11-22,2026-11-28,43,380
+Niagara Region Public Health,Human metapneumovirus,2026-27,47,2026-11-22,2026-11-28,4,380
+Niagara Region Public Health,Influenza A,2026-27,47,2026-11-22,2026-11-28,27,403
+Niagara Region Public Health,Influenza B,2026-27,47,2026-11-22,2026-11-28,0,403
+Niagara Region Public Health,Parainfluenza (all types),2026-27,47,2026-11-22,2026-11-28,0,380
+Niagara Region Public Health,Respiratory syncytial virus,2026-27,47,2026-11-22,2026-11-28,5,402
+Niagara Region Public Health,SARS-CoV-2,2026-27,47,2026-11-22,2026-11-28,18,406
+Niagara Region Public Health,Seasonal human coronavirus,2026-27,47,2026-11-22,2026-11-28,3,79
+North Bay Parry Sound District Health Unit,Adenovirus,2026-27,47,2026-11-22,2026-11-28,0,120
+North Bay Parry Sound District Health Unit,Entero/Rhinovirus,2026-27,47,2026-11-22,2026-11-28,13,121
+North Bay Parry Sound District Health Unit,Human metapneumovirus,2026-27,47,2026-11-22,2026-11-28,0,121
+North Bay Parry Sound District Health Unit,Influenza A,2026-27,47,2026-11-22,2026-11-28,5,150
+North Bay Parry Sound District Health Unit,Influenza B,2026-27,47,2026-11-22,2026-11-28,0,150
+North Bay Parry Sound District Health Unit,Parainfluenza (all types),2026-27,47,2026-11-22,2026-11-28,6,121
+North Bay Parry Sound District Health Unit,Respiratory syncytial virus,2026-27,47,2026-11-22,2026-11-28,0,145
+North Bay Parry Sound District Health Unit,SARS-CoV-2,2026-27,47,2026-11-22,2026-11-28,7,121
+North Bay Parry Sound District Health Unit,Seasonal human coronavirus,2026-27,47,2026-11-22,2026-11-28,2,121
+Northeastern Public Health,Adenovirus,2026-27,47,2026-11-22,2026-11-28,0,13
+Northeastern Public Health,Entero/Rhinovirus,2026-27,47,2026-11-22,2026-11-28,1,14
+Northeastern Public Health,Human metapneumovirus,2026-27,47,2026-11-22,2026-11-28,0,14
+Northeastern Public Health,Influenza A,2026-27,47,2026-11-22,2026-11-28,22,77
+Northeastern Public Health,Influenza B,2026-27,47,2026-11-22,2026-11-28,0,77
+Northeastern Public Health,Parainfluenza (all types),2026-27,47,2026-11-22,2026-11-28,0,14
+Northeastern Public Health,Respiratory syncytial virus,2026-27,47,2026-11-22,2026-11-28,0,77
+Northeastern Public Health,SARS-CoV-2,2026-27,47,2026-11-22,2026-11-28,0,122
+Northeastern Public Health,Seasonal human coronavirus,2026-27,47,2026-11-22,2026-11-28,0,13
+Northwestern Health Unit,Adenovirus,2026-27,47,2026-11-22,2026-11-28,0,3
+Northwestern Health Unit,Entero/Rhinovirus,2026-27,47,2026-11-22,2026-11-28,1,3
+Northwestern Health Unit,Human metapneumovirus,2026-27,47,2026-11-22,2026-11-28,0,3
+Northwestern Health Unit,Influenza A,2026-27,47,2026-11-22,2026-11-28,2,66
+Northwestern Health Unit,Influenza B,2026-27,47,2026-11-22,2026-11-28,0,66
+Northwestern Health Unit,Parainfluenza (all types),2026-27,47,2026-11-22,2026-11-28,0,3
+Northwestern Health Unit,Respiratory syncytial virus,2026-27,47,2026-11-22,2026-11-28,1,66
+Northwestern Health Unit,SARS-CoV-2,2026-27,47,2026-11-22,2026-11-28,18,66
+Northwestern Health Unit,Seasonal human coronavirus,2026-27,47,2026-11-22,2026-11-28,1,3
+Ontario,Adenovirus,2026-27,47,2026-11-22,2026-11-28,59,4117
+Ontario,Entero/Rhinovirus,2026-27,47,2026-11-22,2026-11-28,441,4706
+Ontario,Human metapneumovirus,2026-27,47,2026-11-22,2026-11-28,43,4622
+Ontario,Influenza A,2026-27,47,2026-11-22,2026-11-28,1014,10292
+Ontario,Influenza B,2026-27,47,2026-11-22,2026-11-28,17,10207
+Ontario,Parainfluenza (all types),2026-27,47,2026-11-22,2026-11-28,102,4750
+Ontario,Respiratory syncytial virus,2026-27,47,2026-11-22,2026-11-28,115,10090
+Ontario,SARS-CoV-2,2026-27,47,2026-11-22,2026-11-28,512,10135
+Ontario,Seasonal human coronavirus,2026-27,47,2026-11-22,2026-11-28,60,4094
+Ottawa Public Health,Adenovirus,2026-27,47,2026-11-22,2026-11-28,21,184
+Ottawa Public Health,Entero/Rhinovirus,2026-27,47,2026-11-22,2026-11-28,43,184
+Ottawa Public Health,Human metapneumovirus,2026-27,47,2026-11-22,2026-11-28,0,185
+Ottawa Public Health,Influenza A,2026-27,47,2026-11-22,2026-11-28,73,714
+Ottawa Public Health,Influenza B,2026-27,47,2026-11-22,2026-11-28,1,714
+Ottawa Public Health,Parainfluenza (all types),2026-27,47,2026-11-22,2026-11-28,11,185
+Ottawa Public Health,Respiratory syncytial virus,2026-27,47,2026-11-22,2026-11-28,12,713
+Ottawa Public Health,SARS-CoV-2,2026-27,47,2026-11-22,2026-11-28,61,718
+Ottawa Public Health,Seasonal human coronavirus,2026-27,47,2026-11-22,2026-11-28,2,184
+Peel Public Health,Adenovirus,2026-27,47,2026-11-22,2026-11-28,4,342
+Peel Public Health,Entero/Rhinovirus,2026-27,47,2026-11-22,2026-11-28,26,346
+Peel Public Health,Human metapneumovirus,2026-27,47,2026-11-22,2026-11-28,2,340
+Peel Public Health,Influenza A,2026-27,47,2026-11-22,2026-11-28,96,990
+Peel Public Health,Influenza B,2026-27,47,2026-11-22,2026-11-28,2,989
+Peel Public Health,Parainfluenza (all types),2026-27,47,2026-11-22,2026-11-28,12,340
+Peel Public Health,Respiratory syncytial virus,2026-27,47,2026-11-22,2026-11-28,29,973
+Peel Public Health,SARS-CoV-2,2026-27,47,2026-11-22,2026-11-28,40,968
+Peel Public Health,Seasonal human coronavirus,2026-27,47,2026-11-22,2026-11-28,5,339
+Public Health Sudbury & Districts,Adenovirus,2026-27,47,2026-11-22,2026-11-28,1,98
+Public Health Sudbury & Districts,Entero/Rhinovirus,2026-27,47,2026-11-22,2026-11-28,11,99
+Public Health Sudbury & Districts,Human metapneumovirus,2026-27,47,2026-11-22,2026-11-28,0,99
+Public Health Sudbury & Districts,Influenza A,2026-27,47,2026-11-22,2026-11-28,10,144
+Public Health Sudbury & Districts,Influenza B,2026-27,47,2026-11-22,2026-11-28,0,144
+Public Health Sudbury & Districts,Parainfluenza (all types),2026-27,47,2026-11-22,2026-11-28,0,99
+Public Health Sudbury & Districts,Respiratory syncytial virus,2026-27,47,2026-11-22,2026-11-28,0,144
+Public Health Sudbury & Districts,SARS-CoV-2,2026-27,47,2026-11-22,2026-11-28,6,145
+Public Health Sudbury & Districts,Seasonal human coronavirus,2026-27,47,2026-11-22,2026-11-28,0,99
+Region of Waterloo Public Health and Paramedic Services,Adenovirus,2026-27,47,2026-11-22,2026-11-28,2,250
+Region of Waterloo Public Health and Paramedic Services,Entero/Rhinovirus,2026-27,47,2026-11-22,2026-11-28,28,250
+Region of Waterloo Public Health and Paramedic Services,Human metapneumovirus,2026-27,47,2026-11-22,2026-11-28,0,248
+Region of Waterloo Public Health and Paramedic Services,Influenza A,2026-27,47,2026-11-22,2026-11-28,45,282
+Region of Waterloo Public Health and Paramedic Services,Influenza B,2026-27,47,2026-11-22,2026-11-28,0,279
+Region of Waterloo Public Health and Paramedic Services,Parainfluenza (all types),2026-27,47,2026-11-22,2026-11-28,2,250
+Region of Waterloo Public Health and Paramedic Services,Respiratory syncytial virus,2026-27,47,2026-11-22,2026-11-28,3,274
+Region of Waterloo Public Health and Paramedic Services,SARS-CoV-2,2026-27,47,2026-11-22,2026-11-28,5,276
+Region of Waterloo Public Health and Paramedic Services,Seasonal human coronavirus,2026-27,47,2026-11-22,2026-11-28,3,37
+Renfrew County and District Health Unit,Adenovirus,2026-27,47,2026-11-22,2026-11-28,0,7
+Renfrew County and District Health Unit,Entero/Rhinovirus,2026-27,47,2026-11-22,2026-11-28,0,9
+Renfrew County and District Health Unit,Human metapneumovirus,2026-27,47,2026-11-22,2026-11-28,0,9
+Renfrew County and District Health Unit,Influenza A,2026-27,47,2026-11-22,2026-11-28,2,110
+Renfrew County and District Health Unit,Influenza B,2026-27,47,2026-11-22,2026-11-28,0,110
+Renfrew County and District Health Unit,Parainfluenza (all types),2026-27,47,2026-11-22,2026-11-28,1,9
+Renfrew County and District Health Unit,Respiratory syncytial virus,2026-27,47,2026-11-22,2026-11-28,0,110
+Renfrew County and District Health Unit,SARS-CoV-2,2026-27,47,2026-11-22,2026-11-28,8,116
+Renfrew County and District Health Unit,Seasonal human coronavirus,2026-27,47,2026-11-22,2026-11-28,0,9
+Simcoe Muskoka District Health Unit,Adenovirus,2026-27,47,2026-11-22,2026-11-28,0,73
+Simcoe Muskoka District Health Unit,Entero/Rhinovirus,2026-27,47,2026-11-22,2026-11-28,0,75
+Simcoe Muskoka District Health Unit,Human metapneumovirus,2026-27,47,2026-11-22,2026-11-28,0,75
+Simcoe Muskoka District Health Unit,Influenza A,2026-27,47,2026-11-22,2026-11-28,45,468
+Simcoe Muskoka District Health Unit,Influenza B,2026-27,47,2026-11-22,2026-11-28,1,468
+Simcoe Muskoka District Health Unit,Parainfluenza (all types),2026-27,47,2026-11-22,2026-11-28,1,75
+Simcoe Muskoka District Health Unit,Respiratory syncytial virus,2026-27,47,2026-11-22,2026-11-28,4,449
+Simcoe Muskoka District Health Unit,SARS-CoV-2,2026-27,47,2026-11-22,2026-11-28,25,480
+Simcoe Muskoka District Health Unit,Seasonal human coronavirus,2026-27,47,2026-11-22,2026-11-28,9,75
+South East Public Health,Adenovirus,2026-27,47,2026-11-22,2026-11-28,0,34
+South East Public Health,Entero/Rhinovirus,2026-27,47,2026-11-22,2026-11-28,35,373
+South East Public Health,Human metapneumovirus,2026-27,47,2026-11-22,2026-11-28,4,373
+South East Public Health,Influenza A,2026-27,47,2026-11-22,2026-11-28,35,552
+South East Public Health,Influenza B,2026-27,47,2026-11-22,2026-11-28,0,553
+South East Public Health,Parainfluenza (all types),2026-27,47,2026-11-22,2026-11-28,11,373
+South East Public Health,Respiratory syncytial virus,2026-27,47,2026-11-22,2026-11-28,3,553
+South East Public Health,SARS-CoV-2,2026-27,47,2026-11-22,2026-11-28,24,555
+South East Public Health,Seasonal human coronavirus,2026-27,47,2026-11-22,2026-11-28,3,373
+Southwestern Public Health,Adenovirus,2026-27,47,2026-11-22,2026-11-28,0,25
+Southwestern Public Health,Entero/Rhinovirus,2026-27,47,2026-11-22,2026-11-28,4,25
+Southwestern Public Health,Human metapneumovirus,2026-27,47,2026-11-22,2026-11-28,0,25
+Southwestern Public Health,Influenza A,2026-27,47,2026-11-22,2026-11-28,13,95
+Southwestern Public Health,Influenza B,2026-27,47,2026-11-22,2026-11-28,2,95
+Southwestern Public Health,Parainfluenza (all types),2026-27,47,2026-11-22,2026-11-28,3,25
+Southwestern Public Health,Respiratory syncytial virus,2026-27,47,2026-11-22,2026-11-28,0,95
+Southwestern Public Health,SARS-CoV-2,2026-27,47,2026-11-22,2026-11-28,6,95
+Southwestern Public Health,Seasonal human coronavirus,2026-27,47,2026-11-22,2026-11-28,0,24
+Thunder Bay District Health Unit,Adenovirus,2026-27,47,2026-11-22,2026-11-28,3,34
+Thunder Bay District Health Unit,Entero/Rhinovirus,2026-27,47,2026-11-22,2026-11-28,5,34
+Thunder Bay District Health Unit,Human metapneumovirus,2026-27,47,2026-11-22,2026-11-28,0,34
+Thunder Bay District Health Unit,Influenza A,2026-27,47,2026-11-22,2026-11-28,1,119
+Thunder Bay District Health Unit,Influenza B,2026-27,47,2026-11-22,2026-11-28,0,119
+Thunder Bay District Health Unit,Parainfluenza (all types),2026-27,47,2026-11-22,2026-11-28,1,34
+Thunder Bay District Health Unit,Respiratory syncytial virus,2026-27,47,2026-11-22,2026-11-28,0,119
+Thunder Bay District Health Unit,SARS-CoV-2,2026-27,47,2026-11-22,2026-11-28,11,119
+Thunder Bay District Health Unit,Seasonal human coronavirus,2026-27,47,2026-11-22,2026-11-28,1,34
+Toronto Public Health,Adenovirus,2026-27,47,2026-11-22,2026-11-28,8,1162
+Toronto Public Health,Entero/Rhinovirus,2026-27,47,2026-11-22,2026-11-28,91,1131
+Toronto Public Health,Human metapneumovirus,2026-27,47,2026-11-22,2026-11-28,9,1148
+Toronto Public Health,Influenza A,2026-27,47,2026-11-22,2026-11-28,256,2401
+Toronto Public Health,Influenza B,2026-27,47,2026-11-22,2026-11-28,6,2343
+Toronto Public Health,Parainfluenza (all types),2026-27,47,2026-11-22,2026-11-28,23,1172
+Toronto Public Health,Respiratory syncytial virus,2026-27,47,2026-11-22,2026-11-28,22,2292
+Toronto Public Health,SARS-CoV-2,2026-27,47,2026-11-22,2026-11-28,96,2239
+Toronto Public Health,Seasonal human coronavirus,2026-27,47,2026-11-22,2026-11-28,14,1165
+Wellington-Dufferin-Guelph Public Health,Adenovirus,2026-27,47,2026-11-22,2026-11-28,1,33
+Wellington-Dufferin-Guelph Public Health,Entero/Rhinovirus,2026-27,47,2026-11-22,2026-11-28,4,33
+Wellington-Dufferin-Guelph Public Health,Human metapneumovirus,2026-27,47,2026-11-22,2026-11-28,1,33
+Wellington-Dufferin-Guelph Public Health,Influenza A,2026-27,47,2026-11-22,2026-11-28,17,223
+Wellington-Dufferin-Guelph Public Health,Influenza B,2026-27,47,2026-11-22,2026-11-28,0,222
+Wellington-Dufferin-Guelph Public Health,Parainfluenza (all types),2026-27,47,2026-11-22,2026-11-28,0,33
+Wellington-Dufferin-Guelph Public Health,Respiratory syncytial virus,2026-27,47,2026-11-22,2026-11-28,6,222
+Wellington-Dufferin-Guelph Public Health,SARS-CoV-2,2026-27,47,2026-11-22,2026-11-28,10,223
+Wellington-Dufferin-Guelph Public Health,Seasonal human coronavirus,2026-27,47,2026-11-22,2026-11-28,1,23
+Windsor-Essex County Health Unit,Adenovirus,2026-27,47,2026-11-22,2026-11-28,0,18
+Windsor-Essex County Health Unit,Entero/Rhinovirus,2026-27,47,2026-11-22,2026-11-28,5,18
+Windsor-Essex County Health Unit,Human metapneumovirus,2026-27,47,2026-11-22,2026-11-28,0,19
+Windsor-Essex County Health Unit,Influenza A,2026-27,47,2026-11-22,2026-11-28,28,174
+Windsor-Essex County Health Unit,Influenza B,2026-27,47,2026-11-22,2026-11-28,1,168
+Windsor-Essex County Health Unit,Parainfluenza (all types),2026-27,47,2026-11-22,2026-11-28,2,18
+Windsor-Essex County Health Unit,Respiratory syncytial virus,2026-27,47,2026-11-22,2026-11-28,1,170
+Windsor-Essex County Health Unit,SARS-CoV-2,2026-27,47,2026-11-22,2026-11-28,5,171
+Windsor-Essex County Health Unit,Seasonal human coronavirus,2026-27,47,2026-11-22,2026-11-28,2,17
+York Region Public Health,Adenovirus,2026-27,47,2026-11-22,2026-11-28,2,213
+York Region Public Health,Entero/Rhinovirus,2026-27,47,2026-11-22,2026-11-28,14,207
+York Region Public Health,Human metapneumovirus,2026-27,47,2026-11-22,2026-11-28,4,215
+York Region Public Health,Influenza A,2026-27,47,2026-11-22,2026-11-28,95,628
+York Region Public Health,Influenza B,2026-27,47,2026-11-22,2026-11-28,1,618
+York Region Public Health,Parainfluenza (all types),2026-27,47,2026-11-22,2026-11-28,6,215
+York Region Public Health,Respiratory syncytial virus,2026-27,47,2026-11-22,2026-11-28,12,614
+York Region Public Health,SARS-CoV-2,2026-27,47,2026-11-22,2026-11-28,26,609
+York Region Public Health,Seasonal human coronavirus,2026-27,47,2026-11-22,2026-11-28,1,210
 Algoma Public Health,Adenovirus,2026-27,46,2026-11-15,2026-11-21,1,72
 Algoma Public Health,Entero/Rhinovirus,2026-27,46,2026-11-15,2026-11-21,14,73
 Algoma Public Health,Human metapneumovirus,2026-27,46,2026-11-15,2026-11-21,0,73
-Algoma Public Health,Influenza A,2026-27,46,2026-11-15,2026-11-21,1,103
-Algoma Public Health,Influenza B,2026-27,46,2026-11-15,2026-11-21,0,103
+Algoma Public Health,Influenza A,2026-27,46,2026-11-15,2026-11-21,2,107
+Algoma Public Health,Influenza B,2026-27,46,2026-11-15,2026-11-21,0,107
 Algoma Public Health,Parainfluenza (all types),2026-27,46,2026-11-15,2026-11-21,0,73
 Algoma Public Health,Respiratory syncytial virus,2026-27,46,2026-11-15,2026-11-21,0,89
-Algoma Public Health,SARS-CoV-2,2026-27,46,2026-11-15,2026-11-21,3,111
+Algoma Public Health,SARS-CoV-2,2026-27,46,2026-11-15,2026-11-21,3,115
 Algoma Public Health,Seasonal human coronavirus,2026-27,46,2026-11-15,2026-11-21,0,73
-Chatham-Kent Public Health,Adenovirus,2026-27,46,2026-11-15,2026-11-21,0,14
-Chatham-Kent Public Health,Entero/Rhinovirus,2026-27,46,2026-11-15,2026-11-21,3,14
-Chatham-Kent Public Health,Human metapneumovirus,2026-27,46,2026-11-15,2026-11-21,0,14
-Chatham-Kent Public Health,Influenza A,2026-27,46,2026-11-15,2026-11-21,7,44
-Chatham-Kent Public Health,Influenza B,2026-27,46,2026-11-15,2026-11-21,0,44
-Chatham-Kent Public Health,Parainfluenza (all types),2026-27,46,2026-11-15,2026-11-21,0,14
-Chatham-Kent Public Health,Respiratory syncytial virus,2026-27,46,2026-11-15,2026-11-21,0,44
-Chatham-Kent Public Health,SARS-CoV-2,2026-27,46,2026-11-15,2026-11-21,2,44
-Chatham-Kent Public Health,Seasonal human coronavirus,2026-27,46,2026-11-15,2026-11-21,0,12
-City of Hamilton Public Health Services,Adenovirus,2026-27,46,2026-11-15,2026-11-21,0,534
-City of Hamilton Public Health Services,Entero/Rhinovirus,2026-27,46,2026-11-15,2026-11-21,35,534
-City of Hamilton Public Health Services,Human metapneumovirus,2026-27,46,2026-11-15,2026-11-21,4,534
-City of Hamilton Public Health Services,Influenza A,2026-27,46,2026-11-15,2026-11-21,25,561
-City of Hamilton Public Health Services,Influenza B,2026-27,46,2026-11-15,2026-11-21,2,561
-City of Hamilton Public Health Services,Parainfluenza (all types),2026-27,46,2026-11-15,2026-11-21,2,534
-City of Hamilton Public Health Services,Respiratory syncytial virus,2026-27,46,2026-11-15,2026-11-21,0,561
-City of Hamilton Public Health Services,SARS-CoV-2,2026-27,46,2026-11-15,2026-11-21,12,566
-City of Hamilton Public Health Services,Seasonal human coronavirus,2026-27,46,2026-11-15,2026-11-21,0,532
-Durham Region Health Department,Adenovirus,2026-27,46,2026-11-15,2026-11-21,1,97
-Durham Region Health Department,Entero/Rhinovirus,2026-27,46,2026-11-15,2026-11-21,18,104
-Durham Region Health Department,Human metapneumovirus,2026-27,46,2026-11-15,2026-11-21,1,105
-Durham Region Health Department,Influenza A,2026-27,46,2026-11-15,2026-11-21,41,403
-Durham Region Health Department,Influenza B,2026-27,46,2026-11-15,2026-11-21,1,400
-Durham Region Health Department,Parainfluenza (all types),2026-27,46,2026-11-15,2026-11-21,2,107
-Durham Region Health Department,Respiratory syncytial virus,2026-27,46,2026-11-15,2026-11-21,1,398
-Durham Region Health Department,SARS-CoV-2,2026-27,46,2026-11-15,2026-11-21,12,398
-Durham Region Health Department,Seasonal human coronavirus,2026-27,46,2026-11-15,2026-11-21,3,106
+Chatham-Kent Public Health,Adenovirus,2026-27,46,2026-11-15,2026-11-21,0,15
+Chatham-Kent Public Health,Entero/Rhinovirus,2026-27,46,2026-11-15,2026-11-21,3,15
+Chatham-Kent Public Health,Human metapneumovirus,2026-27,46,2026-11-15,2026-11-21,0,15
+Chatham-Kent Public Health,Influenza A,2026-27,46,2026-11-15,2026-11-21,7,50
+Chatham-Kent Public Health,Influenza B,2026-27,46,2026-11-15,2026-11-21,0,50
+Chatham-Kent Public Health,Parainfluenza (all types),2026-27,46,2026-11-15,2026-11-21,0,15
+Chatham-Kent Public Health,Respiratory syncytial virus,2026-27,46,2026-11-15,2026-11-21,0,50
+Chatham-Kent Public Health,SARS-CoV-2,2026-27,46,2026-11-15,2026-11-21,2,50
+Chatham-Kent Public Health,Seasonal human coronavirus,2026-27,46,2026-11-15,2026-11-21,0,13
+City of Hamilton Public Health Services,Adenovirus,2026-27,46,2026-11-15,2026-11-21,0,535
+City of Hamilton Public Health Services,Entero/Rhinovirus,2026-27,46,2026-11-15,2026-11-21,35,535
+City of Hamilton Public Health Services,Human metapneumovirus,2026-27,46,2026-11-15,2026-11-21,4,535
+City of Hamilton Public Health Services,Influenza A,2026-27,46,2026-11-15,2026-11-21,25,566
+City of Hamilton Public Health Services,Influenza B,2026-27,46,2026-11-15,2026-11-21,2,566
+City of Hamilton Public Health Services,Parainfluenza (all types),2026-27,46,2026-11-15,2026-11-21,2,535
+City of Hamilton Public Health Services,Respiratory syncytial virus,2026-27,46,2026-11-15,2026-11-21,0,566
+City of Hamilton Public Health Services,SARS-CoV-2,2026-27,46,2026-11-15,2026-11-21,13,571
+City of Hamilton Public Health Services,Seasonal human coronavirus,2026-27,46,2026-11-15,2026-11-21,0,533
+Durham Region Health Department,Adenovirus,2026-27,46,2026-11-15,2026-11-21,1,104
+Durham Region Health Department,Entero/Rhinovirus,2026-27,46,2026-11-15,2026-11-21,19,111
+Durham Region Health Department,Human metapneumovirus,2026-27,46,2026-11-15,2026-11-21,1,112
+Durham Region Health Department,Influenza A,2026-27,46,2026-11-15,2026-11-21,49,418
+Durham Region Health Department,Influenza B,2026-27,46,2026-11-15,2026-11-21,1,411
+Durham Region Health Department,Parainfluenza (all types),2026-27,46,2026-11-15,2026-11-21,2,114
+Durham Region Health Department,Respiratory syncytial virus,2026-27,46,2026-11-15,2026-11-21,1,409
+Durham Region Health Department,SARS-CoV-2,2026-27,46,2026-11-15,2026-11-21,12,409
+Durham Region Health Department,Seasonal human coronavirus,2026-27,46,2026-11-15,2026-11-21,3,113
 Eastern Ontario Health Unit,Adenovirus,2026-27,46,2026-11-15,2026-11-21,1,15
 Eastern Ontario Health Unit,Entero/Rhinovirus,2026-27,46,2026-11-15,2026-11-21,4,16
 Eastern Ontario Health Unit,Human metapneumovirus,2026-27,46,2026-11-15,2026-11-21,0,16
-Eastern Ontario Health Unit,Influenza A,2026-27,46,2026-11-15,2026-11-21,20,183
-Eastern Ontario Health Unit,Influenza B,2026-27,46,2026-11-15,2026-11-21,0,183
+Eastern Ontario Health Unit,Influenza A,2026-27,46,2026-11-15,2026-11-21,21,185
+Eastern Ontario Health Unit,Influenza B,2026-27,46,2026-11-15,2026-11-21,0,184
 Eastern Ontario Health Unit,Parainfluenza (all types),2026-27,46,2026-11-15,2026-11-21,2,16
-Eastern Ontario Health Unit,Respiratory syncytial virus,2026-27,46,2026-11-15,2026-11-21,3,183
-Eastern Ontario Health Unit,SARS-CoV-2,2026-27,46,2026-11-15,2026-11-21,8,184
+Eastern Ontario Health Unit,Respiratory syncytial virus,2026-27,46,2026-11-15,2026-11-21,3,184
+Eastern Ontario Health Unit,SARS-CoV-2,2026-27,46,2026-11-15,2026-11-21,8,185
 Eastern Ontario Health Unit,Seasonal human coronavirus,2026-27,46,2026-11-15,2026-11-21,0,16
 Grand Erie Public Health,Adenovirus,2026-27,46,2026-11-15,2026-11-21,0,182
 Grand Erie Public Health,Entero/Rhinovirus,2026-27,46,2026-11-15,2026-11-21,22,182
@@ -56,21 +326,21 @@ Grand Erie Public Health,Seasonal human coronavirus,2026-27,46,2026-11-15,2026-1
 Grey Bruce Public Health,Adenovirus,2026-27,46,2026-11-15,2026-11-21,0,14
 Grey Bruce Public Health,Entero/Rhinovirus,2026-27,46,2026-11-15,2026-11-21,3,14
 Grey Bruce Public Health,Human metapneumovirus,2026-27,46,2026-11-15,2026-11-21,0,14
-Grey Bruce Public Health,Influenza A,2026-27,46,2026-11-15,2026-11-21,3,83
-Grey Bruce Public Health,Influenza B,2026-27,46,2026-11-15,2026-11-21,0,83
+Grey Bruce Public Health,Influenza A,2026-27,46,2026-11-15,2026-11-21,3,86
+Grey Bruce Public Health,Influenza B,2026-27,46,2026-11-15,2026-11-21,0,86
 Grey Bruce Public Health,Parainfluenza (all types),2026-27,46,2026-11-15,2026-11-21,0,14
-Grey Bruce Public Health,Respiratory syncytial virus,2026-27,46,2026-11-15,2026-11-21,1,83
-Grey Bruce Public Health,SARS-CoV-2,2026-27,46,2026-11-15,2026-11-21,2,83
+Grey Bruce Public Health,Respiratory syncytial virus,2026-27,46,2026-11-15,2026-11-21,1,86
+Grey Bruce Public Health,SARS-CoV-2,2026-27,46,2026-11-15,2026-11-21,2,86
 Grey Bruce Public Health,Seasonal human coronavirus,2026-27,46,2026-11-15,2026-11-21,0,10
-Halton Region Public Health,Adenovirus,2026-27,46,2026-11-15,2026-11-21,1,136
-Halton Region Public Health,Entero/Rhinovirus,2026-27,46,2026-11-15,2026-11-21,23,136
-Halton Region Public Health,Human metapneumovirus,2026-27,46,2026-11-15,2026-11-21,0,136
-Halton Region Public Health,Influenza A,2026-27,46,2026-11-15,2026-11-21,36,286
-Halton Region Public Health,Influenza B,2026-27,46,2026-11-15,2026-11-21,0,286
-Halton Region Public Health,Parainfluenza (all types),2026-27,46,2026-11-15,2026-11-21,5,136
-Halton Region Public Health,Respiratory syncytial virus,2026-27,46,2026-11-15,2026-11-21,5,286
-Halton Region Public Health,SARS-CoV-2,2026-27,46,2026-11-15,2026-11-21,14,290
-Halton Region Public Health,Seasonal human coronavirus,2026-27,46,2026-11-15,2026-11-21,2,134
+Halton Region Public Health,Adenovirus,2026-27,46,2026-11-15,2026-11-21,1,142
+Halton Region Public Health,Entero/Rhinovirus,2026-27,46,2026-11-15,2026-11-21,23,142
+Halton Region Public Health,Human metapneumovirus,2026-27,46,2026-11-15,2026-11-21,0,142
+Halton Region Public Health,Influenza A,2026-27,46,2026-11-15,2026-11-21,38,297
+Halton Region Public Health,Influenza B,2026-27,46,2026-11-15,2026-11-21,0,296
+Halton Region Public Health,Parainfluenza (all types),2026-27,46,2026-11-15,2026-11-21,5,142
+Halton Region Public Health,Respiratory syncytial virus,2026-27,46,2026-11-15,2026-11-21,5,296
+Halton Region Public Health,SARS-CoV-2,2026-27,46,2026-11-15,2026-11-21,14,300
+Halton Region Public Health,Seasonal human coronavirus,2026-27,46,2026-11-15,2026-11-21,3,139
 Huron Perth Public Health,Adenovirus,2026-27,46,2026-11-15,2026-11-21,0,10
 Huron Perth Public Health,Entero/Rhinovirus,2026-27,46,2026-11-15,2026-11-21,1,10
 Huron Perth Public Health,Human metapneumovirus,2026-27,46,2026-11-15,2026-11-21,0,10
@@ -80,203 +350,203 @@ Huron Perth Public Health,Parainfluenza (all types),2026-27,46,2026-11-15,2026-1
 Huron Perth Public Health,Respiratory syncytial virus,2026-27,46,2026-11-15,2026-11-21,0,62
 Huron Perth Public Health,SARS-CoV-2,2026-27,46,2026-11-15,2026-11-21,1,62
 Huron Perth Public Health,Seasonal human coronavirus,2026-27,46,2026-11-15,2026-11-21,0,4
-Lakelands Public Health,Adenovirus,2026-27,46,2026-11-15,2026-11-21,0,12
-Lakelands Public Health,Entero/Rhinovirus,2026-27,46,2026-11-15,2026-11-21,27,313
-Lakelands Public Health,Human metapneumovirus,2026-27,46,2026-11-15,2026-11-21,0,313
-Lakelands Public Health,Influenza A,2026-27,46,2026-11-15,2026-11-21,19,367
-Lakelands Public Health,Influenza B,2026-27,46,2026-11-15,2026-11-21,1,367
-Lakelands Public Health,Parainfluenza (all types),2026-27,46,2026-11-15,2026-11-21,3,313
-Lakelands Public Health,Respiratory syncytial virus,2026-27,46,2026-11-15,2026-11-21,3,367
-Lakelands Public Health,SARS-CoV-2,2026-27,46,2026-11-15,2026-11-21,11,367
-Lakelands Public Health,Seasonal human coronavirus,2026-27,46,2026-11-15,2026-11-21,2,313
+Lakelands Public Health,Adenovirus,2026-27,46,2026-11-15,2026-11-21,0,14
+Lakelands Public Health,Entero/Rhinovirus,2026-27,46,2026-11-15,2026-11-21,27,315
+Lakelands Public Health,Human metapneumovirus,2026-27,46,2026-11-15,2026-11-21,0,315
+Lakelands Public Health,Influenza A,2026-27,46,2026-11-15,2026-11-21,21,370
+Lakelands Public Health,Influenza B,2026-27,46,2026-11-15,2026-11-21,1,369
+Lakelands Public Health,Parainfluenza (all types),2026-27,46,2026-11-15,2026-11-21,3,315
+Lakelands Public Health,Respiratory syncytial virus,2026-27,46,2026-11-15,2026-11-21,3,369
+Lakelands Public Health,SARS-CoV-2,2026-27,46,2026-11-15,2026-11-21,11,369
+Lakelands Public Health,Seasonal human coronavirus,2026-27,46,2026-11-15,2026-11-21,2,315
 Lambton Public Health,Adenovirus,2026-27,46,2026-11-15,2026-11-21,0,9
 Lambton Public Health,Entero/Rhinovirus,2026-27,46,2026-11-15,2026-11-21,1,9
 Lambton Public Health,Human metapneumovirus,2026-27,46,2026-11-15,2026-11-21,0,9
-Lambton Public Health,Influenza A,2026-27,46,2026-11-15,2026-11-21,3,34
-Lambton Public Health,Influenza B,2026-27,46,2026-11-15,2026-11-21,0,34
+Lambton Public Health,Influenza A,2026-27,46,2026-11-15,2026-11-21,3,37
+Lambton Public Health,Influenza B,2026-27,46,2026-11-15,2026-11-21,0,37
 Lambton Public Health,Parainfluenza (all types),2026-27,46,2026-11-15,2026-11-21,1,9
-Lambton Public Health,Respiratory syncytial virus,2026-27,46,2026-11-15,2026-11-21,0,34
-Lambton Public Health,SARS-CoV-2,2026-27,46,2026-11-15,2026-11-21,0,34
+Lambton Public Health,Respiratory syncytial virus,2026-27,46,2026-11-15,2026-11-21,0,37
+Lambton Public Health,SARS-CoV-2,2026-27,46,2026-11-15,2026-11-21,0,37
 Lambton Public Health,Seasonal human coronavirus,2026-27,46,2026-11-15,2026-11-21,0,4
-Middlesex-London Health Unit,Adenovirus,2026-27,46,2026-11-15,2026-11-21,0,61
-Middlesex-London Health Unit,Entero/Rhinovirus,2026-27,46,2026-11-15,2026-11-21,7,61
-Middlesex-London Health Unit,Human metapneumovirus,2026-27,46,2026-11-15,2026-11-21,1,61
-Middlesex-London Health Unit,Influenza A,2026-27,46,2026-11-15,2026-11-21,30,314
-Middlesex-London Health Unit,Influenza B,2026-27,46,2026-11-15,2026-11-21,0,314
-Middlesex-London Health Unit,Parainfluenza (all types),2026-27,46,2026-11-15,2026-11-21,3,62
-Middlesex-London Health Unit,Respiratory syncytial virus,2026-27,46,2026-11-15,2026-11-21,3,314
-Middlesex-London Health Unit,SARS-CoV-2,2026-27,46,2026-11-15,2026-11-21,10,314
-Middlesex-London Health Unit,Seasonal human coronavirus,2026-27,46,2026-11-15,2026-11-21,2,23
-Niagara Region Public Health,Adenovirus,2026-27,46,2026-11-15,2026-11-21,2,402
-Niagara Region Public Health,Entero/Rhinovirus,2026-27,46,2026-11-15,2026-11-21,25,402
-Niagara Region Public Health,Human metapneumovirus,2026-27,46,2026-11-15,2026-11-21,2,402
-Niagara Region Public Health,Influenza A,2026-27,46,2026-11-15,2026-11-21,32,431
-Niagara Region Public Health,Influenza B,2026-27,46,2026-11-15,2026-11-21,1,431
-Niagara Region Public Health,Parainfluenza (all types),2026-27,46,2026-11-15,2026-11-21,3,402
-Niagara Region Public Health,Respiratory syncytial virus,2026-27,46,2026-11-15,2026-11-21,2,431
-Niagara Region Public Health,SARS-CoV-2,2026-27,46,2026-11-15,2026-11-21,14,437
-Niagara Region Public Health,Seasonal human coronavirus,2026-27,46,2026-11-15,2026-11-21,0,66
-North Bay Parry Sound District Health Unit,Adenovirus,2026-27,46,2026-11-15,2026-11-21,0,93
-North Bay Parry Sound District Health Unit,Entero/Rhinovirus,2026-27,46,2026-11-15,2026-11-21,16,93
-North Bay Parry Sound District Health Unit,Human metapneumovirus,2026-27,46,2026-11-15,2026-11-21,0,93
-North Bay Parry Sound District Health Unit,Influenza A,2026-27,46,2026-11-15,2026-11-21,5,116
-North Bay Parry Sound District Health Unit,Influenza B,2026-27,46,2026-11-15,2026-11-21,1,116
-North Bay Parry Sound District Health Unit,Parainfluenza (all types),2026-27,46,2026-11-15,2026-11-21,2,93
-North Bay Parry Sound District Health Unit,Respiratory syncytial virus,2026-27,46,2026-11-15,2026-11-21,0,113
-North Bay Parry Sound District Health Unit,SARS-CoV-2,2026-27,46,2026-11-15,2026-11-21,3,85
-North Bay Parry Sound District Health Unit,Seasonal human coronavirus,2026-27,46,2026-11-15,2026-11-21,1,93
+Middlesex-London Health Unit,Adenovirus,2026-27,46,2026-11-15,2026-11-21,0,64
+Middlesex-London Health Unit,Entero/Rhinovirus,2026-27,46,2026-11-15,2026-11-21,7,64
+Middlesex-London Health Unit,Human metapneumovirus,2026-27,46,2026-11-15,2026-11-21,1,64
+Middlesex-London Health Unit,Influenza A,2026-27,46,2026-11-15,2026-11-21,38,328
+Middlesex-London Health Unit,Influenza B,2026-27,46,2026-11-15,2026-11-21,0,320
+Middlesex-London Health Unit,Parainfluenza (all types),2026-27,46,2026-11-15,2026-11-21,4,65
+Middlesex-London Health Unit,Respiratory syncytial virus,2026-27,46,2026-11-15,2026-11-21,3,320
+Middlesex-London Health Unit,SARS-CoV-2,2026-27,46,2026-11-15,2026-11-21,10,321
+Middlesex-London Health Unit,Seasonal human coronavirus,2026-27,46,2026-11-15,2026-11-21,3,26
+Niagara Region Public Health,Adenovirus,2026-27,46,2026-11-15,2026-11-21,2,403
+Niagara Region Public Health,Entero/Rhinovirus,2026-27,46,2026-11-15,2026-11-21,25,403
+Niagara Region Public Health,Human metapneumovirus,2026-27,46,2026-11-15,2026-11-21,2,403
+Niagara Region Public Health,Influenza A,2026-27,46,2026-11-15,2026-11-21,32,436
+Niagara Region Public Health,Influenza B,2026-27,46,2026-11-15,2026-11-21,1,436
+Niagara Region Public Health,Parainfluenza (all types),2026-27,46,2026-11-15,2026-11-21,3,403
+Niagara Region Public Health,Respiratory syncytial virus,2026-27,46,2026-11-15,2026-11-21,2,436
+Niagara Region Public Health,SARS-CoV-2,2026-27,46,2026-11-15,2026-11-21,14,442
+Niagara Region Public Health,Seasonal human coronavirus,2026-27,46,2026-11-15,2026-11-21,0,68
+North Bay Parry Sound District Health Unit,Adenovirus,2026-27,46,2026-11-15,2026-11-21,0,94
+North Bay Parry Sound District Health Unit,Entero/Rhinovirus,2026-27,46,2026-11-15,2026-11-21,16,94
+North Bay Parry Sound District Health Unit,Human metapneumovirus,2026-27,46,2026-11-15,2026-11-21,0,94
+North Bay Parry Sound District Health Unit,Influenza A,2026-27,46,2026-11-15,2026-11-21,5,117
+North Bay Parry Sound District Health Unit,Influenza B,2026-27,46,2026-11-15,2026-11-21,1,117
+North Bay Parry Sound District Health Unit,Parainfluenza (all types),2026-27,46,2026-11-15,2026-11-21,2,94
+North Bay Parry Sound District Health Unit,Respiratory syncytial virus,2026-27,46,2026-11-15,2026-11-21,0,114
+North Bay Parry Sound District Health Unit,SARS-CoV-2,2026-27,46,2026-11-15,2026-11-21,3,86
+North Bay Parry Sound District Health Unit,Seasonal human coronavirus,2026-27,46,2026-11-15,2026-11-21,1,94
 Northeastern Public Health,Adenovirus,2026-27,46,2026-11-15,2026-11-21,0,12
 Northeastern Public Health,Entero/Rhinovirus,2026-27,46,2026-11-15,2026-11-21,4,14
 Northeastern Public Health,Human metapneumovirus,2026-27,46,2026-11-15,2026-11-21,0,14
-Northeastern Public Health,Influenza A,2026-27,46,2026-11-15,2026-11-21,14,51
-Northeastern Public Health,Influenza B,2026-27,46,2026-11-15,2026-11-21,0,51
+Northeastern Public Health,Influenza A,2026-27,46,2026-11-15,2026-11-21,14,55
+Northeastern Public Health,Influenza B,2026-27,46,2026-11-15,2026-11-21,0,55
 Northeastern Public Health,Parainfluenza (all types),2026-27,46,2026-11-15,2026-11-21,0,14
-Northeastern Public Health,Respiratory syncytial virus,2026-27,46,2026-11-15,2026-11-21,0,51
-Northeastern Public Health,SARS-CoV-2,2026-27,46,2026-11-15,2026-11-21,2,90
+Northeastern Public Health,Respiratory syncytial virus,2026-27,46,2026-11-15,2026-11-21,0,55
+Northeastern Public Health,SARS-CoV-2,2026-27,46,2026-11-15,2026-11-21,2,94
 Northeastern Public Health,Seasonal human coronavirus,2026-27,46,2026-11-15,2026-11-21,0,11
-Northwestern Health Unit,Adenovirus,2026-27,46,2026-11-15,2026-11-21,0,5
-Northwestern Health Unit,Entero/Rhinovirus,2026-27,46,2026-11-15,2026-11-21,0,5
-Northwestern Health Unit,Human metapneumovirus,2026-27,46,2026-11-15,2026-11-21,0,5
-Northwestern Health Unit,Influenza A,2026-27,46,2026-11-15,2026-11-21,2,53
-Northwestern Health Unit,Influenza B,2026-27,46,2026-11-15,2026-11-21,0,53
-Northwestern Health Unit,Parainfluenza (all types),2026-27,46,2026-11-15,2026-11-21,0,5
-Northwestern Health Unit,Respiratory syncytial virus,2026-27,46,2026-11-15,2026-11-21,0,53
-Northwestern Health Unit,SARS-CoV-2,2026-27,46,2026-11-15,2026-11-21,3,53
-Northwestern Health Unit,Seasonal human coronavirus,2026-27,46,2026-11-15,2026-11-21,0,3
-Ontario,Adenovirus,2026-27,46,2026-11-15,2026-11-21,73,4026
-Ontario,Entero/Rhinovirus,2026-27,46,2026-11-15,2026-11-21,496,4603
-Ontario,Human metapneumovirus,2026-27,46,2026-11-15,2026-11-21,24,4508
-Ontario,Influenza A,2026-27,46,2026-11-15,2026-11-21,840,9845
-Ontario,Influenza B,2026-27,46,2026-11-15,2026-11-21,15,9806
-Ontario,Parainfluenza (all types),2026-27,46,2026-11-15,2026-11-21,77,4688
-Ontario,Respiratory syncytial virus,2026-27,46,2026-11-15,2026-11-21,84,9723
-Ontario,SARS-CoV-2,2026-27,46,2026-11-15,2026-11-21,407,9828
-Ontario,Seasonal human coronavirus,2026-27,46,2026-11-15,2026-11-21,46,3811
-Ottawa Public Health,Adenovirus,2026-27,46,2026-11-15,2026-11-21,30,192
-Ottawa Public Health,Entero/Rhinovirus,2026-27,46,2026-11-15,2026-11-21,55,195
-Ottawa Public Health,Human metapneumovirus,2026-27,46,2026-11-15,2026-11-21,4,195
-Ottawa Public Health,Influenza A,2026-27,46,2026-11-15,2026-11-21,64,743
-Ottawa Public Health,Influenza B,2026-27,46,2026-11-15,2026-11-21,1,743
-Ottawa Public Health,Parainfluenza (all types),2026-27,46,2026-11-15,2026-11-21,12,195
-Ottawa Public Health,Respiratory syncytial virus,2026-27,46,2026-11-15,2026-11-21,5,743
-Ottawa Public Health,SARS-CoV-2,2026-27,46,2026-11-15,2026-11-21,46,748
-Ottawa Public Health,Seasonal human coronavirus,2026-27,46,2026-11-15,2026-11-21,9,195
-Peel Public Health,Adenovirus,2026-27,46,2026-11-15,2026-11-21,2,305
-Peel Public Health,Entero/Rhinovirus,2026-27,46,2026-11-15,2026-11-21,25,312
-Peel Public Health,Human metapneumovirus,2026-27,46,2026-11-15,2026-11-21,1,304
-Peel Public Health,Influenza A,2026-27,46,2026-11-15,2026-11-21,110,956
-Peel Public Health,Influenza B,2026-27,46,2026-11-15,2026-11-21,1,956
-Peel Public Health,Parainfluenza (all types),2026-27,46,2026-11-15,2026-11-21,9,307
-Peel Public Health,Respiratory syncytial virus,2026-27,46,2026-11-15,2026-11-21,16,951
-Peel Public Health,SARS-CoV-2,2026-27,46,2026-11-15,2026-11-21,53,961
-Peel Public Health,Seasonal human coronavirus,2026-27,46,2026-11-15,2026-11-21,9,302
+Northwestern Health Unit,Adenovirus,2026-27,46,2026-11-15,2026-11-21,0,9
+Northwestern Health Unit,Entero/Rhinovirus,2026-27,46,2026-11-15,2026-11-21,0,9
+Northwestern Health Unit,Human metapneumovirus,2026-27,46,2026-11-15,2026-11-21,0,9
+Northwestern Health Unit,Influenza A,2026-27,46,2026-11-15,2026-11-21,2,56
+Northwestern Health Unit,Influenza B,2026-27,46,2026-11-15,2026-11-21,0,56
+Northwestern Health Unit,Parainfluenza (all types),2026-27,46,2026-11-15,2026-11-21,0,9
+Northwestern Health Unit,Respiratory syncytial virus,2026-27,46,2026-11-15,2026-11-21,0,56
+Northwestern Health Unit,SARS-CoV-2,2026-27,46,2026-11-15,2026-11-21,6,56
+Northwestern Health Unit,Seasonal human coronavirus,2026-27,46,2026-11-15,2026-11-21,0,7
+Ontario,Adenovirus,2026-27,46,2026-11-15,2026-11-21,76,4172
+Ontario,Entero/Rhinovirus,2026-27,46,2026-11-15,2026-11-21,508,4749
+Ontario,Human metapneumovirus,2026-27,46,2026-11-15,2026-11-21,25,4654
+Ontario,Influenza A,2026-27,46,2026-11-15,2026-11-21,967,10186
+Ontario,Influenza B,2026-27,46,2026-11-15,2026-11-21,15,10069
+Ontario,Parainfluenza (all types),2026-27,46,2026-11-15,2026-11-21,80,4831
+Ontario,Respiratory syncytial virus,2026-27,46,2026-11-15,2026-11-21,84,9984
+Ontario,SARS-CoV-2,2026-27,46,2026-11-15,2026-11-21,422,10099
+Ontario,Seasonal human coronavirus,2026-27,46,2026-11-15,2026-11-21,50,4029
+Ottawa Public Health,Adenovirus,2026-27,46,2026-11-15,2026-11-21,30,198
+Ottawa Public Health,Entero/Rhinovirus,2026-27,46,2026-11-15,2026-11-21,56,201
+Ottawa Public Health,Human metapneumovirus,2026-27,46,2026-11-15,2026-11-21,4,201
+Ottawa Public Health,Influenza A,2026-27,46,2026-11-15,2026-11-21,68,755
+Ottawa Public Health,Influenza B,2026-27,46,2026-11-15,2026-11-21,1,753
+Ottawa Public Health,Parainfluenza (all types),2026-27,46,2026-11-15,2026-11-21,12,201
+Ottawa Public Health,Respiratory syncytial virus,2026-27,46,2026-11-15,2026-11-21,5,753
+Ottawa Public Health,SARS-CoV-2,2026-27,46,2026-11-15,2026-11-21,50,758
+Ottawa Public Health,Seasonal human coronavirus,2026-27,46,2026-11-15,2026-11-21,9,201
+Peel Public Health,Adenovirus,2026-27,46,2026-11-15,2026-11-21,3,313
+Peel Public Health,Entero/Rhinovirus,2026-27,46,2026-11-15,2026-11-21,26,319
+Peel Public Health,Human metapneumovirus,2026-27,46,2026-11-15,2026-11-21,1,311
+Peel Public Health,Influenza A,2026-27,46,2026-11-15,2026-11-21,112,972
+Peel Public Health,Influenza B,2026-27,46,2026-11-15,2026-11-21,1,972
+Peel Public Health,Parainfluenza (all types),2026-27,46,2026-11-15,2026-11-21,9,315
+Peel Public Health,Respiratory syncytial virus,2026-27,46,2026-11-15,2026-11-21,16,967
+Peel Public Health,SARS-CoV-2,2026-27,46,2026-11-15,2026-11-21,53,978
+Peel Public Health,Seasonal human coronavirus,2026-27,46,2026-11-15,2026-11-21,9,309
 Public Health Sudbury & Districts,Adenovirus,2026-27,46,2026-11-15,2026-11-21,2,87
 Public Health Sudbury & Districts,Entero/Rhinovirus,2026-27,46,2026-11-15,2026-11-21,13,87
 Public Health Sudbury & Districts,Human metapneumovirus,2026-27,46,2026-11-15,2026-11-21,1,87
-Public Health Sudbury & Districts,Influenza A,2026-27,46,2026-11-15,2026-11-21,1,115
-Public Health Sudbury & Districts,Influenza B,2026-27,46,2026-11-15,2026-11-21,0,115
+Public Health Sudbury & Districts,Influenza A,2026-27,46,2026-11-15,2026-11-21,1,116
+Public Health Sudbury & Districts,Influenza B,2026-27,46,2026-11-15,2026-11-21,0,116
 Public Health Sudbury & Districts,Parainfluenza (all types),2026-27,46,2026-11-15,2026-11-21,0,87
-Public Health Sudbury & Districts,Respiratory syncytial virus,2026-27,46,2026-11-15,2026-11-21,0,115
-Public Health Sudbury & Districts,SARS-CoV-2,2026-27,46,2026-11-15,2026-11-21,1,116
+Public Health Sudbury & Districts,Respiratory syncytial virus,2026-27,46,2026-11-15,2026-11-21,0,116
+Public Health Sudbury & Districts,SARS-CoV-2,2026-27,46,2026-11-15,2026-11-21,1,117
 Public Health Sudbury & Districts,Seasonal human coronavirus,2026-27,46,2026-11-15,2026-11-21,1,85
-Region of Waterloo Public Health and Paramedic Services,Adenovirus,2026-27,46,2026-11-15,2026-11-21,4,219
-Region of Waterloo Public Health and Paramedic Services,Entero/Rhinovirus,2026-27,46,2026-11-15,2026-11-21,24,220
-Region of Waterloo Public Health and Paramedic Services,Human metapneumovirus,2026-27,46,2026-11-15,2026-11-21,2,217
-Region of Waterloo Public Health and Paramedic Services,Influenza A,2026-27,46,2026-11-15,2026-11-21,38,268
-Region of Waterloo Public Health and Paramedic Services,Influenza B,2026-27,46,2026-11-15,2026-11-21,0,262
-Region of Waterloo Public Health and Paramedic Services,Parainfluenza (all types),2026-27,46,2026-11-15,2026-11-21,5,220
-Region of Waterloo Public Health and Paramedic Services,Respiratory syncytial virus,2026-27,46,2026-11-15,2026-11-21,0,262
-Region of Waterloo Public Health and Paramedic Services,SARS-CoV-2,2026-27,46,2026-11-15,2026-11-21,8,263
-Region of Waterloo Public Health and Paramedic Services,Seasonal human coronavirus,2026-27,46,2026-11-15,2026-11-21,0,42
+Region of Waterloo Public Health and Paramedic Services,Adenovirus,2026-27,46,2026-11-15,2026-11-21,5,274
+Region of Waterloo Public Health and Paramedic Services,Entero/Rhinovirus,2026-27,46,2026-11-15,2026-11-21,30,275
+Region of Waterloo Public Health and Paramedic Services,Human metapneumovirus,2026-27,46,2026-11-15,2026-11-21,2,272
+Region of Waterloo Public Health and Paramedic Services,Influenza A,2026-27,46,2026-11-15,2026-11-21,41,328
+Region of Waterloo Public Health and Paramedic Services,Influenza B,2026-27,46,2026-11-15,2026-11-21,0,322
+Region of Waterloo Public Health and Paramedic Services,Parainfluenza (all types),2026-27,46,2026-11-15,2026-11-21,6,275
+Region of Waterloo Public Health and Paramedic Services,Respiratory syncytial virus,2026-27,46,2026-11-15,2026-11-21,0,322
+Region of Waterloo Public Health and Paramedic Services,SARS-CoV-2,2026-27,46,2026-11-15,2026-11-21,9,323
+Region of Waterloo Public Health and Paramedic Services,Seasonal human coronavirus,2026-27,46,2026-11-15,2026-11-21,0,47
 Renfrew County and District Health Unit,Adenovirus,2026-27,46,2026-11-15,2026-11-21,2,12
 Renfrew County and District Health Unit,Entero/Rhinovirus,2026-27,46,2026-11-15,2026-11-21,4,12
 Renfrew County and District Health Unit,Human metapneumovirus,2026-27,46,2026-11-15,2026-11-21,0,12
-Renfrew County and District Health Unit,Influenza A,2026-27,46,2026-11-15,2026-11-21,0,84
-Renfrew County and District Health Unit,Influenza B,2026-27,46,2026-11-15,2026-11-21,0,84
+Renfrew County and District Health Unit,Influenza A,2026-27,46,2026-11-15,2026-11-21,0,85
+Renfrew County and District Health Unit,Influenza B,2026-27,46,2026-11-15,2026-11-21,0,85
 Renfrew County and District Health Unit,Parainfluenza (all types),2026-27,46,2026-11-15,2026-11-21,1,12
-Renfrew County and District Health Unit,Respiratory syncytial virus,2026-27,46,2026-11-15,2026-11-21,1,84
-Renfrew County and District Health Unit,SARS-CoV-2,2026-27,46,2026-11-15,2026-11-21,4,85
+Renfrew County and District Health Unit,Respiratory syncytial virus,2026-27,46,2026-11-15,2026-11-21,1,85
+Renfrew County and District Health Unit,SARS-CoV-2,2026-27,46,2026-11-15,2026-11-21,4,86
 Renfrew County and District Health Unit,Seasonal human coronavirus,2026-27,46,2026-11-15,2026-11-21,0,12
-Simcoe Muskoka District Health Unit,Adenovirus,2026-27,46,2026-11-15,2026-11-21,1,78
-Simcoe Muskoka District Health Unit,Entero/Rhinovirus,2026-27,46,2026-11-15,2026-11-21,6,79
-Simcoe Muskoka District Health Unit,Human metapneumovirus,2026-27,46,2026-11-15,2026-11-21,1,79
-Simcoe Muskoka District Health Unit,Influenza A,2026-27,46,2026-11-15,2026-11-21,29,489
-Simcoe Muskoka District Health Unit,Influenza B,2026-27,46,2026-11-15,2026-11-21,0,488
-Simcoe Muskoka District Health Unit,Parainfluenza (all types),2026-27,46,2026-11-15,2026-11-21,0,79
-Simcoe Muskoka District Health Unit,Respiratory syncytial virus,2026-27,46,2026-11-15,2026-11-21,5,464
-Simcoe Muskoka District Health Unit,SARS-CoV-2,2026-27,46,2026-11-15,2026-11-21,41,507
-Simcoe Muskoka District Health Unit,Seasonal human coronavirus,2026-27,46,2026-11-15,2026-11-21,2,80
-South East Public Health,Adenovirus,2026-27,46,2026-11-15,2026-11-21,3,25
-South East Public Health,Entero/Rhinovirus,2026-27,46,2026-11-15,2026-11-21,29,312
-South East Public Health,Human metapneumovirus,2026-27,46,2026-11-15,2026-11-21,0,312
-South East Public Health,Influenza A,2026-27,46,2026-11-15,2026-11-21,17,470
-South East Public Health,Influenza B,2026-27,46,2026-11-15,2026-11-21,0,469
-South East Public Health,Parainfluenza (all types),2026-27,46,2026-11-15,2026-11-21,4,313
-South East Public Health,Respiratory syncytial virus,2026-27,46,2026-11-15,2026-11-21,0,469
-South East Public Health,SARS-CoV-2,2026-27,46,2026-11-15,2026-11-21,14,472
-South East Public Health,Seasonal human coronavirus,2026-27,46,2026-11-15,2026-11-21,2,313
-Southwestern Public Health,Adenovirus,2026-27,46,2026-11-15,2026-11-21,1,27
-Southwestern Public Health,Entero/Rhinovirus,2026-27,46,2026-11-15,2026-11-21,7,27
-Southwestern Public Health,Human metapneumovirus,2026-27,46,2026-11-15,2026-11-21,0,22
-Southwestern Public Health,Influenza A,2026-27,46,2026-11-15,2026-11-21,10,81
-Southwestern Public Health,Influenza B,2026-27,46,2026-11-15,2026-11-21,0,81
-Southwestern Public Health,Parainfluenza (all types),2026-27,46,2026-11-15,2026-11-21,1,27
-Southwestern Public Health,Respiratory syncytial virus,2026-27,46,2026-11-15,2026-11-21,0,81
-Southwestern Public Health,SARS-CoV-2,2026-27,46,2026-11-15,2026-11-21,3,81
-Southwestern Public Health,Seasonal human coronavirus,2026-27,46,2026-11-15,2026-11-21,0,13
-Thunder Bay District Health Unit,Adenovirus,2026-27,46,2026-11-15,2026-11-21,2,41
-Thunder Bay District Health Unit,Entero/Rhinovirus,2026-27,46,2026-11-15,2026-11-21,5,41
-Thunder Bay District Health Unit,Human metapneumovirus,2026-27,46,2026-11-15,2026-11-21,0,41
-Thunder Bay District Health Unit,Influenza A,2026-27,46,2026-11-15,2026-11-21,3,119
-Thunder Bay District Health Unit,Influenza B,2026-27,46,2026-11-15,2026-11-21,0,119
-Thunder Bay District Health Unit,Parainfluenza (all types),2026-27,46,2026-11-15,2026-11-21,2,41
-Thunder Bay District Health Unit,Respiratory syncytial virus,2026-27,46,2026-11-15,2026-11-21,0,119
-Thunder Bay District Health Unit,SARS-CoV-2,2026-27,46,2026-11-15,2026-11-21,7,119
-Thunder Bay District Health Unit,Seasonal human coronavirus,2026-27,46,2026-11-15,2026-11-21,1,41
-Toronto Public Health,Adenovirus,2026-27,46,2026-11-15,2026-11-21,12,1112
-Toronto Public Health,Entero/Rhinovirus,2026-27,46,2026-11-15,2026-11-21,94,1085
-Toronto Public Health,Human metapneumovirus,2026-27,46,2026-11-15,2026-11-21,6,1119
-Toronto Public Health,Influenza A,2026-27,46,2026-11-15,2026-11-21,191,2230
-Toronto Public Health,Influenza B,2026-27,46,2026-11-15,2026-11-21,6,2213
-Toronto Public Health,Parainfluenza (all types),2026-27,46,2026-11-15,2026-11-21,12,1160
-Toronto Public Health,Respiratory syncytial virus,2026-27,46,2026-11-15,2026-11-21,17,2185
-Toronto Public Health,SARS-CoV-2,2026-27,46,2026-11-15,2026-11-21,97,2173
-Toronto Public Health,Seasonal human coronavirus,2026-27,46,2026-11-15,2026-11-21,9,1011
-Wellington-Dufferin-Guelph Public Health,Adenovirus,2026-27,46,2026-11-15,2026-11-21,0,28
-Wellington-Dufferin-Guelph Public Health,Entero/Rhinovirus,2026-27,46,2026-11-15,2026-11-21,6,28
-Wellington-Dufferin-Guelph Public Health,Human metapneumovirus,2026-27,46,2026-11-15,2026-11-21,0,28
-Wellington-Dufferin-Guelph Public Health,Influenza A,2026-27,46,2026-11-15,2026-11-21,22,219
-Wellington-Dufferin-Guelph Public Health,Influenza B,2026-27,46,2026-11-15,2026-11-21,0,218
-Wellington-Dufferin-Guelph Public Health,Parainfluenza (all types),2026-27,46,2026-11-15,2026-11-21,1,28
-Wellington-Dufferin-Guelph Public Health,Respiratory syncytial virus,2026-27,46,2026-11-15,2026-11-21,3,218
-Wellington-Dufferin-Guelph Public Health,SARS-CoV-2,2026-27,46,2026-11-15,2026-11-21,4,221
-Wellington-Dufferin-Guelph Public Health,Seasonal human coronavirus,2026-27,46,2026-11-15,2026-11-21,0,22
-Windsor-Essex County Health Unit,Adenovirus,2026-27,46,2026-11-15,2026-11-21,0,11
-Windsor-Essex County Health Unit,Entero/Rhinovirus,2026-27,46,2026-11-15,2026-11-21,3,11
-Windsor-Essex County Health Unit,Human metapneumovirus,2026-27,46,2026-11-15,2026-11-21,0,11
-Windsor-Essex County Health Unit,Influenza A,2026-27,46,2026-11-15,2026-11-21,6,125
-Windsor-Essex County Health Unit,Influenza B,2026-27,46,2026-11-15,2026-11-21,0,125
-Windsor-Essex County Health Unit,Parainfluenza (all types),2026-27,46,2026-11-15,2026-11-21,2,11
-Windsor-Essex County Health Unit,Respiratory syncytial virus,2026-27,46,2026-11-15,2026-11-21,1,125
-Windsor-Essex County Health Unit,SARS-CoV-2,2026-27,46,2026-11-15,2026-11-21,5,125
-Windsor-Essex County Health Unit,Seasonal human coronavirus,2026-27,46,2026-11-15,2026-11-21,0,11
-York Region Public Health,Adenovirus,2026-27,46,2026-11-15,2026-11-21,8,221
-York Region Public Health,Entero/Rhinovirus,2026-27,46,2026-11-15,2026-11-21,22,214
-York Region Public Health,Human metapneumovirus,2026-27,46,2026-11-15,2026-11-21,0,215
-York Region Public Health,Influenza A,2026-27,46,2026-11-15,2026-11-21,94,661
-York Region Public Health,Influenza B,2026-27,46,2026-11-15,2026-11-21,1,652
-York Region Public Health,Parainfluenza (all types),2026-27,46,2026-11-15,2026-11-21,4,224
-York Region Public Health,Respiratory syncytial virus,2026-27,46,2026-11-15,2026-11-21,17,645
-York Region Public Health,SARS-CoV-2,2026-27,46,2026-11-15,2026-11-21,20,644
-York Region Public Health,Seasonal human coronavirus,2026-27,46,2026-11-15,2026-11-21,3,219
+Simcoe Muskoka District Health Unit,Adenovirus,2026-27,46,2026-11-15,2026-11-21,1,82
+Simcoe Muskoka District Health Unit,Entero/Rhinovirus,2026-27,46,2026-11-15,2026-11-21,6,83
+Simcoe Muskoka District Health Unit,Human metapneumovirus,2026-27,46,2026-11-15,2026-11-21,1,83
+Simcoe Muskoka District Health Unit,Influenza A,2026-27,46,2026-11-15,2026-11-21,31,493
+Simcoe Muskoka District Health Unit,Influenza B,2026-27,46,2026-11-15,2026-11-21,0,492
+Simcoe Muskoka District Health Unit,Parainfluenza (all types),2026-27,46,2026-11-15,2026-11-21,0,83
+Simcoe Muskoka District Health Unit,Respiratory syncytial virus,2026-27,46,2026-11-15,2026-11-21,5,468
+Simcoe Muskoka District Health Unit,SARS-CoV-2,2026-27,46,2026-11-15,2026-11-21,42,511
+Simcoe Muskoka District Health Unit,Seasonal human coronavirus,2026-27,46,2026-11-15,2026-11-21,2,84
+South East Public Health,Adenovirus,2026-27,46,2026-11-15,2026-11-21,3,27
+South East Public Health,Entero/Rhinovirus,2026-27,46,2026-11-15,2026-11-21,29,314
+South East Public Health,Human metapneumovirus,2026-27,46,2026-11-15,2026-11-21,0,314
+South East Public Health,Influenza A,2026-27,46,2026-11-15,2026-11-21,17,474
+South East Public Health,Influenza B,2026-27,46,2026-11-15,2026-11-21,0,473
+South East Public Health,Parainfluenza (all types),2026-27,46,2026-11-15,2026-11-21,4,315
+South East Public Health,Respiratory syncytial virus,2026-27,46,2026-11-15,2026-11-21,0,473
+South East Public Health,SARS-CoV-2,2026-27,46,2026-11-15,2026-11-21,15,476
+South East Public Health,Seasonal human coronavirus,2026-27,46,2026-11-15,2026-11-21,2,315
+Southwestern Public Health,Adenovirus,2026-27,46,2026-11-15,2026-11-21,1,28
+Southwestern Public Health,Entero/Rhinovirus,2026-27,46,2026-11-15,2026-11-21,8,28
+Southwestern Public Health,Human metapneumovirus,2026-27,46,2026-11-15,2026-11-21,0,23
+Southwestern Public Health,Influenza A,2026-27,46,2026-11-15,2026-11-21,12,90
+Southwestern Public Health,Influenza B,2026-27,46,2026-11-15,2026-11-21,0,88
+Southwestern Public Health,Parainfluenza (all types),2026-27,46,2026-11-15,2026-11-21,1,28
+Southwestern Public Health,Respiratory syncytial virus,2026-27,46,2026-11-15,2026-11-21,0,88
+Southwestern Public Health,SARS-CoV-2,2026-27,46,2026-11-15,2026-11-21,3,88
+Southwestern Public Health,Seasonal human coronavirus,2026-27,46,2026-11-15,2026-11-21,0,14
+Thunder Bay District Health Unit,Adenovirus,2026-27,46,2026-11-15,2026-11-21,2,42
+Thunder Bay District Health Unit,Entero/Rhinovirus,2026-27,46,2026-11-15,2026-11-21,6,42
+Thunder Bay District Health Unit,Human metapneumovirus,2026-27,46,2026-11-15,2026-11-21,0,42
+Thunder Bay District Health Unit,Influenza A,2026-27,46,2026-11-15,2026-11-21,4,123
+Thunder Bay District Health Unit,Influenza B,2026-27,46,2026-11-15,2026-11-21,0,123
+Thunder Bay District Health Unit,Parainfluenza (all types),2026-27,46,2026-11-15,2026-11-21,2,42
+Thunder Bay District Health Unit,Respiratory syncytial virus,2026-27,46,2026-11-15,2026-11-21,0,123
+Thunder Bay District Health Unit,SARS-CoV-2,2026-27,46,2026-11-15,2026-11-21,7,124
+Thunder Bay District Health Unit,Seasonal human coronavirus,2026-27,46,2026-11-15,2026-11-21,1,42
+Toronto Public Health,Adenovirus,2026-27,46,2026-11-15,2026-11-21,12,1141
+Toronto Public Health,Entero/Rhinovirus,2026-27,46,2026-11-15,2026-11-21,94,1115
+Toronto Public Health,Human metapneumovirus,2026-27,46,2026-11-15,2026-11-21,7,1149
+Toronto Public Health,Influenza A,2026-27,46,2026-11-15,2026-11-21,266,2339
+Toronto Public Health,Influenza B,2026-27,46,2026-11-15,2026-11-21,6,2269
+Toronto Public Health,Parainfluenza (all types),2026-27,46,2026-11-15,2026-11-21,13,1186
+Toronto Public Health,Respiratory syncytial virus,2026-27,46,2026-11-15,2026-11-21,17,2243
+Toronto Public Health,SARS-CoV-2,2026-27,46,2026-11-15,2026-11-21,100,2234
+Toronto Public Health,Seasonal human coronavirus,2026-27,46,2026-11-15,2026-11-21,10,1163
+Wellington-Dufferin-Guelph Public Health,Adenovirus,2026-27,46,2026-11-15,2026-11-21,0,33
+Wellington-Dufferin-Guelph Public Health,Entero/Rhinovirus,2026-27,46,2026-11-15,2026-11-21,6,33
+Wellington-Dufferin-Guelph Public Health,Human metapneumovirus,2026-27,46,2026-11-15,2026-11-21,0,33
+Wellington-Dufferin-Guelph Public Health,Influenza A,2026-27,46,2026-11-15,2026-11-21,29,231
+Wellington-Dufferin-Guelph Public Health,Influenza B,2026-27,46,2026-11-15,2026-11-21,0,229
+Wellington-Dufferin-Guelph Public Health,Parainfluenza (all types),2026-27,46,2026-11-15,2026-11-21,1,33
+Wellington-Dufferin-Guelph Public Health,Respiratory syncytial virus,2026-27,46,2026-11-15,2026-11-21,3,229
+Wellington-Dufferin-Guelph Public Health,SARS-CoV-2,2026-27,46,2026-11-15,2026-11-21,4,232
+Wellington-Dufferin-Guelph Public Health,Seasonal human coronavirus,2026-27,46,2026-11-15,2026-11-21,0,27
+Windsor-Essex County Health Unit,Adenovirus,2026-27,46,2026-11-15,2026-11-21,0,14
+Windsor-Essex County Health Unit,Entero/Rhinovirus,2026-27,46,2026-11-15,2026-11-21,3,14
+Windsor-Essex County Health Unit,Human metapneumovirus,2026-27,46,2026-11-15,2026-11-21,0,14
+Windsor-Essex County Health Unit,Influenza A,2026-27,46,2026-11-15,2026-11-21,8,136
+Windsor-Essex County Health Unit,Influenza B,2026-27,46,2026-11-15,2026-11-21,0,134
+Windsor-Essex County Health Unit,Parainfluenza (all types),2026-27,46,2026-11-15,2026-11-21,2,14
+Windsor-Essex County Health Unit,Respiratory syncytial virus,2026-27,46,2026-11-15,2026-11-21,1,134
+Windsor-Essex County Health Unit,SARS-CoV-2,2026-27,46,2026-11-15,2026-11-21,5,134
+Windsor-Essex County Health Unit,Seasonal human coronavirus,2026-27,46,2026-11-15,2026-11-21,0,14
+York Region Public Health,Adenovirus,2026-27,46,2026-11-15,2026-11-21,9,227
+York Region Public Health,Entero/Rhinovirus,2026-27,46,2026-11-15,2026-11-21,23,220
+York Region Public Health,Human metapneumovirus,2026-27,46,2026-11-15,2026-11-21,0,221
+York Region Public Health,Influenza A,2026-27,46,2026-11-15,2026-11-21,101,680
+York Region Public Health,Influenza B,2026-27,46,2026-11-15,2026-11-21,1,668
+York Region Public Health,Parainfluenza (all types),2026-27,46,2026-11-15,2026-11-21,4,230
+York Region Public Health,Respiratory syncytial virus,2026-27,46,2026-11-15,2026-11-21,17,661
+York Region Public Health,SARS-CoV-2,2026-27,46,2026-11-15,2026-11-21,21,660
+York Region Public Health,Seasonal human coronavirus,2026-27,46,2026-11-15,2026-11-21,4,225
 Algoma Public Health,Adenovirus,2026-27,45,2026-11-08,2026-11-14,3,77
 Algoma Public Health,Entero/Rhinovirus,2026-27,45,2026-11-08,2026-11-14,20,78
 Algoma Public Health,Human metapneumovirus,2026-27,45,2026-11-08,2026-11-14,0,78
-Algoma Public Health,Influenza A,2026-27,45,2026-11-08,2026-11-14,1,98
-Algoma Public Health,Influenza B,2026-27,45,2026-11-08,2026-11-14,0,98
+Algoma Public Health,Influenza A,2026-27,45,2026-11-08,2026-11-14,2,105
+Algoma Public Health,Influenza B,2026-27,45,2026-11-08,2026-11-14,0,105
 Algoma Public Health,Parainfluenza (all types),2026-27,45,2026-11-08,2026-11-14,2,78
 Algoma Public Health,Respiratory syncytial virus,2026-27,45,2026-11-08,2026-11-14,0,89
-Algoma Public Health,SARS-CoV-2,2026-27,45,2026-11-08,2026-11-14,2,105
+Algoma Public Health,SARS-CoV-2,2026-27,45,2026-11-08,2026-11-14,2,113
 Algoma Public Health,Seasonal human coronavirus,2026-27,45,2026-11-08,2026-11-14,0,78
 Chatham-Kent Public Health,Adenovirus,2026-27,45,2026-11-08,2026-11-14,0,6
 Chatham-Kent Public Health,Entero/Rhinovirus,2026-27,45,2026-11-08,2026-11-14,0,6
@@ -305,23 +575,23 @@ Durham Region Health Department,Parainfluenza (all types),2026-27,45,2026-11-08,
 Durham Region Health Department,Respiratory syncytial virus,2026-27,45,2026-11-08,2026-11-14,3,354
 Durham Region Health Department,SARS-CoV-2,2026-27,45,2026-11-08,2026-11-14,21,351
 Durham Region Health Department,Seasonal human coronavirus,2026-27,45,2026-11-08,2026-11-14,2,73
-Eastern Ontario Health Unit,Adenovirus,2026-27,45,2026-11-08,2026-11-14,1,21
-Eastern Ontario Health Unit,Entero/Rhinovirus,2026-27,45,2026-11-08,2026-11-14,8,22
-Eastern Ontario Health Unit,Human metapneumovirus,2026-27,45,2026-11-08,2026-11-14,1,22
-Eastern Ontario Health Unit,Influenza A,2026-27,45,2026-11-08,2026-11-14,11,226
-Eastern Ontario Health Unit,Influenza B,2026-27,45,2026-11-08,2026-11-14,0,226
-Eastern Ontario Health Unit,Parainfluenza (all types),2026-27,45,2026-11-08,2026-11-14,0,22
-Eastern Ontario Health Unit,Respiratory syncytial virus,2026-27,45,2026-11-08,2026-11-14,0,226
-Eastern Ontario Health Unit,SARS-CoV-2,2026-27,45,2026-11-08,2026-11-14,8,226
-Eastern Ontario Health Unit,Seasonal human coronavirus,2026-27,45,2026-11-08,2026-11-14,0,22
-Grand Erie Public Health,Adenovirus,2026-27,45,2026-11-08,2026-11-14,2,191
-Grand Erie Public Health,Entero/Rhinovirus,2026-27,45,2026-11-08,2026-11-14,22,191
-Grand Erie Public Health,Human metapneumovirus,2026-27,45,2026-11-08,2026-11-14,2,64
-Grand Erie Public Health,Influenza A,2026-27,45,2026-11-08,2026-11-14,7,203
-Grand Erie Public Health,Influenza B,2026-27,45,2026-11-08,2026-11-14,0,203
-Grand Erie Public Health,Parainfluenza (all types),2026-27,45,2026-11-08,2026-11-14,3,191
-Grand Erie Public Health,Respiratory syncytial virus,2026-27,45,2026-11-08,2026-11-14,1,202
-Grand Erie Public Health,SARS-CoV-2,2026-27,45,2026-11-08,2026-11-14,1,205
+Eastern Ontario Health Unit,Adenovirus,2026-27,45,2026-11-08,2026-11-14,1,22
+Eastern Ontario Health Unit,Entero/Rhinovirus,2026-27,45,2026-11-08,2026-11-14,8,23
+Eastern Ontario Health Unit,Human metapneumovirus,2026-27,45,2026-11-08,2026-11-14,1,23
+Eastern Ontario Health Unit,Influenza A,2026-27,45,2026-11-08,2026-11-14,11,227
+Eastern Ontario Health Unit,Influenza B,2026-27,45,2026-11-08,2026-11-14,0,227
+Eastern Ontario Health Unit,Parainfluenza (all types),2026-27,45,2026-11-08,2026-11-14,0,23
+Eastern Ontario Health Unit,Respiratory syncytial virus,2026-27,45,2026-11-08,2026-11-14,0,227
+Eastern Ontario Health Unit,SARS-CoV-2,2026-27,45,2026-11-08,2026-11-14,9,227
+Eastern Ontario Health Unit,Seasonal human coronavirus,2026-27,45,2026-11-08,2026-11-14,0,23
+Grand Erie Public Health,Adenovirus,2026-27,45,2026-11-08,2026-11-14,2,194
+Grand Erie Public Health,Entero/Rhinovirus,2026-27,45,2026-11-08,2026-11-14,22,194
+Grand Erie Public Health,Human metapneumovirus,2026-27,45,2026-11-08,2026-11-14,2,67
+Grand Erie Public Health,Influenza A,2026-27,45,2026-11-08,2026-11-14,7,206
+Grand Erie Public Health,Influenza B,2026-27,45,2026-11-08,2026-11-14,0,206
+Grand Erie Public Health,Parainfluenza (all types),2026-27,45,2026-11-08,2026-11-14,4,194
+Grand Erie Public Health,Respiratory syncytial virus,2026-27,45,2026-11-08,2026-11-14,1,205
+Grand Erie Public Health,SARS-CoV-2,2026-27,45,2026-11-08,2026-11-14,1,208
 Grand Erie Public Health,Seasonal human coronavirus,2026-27,45,2026-11-08,2026-11-14,0,59
 Grey Bruce Public Health,Adenovirus,2026-27,45,2026-11-08,2026-11-14,1,11
 Grey Bruce Public Health,Entero/Rhinovirus,2026-27,45,2026-11-08,2026-11-14,0,11
@@ -413,15 +683,15 @@ Northwestern Health Unit,Parainfluenza (all types),2026-27,45,2026-11-08,2026-11
 Northwestern Health Unit,Respiratory syncytial virus,2026-27,45,2026-11-08,2026-11-14,1,39
 Northwestern Health Unit,SARS-CoV-2,2026-27,45,2026-11-08,2026-11-14,1,39
 Northwestern Health Unit,Seasonal human coronavirus,2026-27,45,2026-11-08,2026-11-14,0,13
-Ontario,Adenovirus,2026-27,45,2026-11-08,2026-11-14,75,4028
-Ontario,Entero/Rhinovirus,2026-27,45,2026-11-08,2026-11-14,539,4608
-Ontario,Human metapneumovirus,2026-27,45,2026-11-08,2026-11-14,27,4473
-Ontario,Influenza A,2026-27,45,2026-11-08,2026-11-14,760,9817
-Ontario,Influenza B,2026-27,45,2026-11-08,2026-11-14,10,9723
-Ontario,Parainfluenza (all types),2026-27,45,2026-11-08,2026-11-14,71,4648
-Ontario,Respiratory syncytial virus,2026-27,45,2026-11-08,2026-11-14,65,9671
-Ontario,SARS-CoV-2,2026-27,45,2026-11-08,2026-11-14,369,9689
-Ontario,Seasonal human coronavirus,2026-27,45,2026-11-08,2026-11-14,36,3777
+Ontario,Adenovirus,2026-27,45,2026-11-08,2026-11-14,75,4101
+Ontario,Entero/Rhinovirus,2026-27,45,2026-11-08,2026-11-14,548,4681
+Ontario,Human metapneumovirus,2026-27,45,2026-11-08,2026-11-14,27,4546
+Ontario,Influenza A,2026-27,45,2026-11-08,2026-11-14,768,9899
+Ontario,Influenza B,2026-27,45,2026-11-08,2026-11-14,10,9805
+Ontario,Parainfluenza (all types),2026-27,45,2026-11-08,2026-11-14,73,4721
+Ontario,Respiratory syncytial virus,2026-27,45,2026-11-08,2026-11-14,67,9746
+Ontario,SARS-CoV-2,2026-27,45,2026-11-08,2026-11-14,370,9772
+Ontario,Seasonal human coronavirus,2026-27,45,2026-11-08,2026-11-14,39,3906
 Ottawa Public Health,Adenovirus,2026-27,45,2026-11-08,2026-11-14,35,169
 Ottawa Public Health,Entero/Rhinovirus,2026-27,45,2026-11-08,2026-11-14,51,169
 Ottawa Public Health,Human metapneumovirus,2026-27,45,2026-11-08,2026-11-14,2,169
@@ -449,14 +719,14 @@ Public Health Sudbury & Districts,Parainfluenza (all types),2026-27,45,2026-11-0
 Public Health Sudbury & Districts,Respiratory syncytial virus,2026-27,45,2026-11-08,2026-11-14,0,112
 Public Health Sudbury & Districts,SARS-CoV-2,2026-27,45,2026-11-08,2026-11-14,3,113
 Public Health Sudbury & Districts,Seasonal human coronavirus,2026-27,45,2026-11-08,2026-11-14,0,71
-Region of Waterloo Public Health and Paramedic Services,Adenovirus,2026-27,45,2026-11-08,2026-11-14,1,230
-Region of Waterloo Public Health and Paramedic Services,Entero/Rhinovirus,2026-27,45,2026-11-08,2026-11-14,23,230
-Region of Waterloo Public Health and Paramedic Services,Human metapneumovirus,2026-27,45,2026-11-08,2026-11-14,1,225
-Region of Waterloo Public Health and Paramedic Services,Influenza A,2026-27,45,2026-11-08,2026-11-14,27,259
-Region of Waterloo Public Health and Paramedic Services,Influenza B,2026-27,45,2026-11-08,2026-11-14,0,256
-Region of Waterloo Public Health and Paramedic Services,Parainfluenza (all types),2026-27,45,2026-11-08,2026-11-14,4,230
-Region of Waterloo Public Health and Paramedic Services,Respiratory syncytial virus,2026-27,45,2026-11-08,2026-11-14,2,255
-Region of Waterloo Public Health and Paramedic Services,SARS-CoV-2,2026-27,45,2026-11-08,2026-11-14,2,256
+Region of Waterloo Public Health and Paramedic Services,Adenovirus,2026-27,45,2026-11-08,2026-11-14,1,297
+Region of Waterloo Public Health and Paramedic Services,Entero/Rhinovirus,2026-27,45,2026-11-08,2026-11-14,32,297
+Region of Waterloo Public Health and Paramedic Services,Human metapneumovirus,2026-27,45,2026-11-08,2026-11-14,1,292
+Region of Waterloo Public Health and Paramedic Services,Influenza A,2026-27,45,2026-11-08,2026-11-14,34,326
+Region of Waterloo Public Health and Paramedic Services,Influenza B,2026-27,45,2026-11-08,2026-11-14,0,323
+Region of Waterloo Public Health and Paramedic Services,Parainfluenza (all types),2026-27,45,2026-11-08,2026-11-14,5,297
+Region of Waterloo Public Health and Paramedic Services,Respiratory syncytial virus,2026-27,45,2026-11-08,2026-11-14,4,322
+Region of Waterloo Public Health and Paramedic Services,SARS-CoV-2,2026-27,45,2026-11-08,2026-11-14,2,323
 Region of Waterloo Public Health and Paramedic Services,Seasonal human coronavirus,2026-27,45,2026-11-08,2026-11-14,2,33
 Renfrew County and District Health Unit,Adenovirus,2026-27,45,2026-11-08,2026-11-14,0,2
 Renfrew County and District Health Unit,Entero/Rhinovirus,2026-27,45,2026-11-08,2026-11-14,0,2
@@ -506,20 +776,20 @@ Thunder Bay District Health Unit,Seasonal human coronavirus,2026-27,45,2026-11-0
 Toronto Public Health,Adenovirus,2026-27,45,2026-11-08,2026-11-14,9,1033
 Toronto Public Health,Entero/Rhinovirus,2026-27,45,2026-11-08,2026-11-14,86,1000
 Toronto Public Health,Human metapneumovirus,2026-27,45,2026-11-08,2026-11-14,10,1005
-Toronto Public Health,Influenza A,2026-27,45,2026-11-08,2026-11-14,188,2084
-Toronto Public Health,Influenza B,2026-27,45,2026-11-08,2026-11-14,3,2018
+Toronto Public Health,Influenza A,2026-27,45,2026-11-08,2026-11-14,188,2086
+Toronto Public Health,Influenza B,2026-27,45,2026-11-08,2026-11-14,3,2020
 Toronto Public Health,Parainfluenza (all types),2026-27,45,2026-11-08,2026-11-14,15,1031
-Toronto Public Health,Respiratory syncytial virus,2026-27,45,2026-11-08,2026-11-14,17,2007
-Toronto Public Health,SARS-CoV-2,2026-27,45,2026-11-08,2026-11-14,78,1976
-Toronto Public Health,Seasonal human coronavirus,2026-27,45,2026-11-08,2026-11-14,14,904
-Wellington-Dufferin-Guelph Public Health,Adenovirus,2026-27,45,2026-11-08,2026-11-14,0,42
-Wellington-Dufferin-Guelph Public Health,Entero/Rhinovirus,2026-27,45,2026-11-08,2026-11-14,1,43
-Wellington-Dufferin-Guelph Public Health,Human metapneumovirus,2026-27,45,2026-11-08,2026-11-14,0,43
-Wellington-Dufferin-Guelph Public Health,Influenza A,2026-27,45,2026-11-08,2026-11-14,13,207
-Wellington-Dufferin-Guelph Public Health,Influenza B,2026-27,45,2026-11-08,2026-11-14,0,207
-Wellington-Dufferin-Guelph Public Health,Parainfluenza (all types),2026-27,45,2026-11-08,2026-11-14,2,43
-Wellington-Dufferin-Guelph Public Health,Respiratory syncytial virus,2026-27,45,2026-11-08,2026-11-14,2,207
-Wellington-Dufferin-Guelph Public Health,SARS-CoV-2,2026-27,45,2026-11-08,2026-11-14,4,206
+Toronto Public Health,Respiratory syncytial virus,2026-27,45,2026-11-08,2026-11-14,17,2009
+Toronto Public Health,SARS-CoV-2,2026-27,45,2026-11-08,2026-11-14,78,1978
+Toronto Public Health,Seasonal human coronavirus,2026-27,45,2026-11-08,2026-11-14,17,1032
+Wellington-Dufferin-Guelph Public Health,Adenovirus,2026-27,45,2026-11-08,2026-11-14,0,44
+Wellington-Dufferin-Guelph Public Health,Entero/Rhinovirus,2026-27,45,2026-11-08,2026-11-14,1,45
+Wellington-Dufferin-Guelph Public Health,Human metapneumovirus,2026-27,45,2026-11-08,2026-11-14,0,45
+Wellington-Dufferin-Guelph Public Health,Influenza A,2026-27,45,2026-11-08,2026-11-14,13,209
+Wellington-Dufferin-Guelph Public Health,Influenza B,2026-27,45,2026-11-08,2026-11-14,0,209
+Wellington-Dufferin-Guelph Public Health,Parainfluenza (all types),2026-27,45,2026-11-08,2026-11-14,2,45
+Wellington-Dufferin-Guelph Public Health,Respiratory syncytial virus,2026-27,45,2026-11-08,2026-11-14,2,209
+Wellington-Dufferin-Guelph Public Health,SARS-CoV-2,2026-27,45,2026-11-08,2026-11-14,4,208
 Wellington-Dufferin-Guelph Public Health,Seasonal human coronavirus,2026-27,45,2026-11-08,2026-11-14,0,35
 Windsor-Essex County Health Unit,Adenovirus,2026-27,45,2026-11-08,2026-11-14,0,17
 Windsor-Essex County Health Unit,Entero/Rhinovirus,2026-27,45,2026-11-08,2026-11-14,3,18
@@ -542,11 +812,11 @@ York Region Public Health,Seasonal human coronavirus,2026-27,45,2026-11-08,2026-
 Algoma Public Health,Adenovirus,2026-27,44,2026-11-01,2026-11-07,0,79
 Algoma Public Health,Entero/Rhinovirus,2026-27,44,2026-11-01,2026-11-07,13,79
 Algoma Public Health,Human metapneumovirus,2026-27,44,2026-11-01,2026-11-07,0,79
-Algoma Public Health,Influenza A,2026-27,44,2026-11-01,2026-11-07,0,98
-Algoma Public Health,Influenza B,2026-27,44,2026-11-01,2026-11-07,0,98
+Algoma Public Health,Influenza A,2026-27,44,2026-11-01,2026-11-07,0,101
+Algoma Public Health,Influenza B,2026-27,44,2026-11-01,2026-11-07,0,101
 Algoma Public Health,Parainfluenza (all types),2026-27,44,2026-11-01,2026-11-07,1,79
 Algoma Public Health,Respiratory syncytial virus,2026-27,44,2026-11-01,2026-11-07,0,89
-Algoma Public Health,SARS-CoV-2,2026-27,44,2026-11-01,2026-11-07,2,108
+Algoma Public Health,SARS-CoV-2,2026-27,44,2026-11-01,2026-11-07,3,111
 Algoma Public Health,Seasonal human coronavirus,2026-27,44,2026-11-01,2026-11-07,0,79
 Chatham-Kent Public Health,Adenovirus,2026-27,44,2026-11-01,2026-11-07,0,9
 Chatham-Kent Public Health,Entero/Rhinovirus,2026-27,44,2026-11-01,2026-11-07,5,9
@@ -683,15 +953,15 @@ Northwestern Health Unit,Parainfluenza (all types),2026-27,44,2026-11-01,2026-11
 Northwestern Health Unit,Respiratory syncytial virus,2026-27,44,2026-11-01,2026-11-07,0,52
 Northwestern Health Unit,SARS-CoV-2,2026-27,44,2026-11-01,2026-11-07,0,52
 Northwestern Health Unit,Seasonal human coronavirus,2026-27,44,2026-11-01,2026-11-07,0,6
-Ontario,Adenovirus,2026-27,44,2026-11-01,2026-11-07,69,3826
-Ontario,Entero/Rhinovirus,2026-27,44,2026-11-01,2026-11-07,575,4511
-Ontario,Human metapneumovirus,2026-27,44,2026-11-01,2026-11-07,24,4420
-Ontario,Influenza A,2026-27,44,2026-11-01,2026-11-07,772,9768
-Ontario,Influenza B,2026-27,44,2026-11-01,2026-11-07,12,9656
-Ontario,Parainfluenza (all types),2026-27,44,2026-11-01,2026-11-07,72,4535
-Ontario,Respiratory syncytial virus,2026-27,44,2026-11-01,2026-11-07,41,9587
-Ontario,SARS-CoV-2,2026-27,44,2026-11-01,2026-11-07,393,9721
-Ontario,Seasonal human coronavirus,2026-27,44,2026-11-01,2026-11-07,23,3648
+Ontario,Adenovirus,2026-27,44,2026-11-01,2026-11-07,69,3842
+Ontario,Entero/Rhinovirus,2026-27,44,2026-11-01,2026-11-07,579,4527
+Ontario,Human metapneumovirus,2026-27,44,2026-11-01,2026-11-07,25,4436
+Ontario,Influenza A,2026-27,44,2026-11-01,2026-11-07,774,9788
+Ontario,Influenza B,2026-27,44,2026-11-01,2026-11-07,12,9675
+Ontario,Parainfluenza (all types),2026-27,44,2026-11-01,2026-11-07,72,4551
+Ontario,Respiratory syncytial virus,2026-27,44,2026-11-01,2026-11-07,41,9603
+Ontario,SARS-CoV-2,2026-27,44,2026-11-01,2026-11-07,394,9740
+Ontario,Seasonal human coronavirus,2026-27,44,2026-11-01,2026-11-07,23,3781
 Ottawa Public Health,Adenovirus,2026-27,44,2026-11-01,2026-11-07,28,196
 Ottawa Public Health,Entero/Rhinovirus,2026-27,44,2026-11-01,2026-11-07,42,197
 Ottawa Public Health,Human metapneumovirus,2026-27,44,2026-11-01,2026-11-07,5,197
@@ -704,7 +974,7 @@ Ottawa Public Health,Seasonal human coronavirus,2026-27,44,2026-11-01,2026-11-07
 Peel Public Health,Adenovirus,2026-27,44,2026-11-01,2026-11-07,1,295
 Peel Public Health,Entero/Rhinovirus,2026-27,44,2026-11-01,2026-11-07,48,306
 Peel Public Health,Human metapneumovirus,2026-27,44,2026-11-01,2026-11-07,0,297
-Peel Public Health,Influenza A,2026-27,44,2026-11-01,2026-11-07,102,871
+Peel Public Health,Influenza A,2026-27,44,2026-11-01,2026-11-07,103,872
 Peel Public Health,Influenza B,2026-27,44,2026-11-01,2026-11-07,7,867
 Peel Public Health,Parainfluenza (all types),2026-27,44,2026-11-01,2026-11-07,7,297
 Peel Public Health,Respiratory syncytial virus,2026-27,44,2026-11-01,2026-11-07,5,865
@@ -719,14 +989,14 @@ Public Health Sudbury & Districts,Parainfluenza (all types),2026-27,44,2026-11-0
 Public Health Sudbury & Districts,Respiratory syncytial virus,2026-27,44,2026-11-01,2026-11-07,0,117
 Public Health Sudbury & Districts,SARS-CoV-2,2026-27,44,2026-11-01,2026-11-07,0,117
 Public Health Sudbury & Districts,Seasonal human coronavirus,2026-27,44,2026-11-01,2026-11-07,2,73
-Region of Waterloo Public Health and Paramedic Services,Adenovirus,2026-27,44,2026-11-01,2026-11-07,3,280
-Region of Waterloo Public Health and Paramedic Services,Entero/Rhinovirus,2026-27,44,2026-11-01,2026-11-07,34,280
-Region of Waterloo Public Health and Paramedic Services,Human metapneumovirus,2026-27,44,2026-11-01,2026-11-07,1,279
-Region of Waterloo Public Health and Paramedic Services,Influenza A,2026-27,44,2026-11-01,2026-11-07,24,305
-Region of Waterloo Public Health and Paramedic Services,Influenza B,2026-27,44,2026-11-01,2026-11-07,0,304
-Region of Waterloo Public Health and Paramedic Services,Parainfluenza (all types),2026-27,44,2026-11-01,2026-11-07,4,280
-Region of Waterloo Public Health and Paramedic Services,Respiratory syncytial virus,2026-27,44,2026-11-01,2026-11-07,0,304
-Region of Waterloo Public Health and Paramedic Services,SARS-CoV-2,2026-27,44,2026-11-01,2026-11-07,4,305
+Region of Waterloo Public Health and Paramedic Services,Adenovirus,2026-27,44,2026-11-01,2026-11-07,3,294
+Region of Waterloo Public Health and Paramedic Services,Entero/Rhinovirus,2026-27,44,2026-11-01,2026-11-07,37,294
+Region of Waterloo Public Health and Paramedic Services,Human metapneumovirus,2026-27,44,2026-11-01,2026-11-07,2,293
+Region of Waterloo Public Health and Paramedic Services,Influenza A,2026-27,44,2026-11-01,2026-11-07,25,319
+Region of Waterloo Public Health and Paramedic Services,Influenza B,2026-27,44,2026-11-01,2026-11-07,0,318
+Region of Waterloo Public Health and Paramedic Services,Parainfluenza (all types),2026-27,44,2026-11-01,2026-11-07,4,294
+Region of Waterloo Public Health and Paramedic Services,Respiratory syncytial virus,2026-27,44,2026-11-01,2026-11-07,0,318
+Region of Waterloo Public Health and Paramedic Services,SARS-CoV-2,2026-27,44,2026-11-01,2026-11-07,4,319
 Region of Waterloo Public Health and Paramedic Services,Seasonal human coronavirus,2026-27,44,2026-11-01,2026-11-07,0,25
 Renfrew County and District Health Unit,Adenovirus,2026-27,44,2026-11-01,2026-11-07,0,7
 Renfrew County and District Health Unit,Entero/Rhinovirus,2026-27,44,2026-11-01,2026-11-07,1,8
@@ -781,15 +1051,15 @@ Toronto Public Health,Influenza B,2026-27,44,2026-11-01,2026-11-07,0,2112
 Toronto Public Health,Parainfluenza (all types),2026-27,44,2026-11-01,2026-11-07,11,987
 Toronto Public Health,Respiratory syncytial virus,2026-27,44,2026-11-01,2026-11-07,7,2078
 Toronto Public Health,SARS-CoV-2,2026-27,44,2026-11-01,2026-11-07,101,2098
-Toronto Public Health,Seasonal human coronavirus,2026-27,44,2026-11-01,2026-11-07,6,827
-Wellington-Dufferin-Guelph Public Health,Adenovirus,2026-27,44,2026-11-01,2026-11-07,0,31
-Wellington-Dufferin-Guelph Public Health,Entero/Rhinovirus,2026-27,44,2026-11-01,2026-11-07,8,31
-Wellington-Dufferin-Guelph Public Health,Human metapneumovirus,2026-27,44,2026-11-01,2026-11-07,0,31
-Wellington-Dufferin-Guelph Public Health,Influenza A,2026-27,44,2026-11-01,2026-11-07,14,216
-Wellington-Dufferin-Guelph Public Health,Influenza B,2026-27,44,2026-11-01,2026-11-07,0,215
-Wellington-Dufferin-Guelph Public Health,Parainfluenza (all types),2026-27,44,2026-11-01,2026-11-07,3,31
-Wellington-Dufferin-Guelph Public Health,Respiratory syncytial virus,2026-27,44,2026-11-01,2026-11-07,3,215
-Wellington-Dufferin-Guelph Public Health,SARS-CoV-2,2026-27,44,2026-11-01,2026-11-07,1,216
+Toronto Public Health,Seasonal human coronavirus,2026-27,44,2026-11-01,2026-11-07,6,960
+Wellington-Dufferin-Guelph Public Health,Adenovirus,2026-27,44,2026-11-01,2026-11-07,0,33
+Wellington-Dufferin-Guelph Public Health,Entero/Rhinovirus,2026-27,44,2026-11-01,2026-11-07,9,33
+Wellington-Dufferin-Guelph Public Health,Human metapneumovirus,2026-27,44,2026-11-01,2026-11-07,0,33
+Wellington-Dufferin-Guelph Public Health,Influenza A,2026-27,44,2026-11-01,2026-11-07,14,218
+Wellington-Dufferin-Guelph Public Health,Influenza B,2026-27,44,2026-11-01,2026-11-07,0,217
+Wellington-Dufferin-Guelph Public Health,Parainfluenza (all types),2026-27,44,2026-11-01,2026-11-07,3,33
+Wellington-Dufferin-Guelph Public Health,Respiratory syncytial virus,2026-27,44,2026-11-01,2026-11-07,3,217
+Wellington-Dufferin-Guelph Public Health,SARS-CoV-2,2026-27,44,2026-11-01,2026-11-07,1,218
 Wellington-Dufferin-Guelph Public Health,Seasonal human coronavirus,2026-27,44,2026-11-01,2026-11-07,0,23
 Windsor-Essex County Health Unit,Adenovirus,2026-27,44,2026-11-01,2026-11-07,0,9
 Windsor-Essex County Health Unit,Entero/Rhinovirus,2026-27,44,2026-11-01,2026-11-07,2,9
@@ -863,14 +1133,14 @@ Grand Erie Public Health,Parainfluenza (all types),2026-27,43,2026-10-25,2026-10
 Grand Erie Public Health,Respiratory syncytial virus,2026-27,43,2026-10-25,2026-10-31,0,200
 Grand Erie Public Health,SARS-CoV-2,2026-27,43,2026-10-25,2026-10-31,11,204
 Grand Erie Public Health,Seasonal human coronavirus,2026-27,43,2026-10-25,2026-10-31,0,64
-Grey Bruce Public Health,Adenovirus,2026-27,43,2026-10-25,2026-10-31,1,16
-Grey Bruce Public Health,Entero/Rhinovirus,2026-27,43,2026-10-25,2026-10-31,3,16
-Grey Bruce Public Health,Human metapneumovirus,2026-27,43,2026-10-25,2026-10-31,0,16
-Grey Bruce Public Health,Influenza A,2026-27,43,2026-10-25,2026-10-31,5,116
-Grey Bruce Public Health,Influenza B,2026-27,43,2026-10-25,2026-10-31,0,116
-Grey Bruce Public Health,Parainfluenza (all types),2026-27,43,2026-10-25,2026-10-31,0,16
-Grey Bruce Public Health,Respiratory syncytial virus,2026-27,43,2026-10-25,2026-10-31,0,116
-Grey Bruce Public Health,SARS-CoV-2,2026-27,43,2026-10-25,2026-10-31,2,116
+Grey Bruce Public Health,Adenovirus,2026-27,43,2026-10-25,2026-10-31,1,17
+Grey Bruce Public Health,Entero/Rhinovirus,2026-27,43,2026-10-25,2026-10-31,3,17
+Grey Bruce Public Health,Human metapneumovirus,2026-27,43,2026-10-25,2026-10-31,0,17
+Grey Bruce Public Health,Influenza A,2026-27,43,2026-10-25,2026-10-31,5,117
+Grey Bruce Public Health,Influenza B,2026-27,43,2026-10-25,2026-10-31,0,117
+Grey Bruce Public Health,Parainfluenza (all types),2026-27,43,2026-10-25,2026-10-31,0,17
+Grey Bruce Public Health,Respiratory syncytial virus,2026-27,43,2026-10-25,2026-10-31,0,117
+Grey Bruce Public Health,SARS-CoV-2,2026-27,43,2026-10-25,2026-10-31,2,117
 Grey Bruce Public Health,Seasonal human coronavirus,2026-27,43,2026-10-25,2026-10-31,0,11
 Halton Region Public Health,Adenovirus,2026-27,43,2026-10-25,2026-10-31,0,151
 Halton Region Public Health,Entero/Rhinovirus,2026-27,43,2026-10-25,2026-10-31,16,152
@@ -953,15 +1223,15 @@ Northwestern Health Unit,Parainfluenza (all types),2026-27,43,2026-10-25,2026-10
 Northwestern Health Unit,Respiratory syncytial virus,2026-27,43,2026-10-25,2026-10-31,0,54
 Northwestern Health Unit,SARS-CoV-2,2026-27,43,2026-10-25,2026-10-31,3,54
 Northwestern Health Unit,Seasonal human coronavirus,2026-27,43,2026-10-25,2026-10-31,0,3
-Ontario,Adenovirus,2026-27,43,2026-10-25,2026-10-31,58,3659
-Ontario,Entero/Rhinovirus,2026-27,43,2026-10-25,2026-10-31,555,4328
-Ontario,Human metapneumovirus,2026-27,43,2026-10-25,2026-10-31,15,4208
-Ontario,Influenza A,2026-27,43,2026-10-25,2026-10-31,653,9143
-Ontario,Influenza B,2026-27,43,2026-10-25,2026-10-31,20,9011
-Ontario,Parainfluenza (all types),2026-27,43,2026-10-25,2026-10-31,75,4340
-Ontario,Respiratory syncytial virus,2026-27,43,2026-10-25,2026-10-31,31,8988
-Ontario,SARS-CoV-2,2026-27,43,2026-10-25,2026-10-31,337,9104
-Ontario,Seasonal human coronavirus,2026-27,43,2026-10-25,2026-10-31,28,3528
+Ontario,Adenovirus,2026-27,43,2026-10-25,2026-10-31,58,3679
+Ontario,Entero/Rhinovirus,2026-27,43,2026-10-25,2026-10-31,556,4348
+Ontario,Human metapneumovirus,2026-27,43,2026-10-25,2026-10-31,15,4228
+Ontario,Influenza A,2026-27,43,2026-10-25,2026-10-31,655,9163
+Ontario,Influenza B,2026-27,43,2026-10-25,2026-10-31,20,9031
+Ontario,Parainfluenza (all types),2026-27,43,2026-10-25,2026-10-31,76,4360
+Ontario,Respiratory syncytial virus,2026-27,43,2026-10-25,2026-10-31,31,9008
+Ontario,SARS-CoV-2,2026-27,43,2026-10-25,2026-10-31,337,9124
+Ontario,Seasonal human coronavirus,2026-27,43,2026-10-25,2026-10-31,29,3675
 Ottawa Public Health,Adenovirus,2026-27,43,2026-10-25,2026-10-31,22,149
 Ottawa Public Health,Entero/Rhinovirus,2026-27,43,2026-10-25,2026-10-31,48,150
 Ottawa Public Health,Human metapneumovirus,2026-27,43,2026-10-25,2026-10-31,3,150
@@ -974,7 +1244,7 @@ Ottawa Public Health,Seasonal human coronavirus,2026-27,43,2026-10-25,2026-10-31
 Peel Public Health,Adenovirus,2026-27,43,2026-10-25,2026-10-31,3,325
 Peel Public Health,Entero/Rhinovirus,2026-27,43,2026-10-25,2026-10-31,51,332
 Peel Public Health,Human metapneumovirus,2026-27,43,2026-10-25,2026-10-31,2,324
-Peel Public Health,Influenza A,2026-27,43,2026-10-25,2026-10-31,126,941
+Peel Public Health,Influenza A,2026-27,43,2026-10-25,2026-10-31,127,942
 Peel Public Health,Influenza B,2026-27,43,2026-10-25,2026-10-31,7,923
 Peel Public Health,Parainfluenza (all types),2026-27,43,2026-10-25,2026-10-31,7,326
 Peel Public Health,Respiratory syncytial virus,2026-27,43,2026-10-25,2026-10-31,9,924
@@ -989,14 +1259,14 @@ Public Health Sudbury & Districts,Parainfluenza (all types),2026-27,43,2026-10-2
 Public Health Sudbury & Districts,Respiratory syncytial virus,2026-27,43,2026-10-25,2026-10-31,0,144
 Public Health Sudbury & Districts,SARS-CoV-2,2026-27,43,2026-10-25,2026-10-31,1,146
 Public Health Sudbury & Districts,Seasonal human coronavirus,2026-27,43,2026-10-25,2026-10-31,2,108
-Region of Waterloo Public Health and Paramedic Services,Adenovirus,2026-27,43,2026-10-25,2026-10-31,1,249
-Region of Waterloo Public Health and Paramedic Services,Entero/Rhinovirus,2026-27,43,2026-10-25,2026-10-31,26,249
-Region of Waterloo Public Health and Paramedic Services,Human metapneumovirus,2026-27,43,2026-10-25,2026-10-31,0,249
-Region of Waterloo Public Health and Paramedic Services,Influenza A,2026-27,43,2026-10-25,2026-10-31,31,284
-Region of Waterloo Public Health and Paramedic Services,Influenza B,2026-27,43,2026-10-25,2026-10-31,0,274
-Region of Waterloo Public Health and Paramedic Services,Parainfluenza (all types),2026-27,43,2026-10-25,2026-10-31,3,249
-Region of Waterloo Public Health and Paramedic Services,Respiratory syncytial virus,2026-27,43,2026-10-25,2026-10-31,0,274
-Region of Waterloo Public Health and Paramedic Services,SARS-CoV-2,2026-27,43,2026-10-25,2026-10-31,3,275
+Region of Waterloo Public Health and Paramedic Services,Adenovirus,2026-27,43,2026-10-25,2026-10-31,1,268
+Region of Waterloo Public Health and Paramedic Services,Entero/Rhinovirus,2026-27,43,2026-10-25,2026-10-31,27,268
+Region of Waterloo Public Health and Paramedic Services,Human metapneumovirus,2026-27,43,2026-10-25,2026-10-31,0,268
+Region of Waterloo Public Health and Paramedic Services,Influenza A,2026-27,43,2026-10-25,2026-10-31,32,302
+Region of Waterloo Public Health and Paramedic Services,Influenza B,2026-27,43,2026-10-25,2026-10-31,0,293
+Region of Waterloo Public Health and Paramedic Services,Parainfluenza (all types),2026-27,43,2026-10-25,2026-10-31,4,268
+Region of Waterloo Public Health and Paramedic Services,Respiratory syncytial virus,2026-27,43,2026-10-25,2026-10-31,0,293
+Region of Waterloo Public Health and Paramedic Services,SARS-CoV-2,2026-27,43,2026-10-25,2026-10-31,3,294
 Region of Waterloo Public Health and Paramedic Services,Seasonal human coronavirus,2026-27,43,2026-10-25,2026-10-31,0,37
 Renfrew County and District Health Unit,Adenovirus,2026-27,43,2026-10-25,2026-10-31,0,6
 Renfrew County and District Health Unit,Entero/Rhinovirus,2026-27,43,2026-10-25,2026-10-31,0,6
@@ -1051,7 +1321,7 @@ Toronto Public Health,Influenza B,2026-27,43,2026-10-25,2026-10-31,6,1846
 Toronto Public Health,Parainfluenza (all types),2026-27,43,2026-10-25,2026-10-31,21,883
 Toronto Public Health,Respiratory syncytial virus,2026-27,43,2026-10-25,2026-10-31,9,1846
 Toronto Public Health,SARS-CoV-2,2026-27,43,2026-10-25,2026-10-31,56,1842
-Toronto Public Health,Seasonal human coronavirus,2026-27,43,2026-10-25,2026-10-31,3,735
+Toronto Public Health,Seasonal human coronavirus,2026-27,43,2026-10-25,2026-10-31,4,882
 Wellington-Dufferin-Guelph Public Health,Adenovirus,2026-27,43,2026-10-25,2026-10-31,0,25
 Wellington-Dufferin-Guelph Public Health,Entero/Rhinovirus,2026-27,43,2026-10-25,2026-10-31,10,26
 Wellington-Dufferin-Guelph Public Health,Human metapneumovirus,2026-27,43,2026-10-25,2026-10-31,1,26
@@ -1223,15 +1493,15 @@ Northwestern Health Unit,Parainfluenza (all types),2026-27,42,2026-10-18,2026-10
 Northwestern Health Unit,Respiratory syncytial virus,2026-27,42,2026-10-18,2026-10-24,0,62
 Northwestern Health Unit,SARS-CoV-2,2026-27,42,2026-10-18,2026-10-24,1,64
 Northwestern Health Unit,Seasonal human coronavirus,2026-27,42,2026-10-18,2026-10-24,0,9
-Ontario,Adenovirus,2026-27,42,2026-10-18,2026-10-24,44,3738
-Ontario,Entero/Rhinovirus,2026-27,42,2026-10-18,2026-10-24,721,4377
-Ontario,Human metapneumovirus,2026-27,42,2026-10-18,2026-10-24,13,4255
-Ontario,Influenza A,2026-27,42,2026-10-18,2026-10-24,407,8874
-Ontario,Influenza B,2026-27,42,2026-10-18,2026-10-24,7,8783
-Ontario,Parainfluenza (all types),2026-27,42,2026-10-18,2026-10-24,69,4373
-Ontario,Respiratory syncytial virus,2026-27,42,2026-10-18,2026-10-24,26,8742
-Ontario,SARS-CoV-2,2026-27,42,2026-10-18,2026-10-24,294,8874
-Ontario,Seasonal human coronavirus,2026-27,42,2026-10-18,2026-10-24,18,3539
+Ontario,Adenovirus,2026-27,42,2026-10-18,2026-10-24,44,3758
+Ontario,Entero/Rhinovirus,2026-27,42,2026-10-18,2026-10-24,725,4397
+Ontario,Human metapneumovirus,2026-27,42,2026-10-18,2026-10-24,13,4275
+Ontario,Influenza A,2026-27,42,2026-10-18,2026-10-24,409,8893
+Ontario,Influenza B,2026-27,42,2026-10-18,2026-10-24,7,8803
+Ontario,Parainfluenza (all types),2026-27,42,2026-10-18,2026-10-24,69,4393
+Ontario,Respiratory syncytial virus,2026-27,42,2026-10-18,2026-10-24,26,8762
+Ontario,SARS-CoV-2,2026-27,42,2026-10-18,2026-10-24,294,8894
+Ontario,Seasonal human coronavirus,2026-27,42,2026-10-18,2026-10-24,18,3668
 Ottawa Public Health,Adenovirus,2026-27,42,2026-10-18,2026-10-24,16,176
 Ottawa Public Health,Entero/Rhinovirus,2026-27,42,2026-10-18,2026-10-24,59,176
 Ottawa Public Health,Human metapneumovirus,2026-27,42,2026-10-18,2026-10-24,2,176
@@ -1259,14 +1529,14 @@ Public Health Sudbury & Districts,Parainfluenza (all types),2026-27,42,2026-10-1
 Public Health Sudbury & Districts,Respiratory syncytial virus,2026-27,42,2026-10-18,2026-10-24,0,106
 Public Health Sudbury & Districts,SARS-CoV-2,2026-27,42,2026-10-18,2026-10-24,2,109
 Public Health Sudbury & Districts,Seasonal human coronavirus,2026-27,42,2026-10-18,2026-10-24,0,75
-Region of Waterloo Public Health and Paramedic Services,Adenovirus,2026-27,42,2026-10-18,2026-10-24,0,259
-Region of Waterloo Public Health and Paramedic Services,Entero/Rhinovirus,2026-27,42,2026-10-18,2026-10-24,31,259
-Region of Waterloo Public Health and Paramedic Services,Human metapneumovirus,2026-27,42,2026-10-18,2026-10-24,0,258
-Region of Waterloo Public Health and Paramedic Services,Influenza A,2026-27,42,2026-10-18,2026-10-24,14,284
-Region of Waterloo Public Health and Paramedic Services,Influenza B,2026-27,42,2026-10-18,2026-10-24,0,282
-Region of Waterloo Public Health and Paramedic Services,Parainfluenza (all types),2026-27,42,2026-10-18,2026-10-24,7,259
-Region of Waterloo Public Health and Paramedic Services,Respiratory syncytial virus,2026-27,42,2026-10-18,2026-10-24,1,282
-Region of Waterloo Public Health and Paramedic Services,SARS-CoV-2,2026-27,42,2026-10-18,2026-10-24,6,284
+Region of Waterloo Public Health and Paramedic Services,Adenovirus,2026-27,42,2026-10-18,2026-10-24,0,279
+Region of Waterloo Public Health and Paramedic Services,Entero/Rhinovirus,2026-27,42,2026-10-18,2026-10-24,35,279
+Region of Waterloo Public Health and Paramedic Services,Human metapneumovirus,2026-27,42,2026-10-18,2026-10-24,0,278
+Region of Waterloo Public Health and Paramedic Services,Influenza A,2026-27,42,2026-10-18,2026-10-24,16,303
+Region of Waterloo Public Health and Paramedic Services,Influenza B,2026-27,42,2026-10-18,2026-10-24,0,302
+Region of Waterloo Public Health and Paramedic Services,Parainfluenza (all types),2026-27,42,2026-10-18,2026-10-24,7,279
+Region of Waterloo Public Health and Paramedic Services,Respiratory syncytial virus,2026-27,42,2026-10-18,2026-10-24,1,302
+Region of Waterloo Public Health and Paramedic Services,SARS-CoV-2,2026-27,42,2026-10-18,2026-10-24,6,304
 Region of Waterloo Public Health and Paramedic Services,Seasonal human coronavirus,2026-27,42,2026-10-18,2026-10-24,0,34
 Renfrew County and District Health Unit,Adenovirus,2026-27,42,2026-10-18,2026-10-24,0,11
 Renfrew County and District Health Unit,Entero/Rhinovirus,2026-27,42,2026-10-18,2026-10-24,3,12
@@ -1321,7 +1591,7 @@ Toronto Public Health,Influenza B,2026-27,42,2026-10-18,2026-10-24,2,1799
 Toronto Public Health,Parainfluenza (all types),2026-27,42,2026-10-18,2026-10-24,19,900
 Toronto Public Health,Respiratory syncytial virus,2026-27,42,2026-10-18,2026-10-24,5,1798
 Toronto Public Health,SARS-CoV-2,2026-27,42,2026-10-18,2026-10-24,62,1792
-Toronto Public Health,Seasonal human coronavirus,2026-27,42,2026-10-18,2026-10-24,5,768
+Toronto Public Health,Seasonal human coronavirus,2026-27,42,2026-10-18,2026-10-24,5,897
 Wellington-Dufferin-Guelph Public Health,Adenovirus,2026-27,42,2026-10-18,2026-10-24,0,37
 Wellington-Dufferin-Guelph Public Health,Entero/Rhinovirus,2026-27,42,2026-10-18,2026-10-24,6,37
 Wellington-Dufferin-Guelph Public Health,Human metapneumovirus,2026-27,42,2026-10-18,2026-10-24,0,37
@@ -1493,15 +1763,15 @@ Northwestern Health Unit,Parainfluenza (all types),2026-27,41,2026-10-11,2026-10
 Northwestern Health Unit,Respiratory syncytial virus,2026-27,41,2026-10-11,2026-10-17,1,44
 Northwestern Health Unit,SARS-CoV-2,2026-27,41,2026-10-11,2026-10-17,1,44
 Northwestern Health Unit,Seasonal human coronavirus,2026-27,41,2026-10-11,2026-10-17,0,4
-Ontario,Adenovirus,2026-27,41,2026-10-11,2026-10-17,30,3904
-Ontario,Entero/Rhinovirus,2026-27,41,2026-10-11,2026-10-17,801,4503
-Ontario,Human metapneumovirus,2026-27,41,2026-10-11,2026-10-17,22,4343
-Ontario,Influenza A,2026-27,41,2026-10-11,2026-10-17,323,8995
-Ontario,Influenza B,2026-27,41,2026-10-11,2026-10-17,7,8897
-Ontario,Parainfluenza (all types),2026-27,41,2026-10-11,2026-10-17,58,4510
-Ontario,Respiratory syncytial virus,2026-27,41,2026-10-11,2026-10-17,19,8843
-Ontario,SARS-CoV-2,2026-27,41,2026-10-11,2026-10-17,313,9016
-Ontario,Seasonal human coronavirus,2026-27,41,2026-10-11,2026-10-17,13,3560
+Ontario,Adenovirus,2026-27,41,2026-10-11,2026-10-17,30,3927
+Ontario,Entero/Rhinovirus,2026-27,41,2026-10-11,2026-10-17,805,4526
+Ontario,Human metapneumovirus,2026-27,41,2026-10-11,2026-10-17,22,4366
+Ontario,Influenza A,2026-27,41,2026-10-11,2026-10-17,323,9018
+Ontario,Influenza B,2026-27,41,2026-10-11,2026-10-17,7,8920
+Ontario,Parainfluenza (all types),2026-27,41,2026-10-11,2026-10-17,59,4533
+Ontario,Respiratory syncytial virus,2026-27,41,2026-10-11,2026-10-17,19,8866
+Ontario,SARS-CoV-2,2026-27,41,2026-10-11,2026-10-17,313,9039
+Ontario,Seasonal human coronavirus,2026-27,41,2026-10-11,2026-10-17,14,3607
 Ottawa Public Health,Adenovirus,2026-27,41,2026-10-11,2026-10-17,8,155
 Ottawa Public Health,Entero/Rhinovirus,2026-27,41,2026-10-11,2026-10-17,67,156
 Ottawa Public Health,Human metapneumovirus,2026-27,41,2026-10-11,2026-10-17,0,156
@@ -1529,14 +1799,14 @@ Public Health Sudbury & Districts,Parainfluenza (all types),2026-27,41,2026-10-1
 Public Health Sudbury & Districts,Respiratory syncytial virus,2026-27,41,2026-10-11,2026-10-17,0,131
 Public Health Sudbury & Districts,SARS-CoV-2,2026-27,41,2026-10-11,2026-10-17,2,135
 Public Health Sudbury & Districts,Seasonal human coronavirus,2026-27,41,2026-10-11,2026-10-17,2,112
-Region of Waterloo Public Health and Paramedic Services,Adenovirus,2026-27,41,2026-10-11,2026-10-17,0,281
-Region of Waterloo Public Health and Paramedic Services,Entero/Rhinovirus,2026-27,41,2026-10-11,2026-10-17,44,281
-Region of Waterloo Public Health and Paramedic Services,Human metapneumovirus,2026-27,41,2026-10-11,2026-10-17,1,280
-Region of Waterloo Public Health and Paramedic Services,Influenza A,2026-27,41,2026-10-11,2026-10-17,8,300
-Region of Waterloo Public Health and Paramedic Services,Influenza B,2026-27,41,2026-10-11,2026-10-17,0,296
-Region of Waterloo Public Health and Paramedic Services,Parainfluenza (all types),2026-27,41,2026-10-11,2026-10-17,3,281
-Region of Waterloo Public Health and Paramedic Services,Respiratory syncytial virus,2026-27,41,2026-10-11,2026-10-17,0,296
-Region of Waterloo Public Health and Paramedic Services,SARS-CoV-2,2026-27,41,2026-10-11,2026-10-17,13,296
+Region of Waterloo Public Health and Paramedic Services,Adenovirus,2026-27,41,2026-10-11,2026-10-17,0,302
+Region of Waterloo Public Health and Paramedic Services,Entero/Rhinovirus,2026-27,41,2026-10-11,2026-10-17,47,302
+Region of Waterloo Public Health and Paramedic Services,Human metapneumovirus,2026-27,41,2026-10-11,2026-10-17,1,301
+Region of Waterloo Public Health and Paramedic Services,Influenza A,2026-27,41,2026-10-11,2026-10-17,8,321
+Region of Waterloo Public Health and Paramedic Services,Influenza B,2026-27,41,2026-10-11,2026-10-17,0,317
+Region of Waterloo Public Health and Paramedic Services,Parainfluenza (all types),2026-27,41,2026-10-11,2026-10-17,4,302
+Region of Waterloo Public Health and Paramedic Services,Respiratory syncytial virus,2026-27,41,2026-10-11,2026-10-17,0,317
+Region of Waterloo Public Health and Paramedic Services,SARS-CoV-2,2026-27,41,2026-10-11,2026-10-17,13,317
 Region of Waterloo Public Health and Paramedic Services,Seasonal human coronavirus,2026-27,41,2026-10-11,2026-10-17,0,21
 Renfrew County and District Health Unit,Adenovirus,2026-27,41,2026-10-11,2026-10-17,0,14
 Renfrew County and District Health Unit,Entero/Rhinovirus,2026-27,41,2026-10-11,2026-10-17,6,14
@@ -1591,15 +1861,15 @@ Toronto Public Health,Influenza B,2026-27,41,2026-10-11,2026-10-17,0,1787
 Toronto Public Health,Parainfluenza (all types),2026-27,41,2026-10-11,2026-10-17,10,873
 Toronto Public Health,Respiratory syncytial virus,2026-27,41,2026-10-11,2026-10-17,1,1774
 Toronto Public Health,SARS-CoV-2,2026-27,41,2026-10-11,2026-10-17,75,1766
-Toronto Public Health,Seasonal human coronavirus,2026-27,41,2026-10-11,2026-10-17,6,781
-Wellington-Dufferin-Guelph Public Health,Adenovirus,2026-27,41,2026-10-11,2026-10-17,0,34
-Wellington-Dufferin-Guelph Public Health,Entero/Rhinovirus,2026-27,41,2026-10-11,2026-10-17,13,34
-Wellington-Dufferin-Guelph Public Health,Human metapneumovirus,2026-27,41,2026-10-11,2026-10-17,0,32
-Wellington-Dufferin-Guelph Public Health,Influenza A,2026-27,41,2026-10-11,2026-10-17,6,205
-Wellington-Dufferin-Guelph Public Health,Influenza B,2026-27,41,2026-10-11,2026-10-17,1,205
-Wellington-Dufferin-Guelph Public Health,Parainfluenza (all types),2026-27,41,2026-10-11,2026-10-17,0,34
-Wellington-Dufferin-Guelph Public Health,Respiratory syncytial virus,2026-27,41,2026-10-11,2026-10-17,2,204
-Wellington-Dufferin-Guelph Public Health,SARS-CoV-2,2026-27,41,2026-10-11,2026-10-17,7,205
+Toronto Public Health,Seasonal human coronavirus,2026-27,41,2026-10-11,2026-10-17,7,828
+Wellington-Dufferin-Guelph Public Health,Adenovirus,2026-27,41,2026-10-11,2026-10-17,0,36
+Wellington-Dufferin-Guelph Public Health,Entero/Rhinovirus,2026-27,41,2026-10-11,2026-10-17,14,36
+Wellington-Dufferin-Guelph Public Health,Human metapneumovirus,2026-27,41,2026-10-11,2026-10-17,0,34
+Wellington-Dufferin-Guelph Public Health,Influenza A,2026-27,41,2026-10-11,2026-10-17,6,207
+Wellington-Dufferin-Guelph Public Health,Influenza B,2026-27,41,2026-10-11,2026-10-17,1,207
+Wellington-Dufferin-Guelph Public Health,Parainfluenza (all types),2026-27,41,2026-10-11,2026-10-17,0,36
+Wellington-Dufferin-Guelph Public Health,Respiratory syncytial virus,2026-27,41,2026-10-11,2026-10-17,2,206
+Wellington-Dufferin-Guelph Public Health,SARS-CoV-2,2026-27,41,2026-10-11,2026-10-17,7,207
 Wellington-Dufferin-Guelph Public Health,Seasonal human coronavirus,2026-27,41,2026-10-11,2026-10-17,0,25
 Windsor-Essex County Health Unit,Adenovirus,2026-27,41,2026-10-11,2026-10-17,0,26
 Windsor-Essex County Health Unit,Entero/Rhinovirus,2026-27,41,2026-10-11,2026-10-17,9,26
@@ -1664,14 +1934,14 @@ Eastern Ontario Health Unit,Parainfluenza (all types),2026-27,40,2026-10-04,2026
 Eastern Ontario Health Unit,Respiratory syncytial virus,2026-27,40,2026-10-04,2026-10-10,0,207
 Eastern Ontario Health Unit,SARS-CoV-2,2026-27,40,2026-10-04,2026-10-10,5,207
 Eastern Ontario Health Unit,Seasonal human coronavirus,2026-27,40,2026-10-04,2026-10-10,0,22
-Grand Erie Public Health,Adenovirus,2026-27,40,2026-10-04,2026-10-10,0,178
-Grand Erie Public Health,Entero/Rhinovirus,2026-27,40,2026-10-04,2026-10-10,25,178
-Grand Erie Public Health,Human metapneumovirus,2026-27,40,2026-10-04,2026-10-10,0,64
-Grand Erie Public Health,Influenza A,2026-27,40,2026-10-04,2026-10-10,8,193
-Grand Erie Public Health,Influenza B,2026-27,40,2026-10-04,2026-10-10,0,193
-Grand Erie Public Health,Parainfluenza (all types),2026-27,40,2026-10-04,2026-10-10,1,178
-Grand Erie Public Health,Respiratory syncytial virus,2026-27,40,2026-10-04,2026-10-10,0,193
-Grand Erie Public Health,SARS-CoV-2,2026-27,40,2026-10-04,2026-10-10,6,196
+Grand Erie Public Health,Adenovirus,2026-27,40,2026-10-04,2026-10-10,0,180
+Grand Erie Public Health,Entero/Rhinovirus,2026-27,40,2026-10-04,2026-10-10,26,180
+Grand Erie Public Health,Human metapneumovirus,2026-27,40,2026-10-04,2026-10-10,0,66
+Grand Erie Public Health,Influenza A,2026-27,40,2026-10-04,2026-10-10,8,195
+Grand Erie Public Health,Influenza B,2026-27,40,2026-10-04,2026-10-10,0,195
+Grand Erie Public Health,Parainfluenza (all types),2026-27,40,2026-10-04,2026-10-10,1,180
+Grand Erie Public Health,Respiratory syncytial virus,2026-27,40,2026-10-04,2026-10-10,0,195
+Grand Erie Public Health,SARS-CoV-2,2026-27,40,2026-10-04,2026-10-10,6,198
 Grand Erie Public Health,Seasonal human coronavirus,2026-27,40,2026-10-04,2026-10-10,0,57
 Grey Bruce Public Health,Adenovirus,2026-27,40,2026-10-04,2026-10-10,0,10
 Grey Bruce Public Health,Entero/Rhinovirus,2026-27,40,2026-10-04,2026-10-10,5,10
@@ -1763,14 +2033,14 @@ Northwestern Health Unit,Parainfluenza (all types),2026-27,40,2026-10-04,2026-10
 Northwestern Health Unit,Respiratory syncytial virus,2026-27,40,2026-10-04,2026-10-10,0,41
 Northwestern Health Unit,SARS-CoV-2,2026-27,40,2026-10-04,2026-10-10,3,41
 Northwestern Health Unit,Seasonal human coronavirus,2026-27,40,2026-10-04,2026-10-10,0,3
-Ontario,Adenovirus,2026-27,40,2026-10-04,2026-10-10,29,3648
-Ontario,Entero/Rhinovirus,2026-27,40,2026-10-04,2026-10-10,846,4245
-Ontario,Human metapneumovirus,2026-27,40,2026-10-04,2026-10-10,21,4110
-Ontario,Influenza A,2026-27,40,2026-10-04,2026-10-10,232,8421
-Ontario,Influenza B,2026-27,40,2026-10-04,2026-10-10,6,8353
-Ontario,Parainfluenza (all types),2026-27,40,2026-10-04,2026-10-10,57,4244
-Ontario,Respiratory syncytial virus,2026-27,40,2026-10-04,2026-10-10,17,8293
-Ontario,SARS-CoV-2,2026-27,40,2026-10-04,2026-10-10,254,8561
+Ontario,Adenovirus,2026-27,40,2026-10-04,2026-10-10,29,3674
+Ontario,Entero/Rhinovirus,2026-27,40,2026-10-04,2026-10-10,854,4271
+Ontario,Human metapneumovirus,2026-27,40,2026-10-04,2026-10-10,21,4136
+Ontario,Influenza A,2026-27,40,2026-10-04,2026-10-10,232,8447
+Ontario,Influenza B,2026-27,40,2026-10-04,2026-10-10,6,8379
+Ontario,Parainfluenza (all types),2026-27,40,2026-10-04,2026-10-10,57,4270
+Ontario,Respiratory syncytial virus,2026-27,40,2026-10-04,2026-10-10,17,8319
+Ontario,SARS-CoV-2,2026-27,40,2026-10-04,2026-10-10,254,8587
 Ontario,Seasonal human coronavirus,2026-27,40,2026-10-04,2026-10-10,15,3350
 Ottawa Public Health,Adenovirus,2026-27,40,2026-10-04,2026-10-10,7,135
 Ottawa Public Health,Entero/Rhinovirus,2026-27,40,2026-10-04,2026-10-10,51,136
@@ -1799,14 +2069,14 @@ Public Health Sudbury & Districts,Parainfluenza (all types),2026-27,40,2026-10-0
 Public Health Sudbury & Districts,Respiratory syncytial virus,2026-27,40,2026-10-04,2026-10-10,0,148
 Public Health Sudbury & Districts,SARS-CoV-2,2026-27,40,2026-10-04,2026-10-10,0,149
 Public Health Sudbury & Districts,Seasonal human coronavirus,2026-27,40,2026-10-04,2026-10-10,1,121
-Region of Waterloo Public Health and Paramedic Services,Adenovirus,2026-27,40,2026-10-04,2026-10-10,1,280
-Region of Waterloo Public Health and Paramedic Services,Entero/Rhinovirus,2026-27,40,2026-10-04,2026-10-10,42,280
-Region of Waterloo Public Health and Paramedic Services,Human metapneumovirus,2026-27,40,2026-10-04,2026-10-10,2,278
-Region of Waterloo Public Health and Paramedic Services,Influenza A,2026-27,40,2026-10-04,2026-10-10,5,313
-Region of Waterloo Public Health and Paramedic Services,Influenza B,2026-27,40,2026-10-04,2026-10-10,0,313
-Region of Waterloo Public Health and Paramedic Services,Parainfluenza (all types),2026-27,40,2026-10-04,2026-10-10,7,280
-Region of Waterloo Public Health and Paramedic Services,Respiratory syncytial virus,2026-27,40,2026-10-04,2026-10-10,0,313
-Region of Waterloo Public Health and Paramedic Services,SARS-CoV-2,2026-27,40,2026-10-04,2026-10-10,20,314
+Region of Waterloo Public Health and Paramedic Services,Adenovirus,2026-27,40,2026-10-04,2026-10-10,1,301
+Region of Waterloo Public Health and Paramedic Services,Entero/Rhinovirus,2026-27,40,2026-10-04,2026-10-10,49,301
+Region of Waterloo Public Health and Paramedic Services,Human metapneumovirus,2026-27,40,2026-10-04,2026-10-10,2,299
+Region of Waterloo Public Health and Paramedic Services,Influenza A,2026-27,40,2026-10-04,2026-10-10,5,334
+Region of Waterloo Public Health and Paramedic Services,Influenza B,2026-27,40,2026-10-04,2026-10-10,0,334
+Region of Waterloo Public Health and Paramedic Services,Parainfluenza (all types),2026-27,40,2026-10-04,2026-10-10,7,301
+Region of Waterloo Public Health and Paramedic Services,Respiratory syncytial virus,2026-27,40,2026-10-04,2026-10-10,0,334
+Region of Waterloo Public Health and Paramedic Services,SARS-CoV-2,2026-27,40,2026-10-04,2026-10-10,20,335
 Region of Waterloo Public Health and Paramedic Services,Seasonal human coronavirus,2026-27,40,2026-10-04,2026-10-10,0,22
 Renfrew County and District Health Unit,Adenovirus,2026-27,40,2026-10-04,2026-10-10,0,7
 Renfrew County and District Health Unit,Entero/Rhinovirus,2026-27,40,2026-10-04,2026-10-10,2,7
@@ -1862,14 +2132,14 @@ Toronto Public Health,Parainfluenza (all types),2026-27,40,2026-10-04,2026-10-10
 Toronto Public Health,Respiratory syncytial virus,2026-27,40,2026-10-04,2026-10-10,4,1745
 Toronto Public Health,SARS-CoV-2,2026-27,40,2026-10-04,2026-10-10,73,1756
 Toronto Public Health,Seasonal human coronavirus,2026-27,40,2026-10-04,2026-10-10,5,738
-Wellington-Dufferin-Guelph Public Health,Adenovirus,2026-27,40,2026-10-04,2026-10-10,0,23
-Wellington-Dufferin-Guelph Public Health,Entero/Rhinovirus,2026-27,40,2026-10-04,2026-10-10,5,23
-Wellington-Dufferin-Guelph Public Health,Human metapneumovirus,2026-27,40,2026-10-04,2026-10-10,0,23
-Wellington-Dufferin-Guelph Public Health,Influenza A,2026-27,40,2026-10-04,2026-10-10,2,140
-Wellington-Dufferin-Guelph Public Health,Influenza B,2026-27,40,2026-10-04,2026-10-10,0,140
-Wellington-Dufferin-Guelph Public Health,Parainfluenza (all types),2026-27,40,2026-10-04,2026-10-10,0,23
-Wellington-Dufferin-Guelph Public Health,Respiratory syncytial virus,2026-27,40,2026-10-04,2026-10-10,5,140
-Wellington-Dufferin-Guelph Public Health,SARS-CoV-2,2026-27,40,2026-10-04,2026-10-10,7,214
+Wellington-Dufferin-Guelph Public Health,Adenovirus,2026-27,40,2026-10-04,2026-10-10,0,26
+Wellington-Dufferin-Guelph Public Health,Entero/Rhinovirus,2026-27,40,2026-10-04,2026-10-10,5,26
+Wellington-Dufferin-Guelph Public Health,Human metapneumovirus,2026-27,40,2026-10-04,2026-10-10,0,26
+Wellington-Dufferin-Guelph Public Health,Influenza A,2026-27,40,2026-10-04,2026-10-10,2,143
+Wellington-Dufferin-Guelph Public Health,Influenza B,2026-27,40,2026-10-04,2026-10-10,0,143
+Wellington-Dufferin-Guelph Public Health,Parainfluenza (all types),2026-27,40,2026-10-04,2026-10-10,0,26
+Wellington-Dufferin-Guelph Public Health,Respiratory syncytial virus,2026-27,40,2026-10-04,2026-10-10,5,143
+Wellington-Dufferin-Guelph Public Health,SARS-CoV-2,2026-27,40,2026-10-04,2026-10-10,7,217
 Wellington-Dufferin-Guelph Public Health,Seasonal human coronavirus,2026-27,40,2026-10-04,2026-10-10,1,16
 Windsor-Essex County Health Unit,Adenovirus,2026-27,40,2026-10-04,2026-10-10,0,26
 Windsor-Essex County Health Unit,Entero/Rhinovirus,2026-27,40,2026-10-04,2026-10-10,8,26
@@ -1925,7 +2195,7 @@ Durham Region Health Department,Parainfluenza (all types),2026-27,39,2026-09-27,
 Durham Region Health Department,Respiratory syncytial virus,2026-27,39,2026-09-27,2026-10-03,2,330
 Durham Region Health Department,SARS-CoV-2,2026-27,39,2026-09-27,2026-10-03,17,330
 Durham Region Health Department,Seasonal human coronavirus,2026-27,39,2026-09-27,2026-10-03,0,81
-Eastern Ontario Health Unit,Adenovirus,2026-27,39,2026-09-27,2026-10-03,0,20
+Eastern Ontario Health Unit,Adenovirus,2026-27,39,2026-09-27,2026-10-03,0,21
 Eastern Ontario Health Unit,Entero/Rhinovirus,2026-27,39,2026-09-27,2026-10-03,13,21
 Eastern Ontario Health Unit,Human metapneumovirus,2026-27,39,2026-09-27,2026-10-03,0,21
 Eastern Ontario Health Unit,Influenza A,2026-27,39,2026-09-27,2026-10-03,3,172
@@ -2033,14 +2303,14 @@ Northwestern Health Unit,Parainfluenza (all types),2026-27,39,2026-09-27,2026-10
 Northwestern Health Unit,Respiratory syncytial virus,2026-27,39,2026-09-27,2026-10-03,0,47
 Northwestern Health Unit,SARS-CoV-2,2026-27,39,2026-09-27,2026-10-03,1,48
 Northwestern Health Unit,Seasonal human coronavirus,2026-27,39,2026-09-27,2026-10-03,0,7
-Ontario,Adenovirus,2026-27,39,2026-09-27,2026-10-03,17,3739
-Ontario,Entero/Rhinovirus,2026-27,39,2026-09-27,2026-10-03,903,4254
-Ontario,Human metapneumovirus,2026-27,39,2026-09-27,2026-10-03,22,4175
-Ontario,Influenza A,2026-27,39,2026-09-27,2026-10-03,286,8236
-Ontario,Influenza B,2026-27,39,2026-09-27,2026-10-03,6,8157
-Ontario,Parainfluenza (all types),2026-27,39,2026-09-27,2026-10-03,64,4254
-Ontario,Respiratory syncytial virus,2026-27,39,2026-09-27,2026-10-03,18,8087
-Ontario,SARS-CoV-2,2026-27,39,2026-09-27,2026-10-03,305,8409
+Ontario,Adenovirus,2026-27,39,2026-09-27,2026-10-03,17,3767
+Ontario,Entero/Rhinovirus,2026-27,39,2026-09-27,2026-10-03,907,4281
+Ontario,Human metapneumovirus,2026-27,39,2026-09-27,2026-10-03,23,4202
+Ontario,Influenza A,2026-27,39,2026-09-27,2026-10-03,286,8263
+Ontario,Influenza B,2026-27,39,2026-09-27,2026-10-03,6,8184
+Ontario,Parainfluenza (all types),2026-27,39,2026-09-27,2026-10-03,64,4281
+Ontario,Respiratory syncytial virus,2026-27,39,2026-09-27,2026-10-03,18,8114
+Ontario,SARS-CoV-2,2026-27,39,2026-09-27,2026-10-03,309,8436
 Ontario,Seasonal human coronavirus,2026-27,39,2026-09-27,2026-10-03,18,3390
 Ottawa Public Health,Adenovirus,2026-27,39,2026-09-27,2026-10-03,3,126
 Ottawa Public Health,Entero/Rhinovirus,2026-27,39,2026-09-27,2026-10-03,59,127
@@ -2069,14 +2339,14 @@ Public Health Sudbury & Districts,Parainfluenza (all types),2026-27,39,2026-09-2
 Public Health Sudbury & Districts,Respiratory syncytial virus,2026-27,39,2026-09-27,2026-10-03,0,135
 Public Health Sudbury & Districts,SARS-CoV-2,2026-27,39,2026-09-27,2026-10-03,0,140
 Public Health Sudbury & Districts,Seasonal human coronavirus,2026-27,39,2026-09-27,2026-10-03,0,93
-Region of Waterloo Public Health and Paramedic Services,Adenovirus,2026-27,39,2026-09-27,2026-10-03,0,327
-Region of Waterloo Public Health and Paramedic Services,Entero/Rhinovirus,2026-27,39,2026-09-27,2026-10-03,52,327
-Region of Waterloo Public Health and Paramedic Services,Human metapneumovirus,2026-27,39,2026-09-27,2026-10-03,1,327
-Region of Waterloo Public Health and Paramedic Services,Influenza A,2026-27,39,2026-09-27,2026-10-03,16,351
-Region of Waterloo Public Health and Paramedic Services,Influenza B,2026-27,39,2026-09-27,2026-10-03,0,346
-Region of Waterloo Public Health and Paramedic Services,Parainfluenza (all types),2026-27,39,2026-09-27,2026-10-03,0,327
-Region of Waterloo Public Health and Paramedic Services,Respiratory syncytial virus,2026-27,39,2026-09-27,2026-10-03,0,346
-Region of Waterloo Public Health and Paramedic Services,SARS-CoV-2,2026-27,39,2026-09-27,2026-10-03,11,351
+Region of Waterloo Public Health and Paramedic Services,Adenovirus,2026-27,39,2026-09-27,2026-10-03,0,348
+Region of Waterloo Public Health and Paramedic Services,Entero/Rhinovirus,2026-27,39,2026-09-27,2026-10-03,54,348
+Region of Waterloo Public Health and Paramedic Services,Human metapneumovirus,2026-27,39,2026-09-27,2026-10-03,2,348
+Region of Waterloo Public Health and Paramedic Services,Influenza A,2026-27,39,2026-09-27,2026-10-03,16,372
+Region of Waterloo Public Health and Paramedic Services,Influenza B,2026-27,39,2026-09-27,2026-10-03,0,367
+Region of Waterloo Public Health and Paramedic Services,Parainfluenza (all types),2026-27,39,2026-09-27,2026-10-03,0,348
+Region of Waterloo Public Health and Paramedic Services,Respiratory syncytial virus,2026-27,39,2026-09-27,2026-10-03,0,367
+Region of Waterloo Public Health and Paramedic Services,SARS-CoV-2,2026-27,39,2026-09-27,2026-10-03,13,372
 Region of Waterloo Public Health and Paramedic Services,Seasonal human coronavirus,2026-27,39,2026-09-27,2026-10-03,0,26
 Renfrew County and District Health Unit,Adenovirus,2026-27,39,2026-09-27,2026-10-03,0,5
 Renfrew County and District Health Unit,Entero/Rhinovirus,2026-27,39,2026-09-27,2026-10-03,2,5
@@ -2105,14 +2375,14 @@ South East Public Health,Parainfluenza (all types),2026-27,39,2026-09-27,2026-10
 South East Public Health,Respiratory syncytial virus,2026-27,39,2026-09-27,2026-10-03,1,441
 South East Public Health,SARS-CoV-2,2026-27,39,2026-09-27,2026-10-03,15,444
 South East Public Health,Seasonal human coronavirus,2026-27,39,2026-09-27,2026-10-03,1,303
-Southwestern Public Health,Adenovirus,2026-27,39,2026-09-27,2026-10-03,0,24
-Southwestern Public Health,Entero/Rhinovirus,2026-27,39,2026-09-27,2026-10-03,7,25
-Southwestern Public Health,Human metapneumovirus,2026-27,39,2026-09-27,2026-10-03,0,25
-Southwestern Public Health,Influenza A,2026-27,39,2026-09-27,2026-10-03,7,57
-Southwestern Public Health,Influenza B,2026-27,39,2026-09-27,2026-10-03,0,57
-Southwestern Public Health,Parainfluenza (all types),2026-27,39,2026-09-27,2026-10-03,0,25
-Southwestern Public Health,Respiratory syncytial virus,2026-27,39,2026-09-27,2026-10-03,0,56
-Southwestern Public Health,SARS-CoV-2,2026-27,39,2026-09-27,2026-10-03,3,58
+Southwestern Public Health,Adenovirus,2026-27,39,2026-09-27,2026-10-03,0,25
+Southwestern Public Health,Entero/Rhinovirus,2026-27,39,2026-09-27,2026-10-03,8,26
+Southwestern Public Health,Human metapneumovirus,2026-27,39,2026-09-27,2026-10-03,0,26
+Southwestern Public Health,Influenza A,2026-27,39,2026-09-27,2026-10-03,7,58
+Southwestern Public Health,Influenza B,2026-27,39,2026-09-27,2026-10-03,0,58
+Southwestern Public Health,Parainfluenza (all types),2026-27,39,2026-09-27,2026-10-03,0,26
+Southwestern Public Health,Respiratory syncytial virus,2026-27,39,2026-09-27,2026-10-03,0,57
+Southwestern Public Health,SARS-CoV-2,2026-27,39,2026-09-27,2026-10-03,3,59
 Southwestern Public Health,Seasonal human coronavirus,2026-27,39,2026-09-27,2026-10-03,0,13
 Thunder Bay District Health Unit,Adenovirus,2026-27,39,2026-09-27,2026-10-03,1,47
 Thunder Bay District Health Unit,Entero/Rhinovirus,2026-27,39,2026-09-27,2026-10-03,24,47
@@ -2132,14 +2402,14 @@ Toronto Public Health,Parainfluenza (all types),2026-27,39,2026-09-27,2026-10-03
 Toronto Public Health,Respiratory syncytial virus,2026-27,39,2026-09-27,2026-10-03,2,1779
 Toronto Public Health,SARS-CoV-2,2026-27,39,2026-09-27,2026-10-03,83,1788
 Toronto Public Health,Seasonal human coronavirus,2026-27,39,2026-09-27,2026-10-03,5,823
-Wellington-Dufferin-Guelph Public Health,Adenovirus,2026-27,39,2026-09-27,2026-10-03,1,42
-Wellington-Dufferin-Guelph Public Health,Entero/Rhinovirus,2026-27,39,2026-09-27,2026-10-03,12,42
-Wellington-Dufferin-Guelph Public Health,Human metapneumovirus,2026-27,39,2026-09-27,2026-10-03,0,42
-Wellington-Dufferin-Guelph Public Health,Influenza A,2026-27,39,2026-09-27,2026-10-03,6,103
-Wellington-Dufferin-Guelph Public Health,Influenza B,2026-27,39,2026-09-27,2026-10-03,0,103
-Wellington-Dufferin-Guelph Public Health,Parainfluenza (all types),2026-27,39,2026-09-27,2026-10-03,0,42
-Wellington-Dufferin-Guelph Public Health,Respiratory syncytial virus,2026-27,39,2026-09-27,2026-10-03,3,102
-Wellington-Dufferin-Guelph Public Health,SARS-CoV-2,2026-27,39,2026-09-27,2026-10-03,7,223
+Wellington-Dufferin-Guelph Public Health,Adenovirus,2026-27,39,2026-09-27,2026-10-03,1,47
+Wellington-Dufferin-Guelph Public Health,Entero/Rhinovirus,2026-27,39,2026-09-27,2026-10-03,13,47
+Wellington-Dufferin-Guelph Public Health,Human metapneumovirus,2026-27,39,2026-09-27,2026-10-03,0,47
+Wellington-Dufferin-Guelph Public Health,Influenza A,2026-27,39,2026-09-27,2026-10-03,6,108
+Wellington-Dufferin-Guelph Public Health,Influenza B,2026-27,39,2026-09-27,2026-10-03,0,108
+Wellington-Dufferin-Guelph Public Health,Parainfluenza (all types),2026-27,39,2026-09-27,2026-10-03,0,47
+Wellington-Dufferin-Guelph Public Health,Respiratory syncytial virus,2026-27,39,2026-09-27,2026-10-03,3,107
+Wellington-Dufferin-Guelph Public Health,SARS-CoV-2,2026-27,39,2026-09-27,2026-10-03,9,228
 Wellington-Dufferin-Guelph Public Health,Seasonal human coronavirus,2026-27,39,2026-09-27,2026-10-03,0,33
 Windsor-Essex County Health Unit,Adenovirus,2026-27,39,2026-09-27,2026-10-03,0,39
 Windsor-Essex County Health Unit,Entero/Rhinovirus,2026-27,39,2026-09-27,2026-10-03,20,39
@@ -2303,14 +2573,14 @@ Northwestern Health Unit,Parainfluenza (all types),2026-27,38,2026-09-20,2026-09
 Northwestern Health Unit,Respiratory syncytial virus,2026-27,38,2026-09-20,2026-09-26,0,42
 Northwestern Health Unit,SARS-CoV-2,2026-27,38,2026-09-20,2026-09-26,1,42
 Northwestern Health Unit,Seasonal human coronavirus,2026-27,38,2026-09-20,2026-09-26,0,6
-Ontario,Adenovirus,2026-27,38,2026-09-20,2026-09-26,8,3242
-Ontario,Entero/Rhinovirus,2026-27,38,2026-09-20,2026-09-26,743,3753
-Ontario,Human metapneumovirus,2026-27,38,2026-09-20,2026-09-26,19,3718
-Ontario,Influenza A,2026-27,38,2026-09-20,2026-09-26,233,7424
-Ontario,Influenza B,2026-27,38,2026-09-20,2026-09-26,2,7335
-Ontario,Parainfluenza (all types),2026-27,38,2026-09-20,2026-09-26,66,3761
-Ontario,Respiratory syncytial virus,2026-27,38,2026-09-20,2026-09-26,8,7280
-Ontario,SARS-CoV-2,2026-27,38,2026-09-20,2026-09-26,217,7526
+Ontario,Adenovirus,2026-27,38,2026-09-20,2026-09-26,8,3255
+Ontario,Entero/Rhinovirus,2026-27,38,2026-09-20,2026-09-26,746,3766
+Ontario,Human metapneumovirus,2026-27,38,2026-09-20,2026-09-26,19,3731
+Ontario,Influenza A,2026-27,38,2026-09-20,2026-09-26,233,7437
+Ontario,Influenza B,2026-27,38,2026-09-20,2026-09-26,2,7347
+Ontario,Parainfluenza (all types),2026-27,38,2026-09-20,2026-09-26,66,3774
+Ontario,Respiratory syncytial virus,2026-27,38,2026-09-20,2026-09-26,8,7293
+Ontario,SARS-CoV-2,2026-27,38,2026-09-20,2026-09-26,219,7539
 Ontario,Seasonal human coronavirus,2026-27,38,2026-09-20,2026-09-26,9,3088
 Ottawa Public Health,Adenovirus,2026-27,38,2026-09-20,2026-09-26,5,122
 Ottawa Public Health,Entero/Rhinovirus,2026-27,38,2026-09-20,2026-09-26,68,125
@@ -2325,7 +2595,7 @@ Peel Public Health,Adenovirus,2026-27,38,2026-09-20,2026-09-26,0,284
 Peel Public Health,Entero/Rhinovirus,2026-27,38,2026-09-20,2026-09-26,64,300
 Peel Public Health,Human metapneumovirus,2026-27,38,2026-09-20,2026-09-26,3,287
 Peel Public Health,Influenza A,2026-27,38,2026-09-20,2026-09-26,34,745
-Peel Public Health,Influenza B,2026-27,38,2026-09-20,2026-09-26,0,742
+Peel Public Health,Influenza B,2026-27,38,2026-09-20,2026-09-26,0,741
 Peel Public Health,Parainfluenza (all types),2026-27,38,2026-09-20,2026-09-26,7,288
 Peel Public Health,Respiratory syncytial virus,2026-27,38,2026-09-20,2026-09-26,1,741
 Peel Public Health,SARS-CoV-2,2026-27,38,2026-09-20,2026-09-26,29,729
@@ -2339,14 +2609,14 @@ Public Health Sudbury & Districts,Parainfluenza (all types),2026-27,38,2026-09-2
 Public Health Sudbury & Districts,Respiratory syncytial virus,2026-27,38,2026-09-20,2026-09-26,0,129
 Public Health Sudbury & Districts,SARS-CoV-2,2026-27,38,2026-09-20,2026-09-26,0,135
 Public Health Sudbury & Districts,Seasonal human coronavirus,2026-27,38,2026-09-20,2026-09-26,0,86
-Region of Waterloo Public Health and Paramedic Services,Adenovirus,2026-27,38,2026-09-20,2026-09-26,0,231
-Region of Waterloo Public Health and Paramedic Services,Entero/Rhinovirus,2026-27,38,2026-09-20,2026-09-26,25,233
-Region of Waterloo Public Health and Paramedic Services,Human metapneumovirus,2026-27,38,2026-09-20,2026-09-26,0,231
-Region of Waterloo Public Health and Paramedic Services,Influenza A,2026-27,38,2026-09-20,2026-09-26,11,264
-Region of Waterloo Public Health and Paramedic Services,Influenza B,2026-27,38,2026-09-20,2026-09-26,0,258
-Region of Waterloo Public Health and Paramedic Services,Parainfluenza (all types),2026-27,38,2026-09-20,2026-09-26,3,233
-Region of Waterloo Public Health and Paramedic Services,Respiratory syncytial virus,2026-27,38,2026-09-20,2026-09-26,0,258
-Region of Waterloo Public Health and Paramedic Services,SARS-CoV-2,2026-27,38,2026-09-20,2026-09-26,13,263
+Region of Waterloo Public Health and Paramedic Services,Adenovirus,2026-27,38,2026-09-20,2026-09-26,0,244
+Region of Waterloo Public Health and Paramedic Services,Entero/Rhinovirus,2026-27,38,2026-09-20,2026-09-26,28,246
+Region of Waterloo Public Health and Paramedic Services,Human metapneumovirus,2026-27,38,2026-09-20,2026-09-26,0,244
+Region of Waterloo Public Health and Paramedic Services,Influenza A,2026-27,38,2026-09-20,2026-09-26,11,277
+Region of Waterloo Public Health and Paramedic Services,Influenza B,2026-27,38,2026-09-20,2026-09-26,0,271
+Region of Waterloo Public Health and Paramedic Services,Parainfluenza (all types),2026-27,38,2026-09-20,2026-09-26,3,246
+Region of Waterloo Public Health and Paramedic Services,Respiratory syncytial virus,2026-27,38,2026-09-20,2026-09-26,0,271
+Region of Waterloo Public Health and Paramedic Services,SARS-CoV-2,2026-27,38,2026-09-20,2026-09-26,15,276
 Region of Waterloo Public Health and Paramedic Services,Seasonal human coronavirus,2026-27,38,2026-09-20,2026-09-26,0,20
 Renfrew County and District Health Unit,Adenovirus,2026-27,38,2026-09-20,2026-09-26,0,15
 Renfrew County and District Health Unit,Entero/Rhinovirus,2026-27,38,2026-09-20,2026-09-26,10,15
@@ -2573,14 +2843,14 @@ Northwestern Health Unit,Parainfluenza (all types),2026-27,37,2026-09-13,2026-09
 Northwestern Health Unit,Respiratory syncytial virus,2026-27,37,2026-09-13,2026-09-19,0,32
 Northwestern Health Unit,SARS-CoV-2,2026-27,37,2026-09-13,2026-09-19,0,32
 Northwestern Health Unit,Seasonal human coronavirus,2026-27,37,2026-09-13,2026-09-19,0,2
-Ontario,Adenovirus,2026-27,37,2026-09-13,2026-09-19,23,3056
-Ontario,Entero/Rhinovirus,2026-27,37,2026-09-13,2026-09-19,574,3499
-Ontario,Human metapneumovirus,2026-27,37,2026-09-13,2026-09-19,18,3420
-Ontario,Influenza A,2026-27,37,2026-09-13,2026-09-19,125,6763
-Ontario,Influenza B,2026-27,37,2026-09-13,2026-09-19,2,6692
-Ontario,Parainfluenza (all types),2026-27,37,2026-09-13,2026-09-19,44,3516
-Ontario,Respiratory syncytial virus,2026-27,37,2026-09-13,2026-09-19,16,6659
-Ontario,SARS-CoV-2,2026-27,37,2026-09-13,2026-09-19,164,6878
+Ontario,Adenovirus,2026-27,37,2026-09-13,2026-09-19,23,3057
+Ontario,Entero/Rhinovirus,2026-27,37,2026-09-13,2026-09-19,574,3500
+Ontario,Human metapneumovirus,2026-27,37,2026-09-13,2026-09-19,18,3421
+Ontario,Influenza A,2026-27,37,2026-09-13,2026-09-19,126,6765
+Ontario,Influenza B,2026-27,37,2026-09-13,2026-09-19,2,6693
+Ontario,Parainfluenza (all types),2026-27,37,2026-09-13,2026-09-19,44,3517
+Ontario,Respiratory syncytial virus,2026-27,37,2026-09-13,2026-09-19,16,6660
+Ontario,SARS-CoV-2,2026-27,37,2026-09-13,2026-09-19,164,6879
 Ontario,Seasonal human coronavirus,2026-27,37,2026-09-13,2026-09-19,7,2823
 Ottawa Public Health,Adenovirus,2026-27,37,2026-09-13,2026-09-19,8,115
 Ottawa Public Health,Entero/Rhinovirus,2026-27,37,2026-09-13,2026-09-19,68,117
@@ -2609,14 +2879,14 @@ Public Health Sudbury & Districts,Parainfluenza (all types),2026-27,37,2026-09-1
 Public Health Sudbury & Districts,Respiratory syncytial virus,2026-27,37,2026-09-13,2026-09-19,0,126
 Public Health Sudbury & Districts,SARS-CoV-2,2026-27,37,2026-09-13,2026-09-19,0,125
 Public Health Sudbury & Districts,Seasonal human coronavirus,2026-27,37,2026-09-13,2026-09-19,1,95
-Region of Waterloo Public Health and Paramedic Services,Adenovirus,2026-27,37,2026-09-13,2026-09-19,2,241
-Region of Waterloo Public Health and Paramedic Services,Entero/Rhinovirus,2026-27,37,2026-09-13,2026-09-19,26,242
-Region of Waterloo Public Health and Paramedic Services,Human metapneumovirus,2026-27,37,2026-09-13,2026-09-19,0,240
-Region of Waterloo Public Health and Paramedic Services,Influenza A,2026-27,37,2026-09-13,2026-09-19,5,254
-Region of Waterloo Public Health and Paramedic Services,Influenza B,2026-27,37,2026-09-13,2026-09-19,0,254
-Region of Waterloo Public Health and Paramedic Services,Parainfluenza (all types),2026-27,37,2026-09-13,2026-09-19,5,242
-Region of Waterloo Public Health and Paramedic Services,Respiratory syncytial virus,2026-27,37,2026-09-13,2026-09-19,0,254
-Region of Waterloo Public Health and Paramedic Services,SARS-CoV-2,2026-27,37,2026-09-13,2026-09-19,4,260
+Region of Waterloo Public Health and Paramedic Services,Adenovirus,2026-27,37,2026-09-13,2026-09-19,2,242
+Region of Waterloo Public Health and Paramedic Services,Entero/Rhinovirus,2026-27,37,2026-09-13,2026-09-19,26,243
+Region of Waterloo Public Health and Paramedic Services,Human metapneumovirus,2026-27,37,2026-09-13,2026-09-19,0,241
+Region of Waterloo Public Health and Paramedic Services,Influenza A,2026-27,37,2026-09-13,2026-09-19,5,255
+Region of Waterloo Public Health and Paramedic Services,Influenza B,2026-27,37,2026-09-13,2026-09-19,0,255
+Region of Waterloo Public Health and Paramedic Services,Parainfluenza (all types),2026-27,37,2026-09-13,2026-09-19,5,243
+Region of Waterloo Public Health and Paramedic Services,Respiratory syncytial virus,2026-27,37,2026-09-13,2026-09-19,0,255
+Region of Waterloo Public Health and Paramedic Services,SARS-CoV-2,2026-27,37,2026-09-13,2026-09-19,4,261
 Region of Waterloo Public Health and Paramedic Services,Seasonal human coronavirus,2026-27,37,2026-09-13,2026-09-19,0,20
 Renfrew County and District Health Unit,Adenovirus,2026-27,37,2026-09-13,2026-09-19,0,5
 Renfrew County and District Health Unit,Entero/Rhinovirus,2026-27,37,2026-09-13,2026-09-19,2,5
@@ -2693,7 +2963,7 @@ Windsor-Essex County Health Unit,Seasonal human coronavirus,2026-27,37,2026-09-1
 York Region Public Health,Adenovirus,2026-27,37,2026-09-13,2026-09-19,1,119
 York Region Public Health,Entero/Rhinovirus,2026-27,37,2026-09-13,2026-09-19,13,119
 York Region Public Health,Human metapneumovirus,2026-27,37,2026-09-13,2026-09-19,0,119
-York Region Public Health,Influenza A,2026-27,37,2026-09-13,2026-09-19,19,418
+York Region Public Health,Influenza A,2026-27,37,2026-09-13,2026-09-19,20,419
 York Region Public Health,Influenza B,2026-27,37,2026-09-13,2026-09-19,0,415
 York Region Public Health,Parainfluenza (all types),2026-27,37,2026-09-13,2026-09-19,3,120
 York Region Public Health,Respiratory syncytial virus,2026-27,37,2026-09-13,2026-09-19,1,412
@@ -3117,7 +3387,7 @@ Ontario,Adenovirus,2026-27,35,2026-08-30,2026-09-05,22,2742
 Ontario,Entero/Rhinovirus,2026-27,35,2026-08-30,2026-09-05,341,3135
 Ontario,Human metapneumovirus,2026-27,35,2026-08-30,2026-09-05,12,3063
 Ontario,Influenza A,2026-27,35,2026-08-30,2026-09-05,78,5911
-Ontario,Influenza B,2026-27,35,2026-08-30,2026-09-05,2,5848
+Ontario,Influenza B,2026-27,35,2026-08-30,2026-09-05,2,5849
 Ontario,Parainfluenza (all types),2026-27,35,2026-08-30,2026-09-05,52,3135
 Ontario,Respiratory syncytial virus,2026-27,35,2026-08-30,2026-09-05,6,5804
 Ontario,SARS-CoV-2,2026-27,35,2026-08-30,2026-09-05,139,5990
@@ -3135,7 +3405,7 @@ Peel Public Health,Adenovirus,2026-27,35,2026-08-30,2026-09-05,6,243
 Peel Public Health,Entero/Rhinovirus,2026-27,35,2026-08-30,2026-09-05,26,250
 Peel Public Health,Human metapneumovirus,2026-27,35,2026-08-30,2026-09-05,3,242
 Peel Public Health,Influenza A,2026-27,35,2026-08-30,2026-09-05,13,623
-Peel Public Health,Influenza B,2026-27,35,2026-08-30,2026-09-05,0,622
+Peel Public Health,Influenza B,2026-27,35,2026-08-30,2026-09-05,0,623
 Peel Public Health,Parainfluenza (all types),2026-27,35,2026-08-30,2026-09-05,9,242
 Peel Public Health,Respiratory syncytial virus,2026-27,35,2026-08-30,2026-09-05,2,620
 Peel Public Health,SARS-CoV-2,2026-27,35,2026-08-30,2026-09-05,16,622
@@ -4736,10 +5006,10 @@ Northwestern Health Unit,Seasonal human coronavirus,2025-26,29,2026-07-19,2026-0
 Ontario,Adenovirus,2025-26,29,2026-07-19,2026-07-25,16,2459
 Ontario,Entero/Rhinovirus,2025-26,29,2026-07-19,2026-07-25,298,2899
 Ontario,Human metapneumovirus,2025-26,29,2026-07-19,2026-07-25,25,2854
-Ontario,Influenza A,2025-26,29,2026-07-19,2026-07-25,8,5612
+Ontario,Influenza A,2025-26,29,2026-07-19,2026-07-25,8,5611
 Ontario,Influenza B,2025-26,29,2026-07-19,2026-07-25,8,5578
 Ontario,Parainfluenza (all types),2025-26,29,2026-07-19,2026-07-25,72,2940
-Ontario,Respiratory syncytial virus,2025-26,29,2026-07-19,2026-07-25,8,5529
+Ontario,Respiratory syncytial virus,2025-26,29,2026-07-19,2026-07-25,8,5528
 Ontario,SARS-CoV-2,2025-26,29,2026-07-19,2026-07-25,63,5654
 Ontario,Seasonal human coronavirus,2025-26,29,2026-07-19,2026-07-25,5,2357
 Ottawa Public Health,Adenovirus,2025-26,29,2026-07-19,2026-07-25,3,89
@@ -4754,10 +5024,10 @@ Ottawa Public Health,Seasonal human coronavirus,2025-26,29,2026-07-19,2026-07-25
 Peel Public Health,Adenovirus,2025-26,29,2026-07-19,2026-07-25,1,222
 Peel Public Health,Entero/Rhinovirus,2025-26,29,2026-07-19,2026-07-25,18,227
 Peel Public Health,Human metapneumovirus,2025-26,29,2026-07-19,2026-07-25,6,224
-Peel Public Health,Influenza A,2025-26,29,2026-07-19,2026-07-25,1,578
+Peel Public Health,Influenza A,2025-26,29,2026-07-19,2026-07-25,1,577
 Peel Public Health,Influenza B,2025-26,29,2026-07-19,2026-07-25,3,578
 Peel Public Health,Parainfluenza (all types),2025-26,29,2026-07-19,2026-07-25,5,222
-Peel Public Health,Respiratory syncytial virus,2025-26,29,2026-07-19,2026-07-25,3,577
+Peel Public Health,Respiratory syncytial virus,2025-26,29,2026-07-19,2026-07-25,3,576
 Peel Public Health,SARS-CoV-2,2025-26,29,2026-07-19,2026-07-25,3,560
 Peel Public Health,Seasonal human coronavirus,2025-26,29,2026-07-19,2026-07-25,0,218
 Public Health Sudbury & Districts,Adenovirus,2025-26,29,2026-07-19,2026-07-25,0,70
@@ -5816,8 +6086,8 @@ Northwestern Health Unit,Seasonal human coronavirus,2025-26,25,2026-06-21,2026-0
 Ontario,Adenovirus,2025-26,25,2026-06-21,2026-06-27,26,2716
 Ontario,Entero/Rhinovirus,2025-26,25,2026-06-21,2026-06-27,339,3125
 Ontario,Human metapneumovirus,2025-26,25,2026-06-21,2026-06-27,41,3056
-Ontario,Influenza A,2025-26,25,2026-06-21,2026-06-27,9,6233
-Ontario,Influenza B,2025-26,25,2026-06-21,2026-06-27,19,6186
+Ontario,Influenza A,2025-26,25,2026-06-21,2026-06-27,9,6232
+Ontario,Influenza B,2025-26,25,2026-06-21,2026-06-27,19,6185
 Ontario,Parainfluenza (all types),2025-26,25,2026-06-21,2026-06-27,110,3122
 Ontario,Respiratory syncytial virus,2025-26,25,2026-06-21,2026-06-27,12,6178
 Ontario,SARS-CoV-2,2025-26,25,2026-06-21,2026-06-27,24,6228
@@ -5834,8 +6104,8 @@ Ottawa Public Health,Seasonal human coronavirus,2025-26,25,2026-06-21,2026-06-27
 Peel Public Health,Adenovirus,2025-26,25,2026-06-21,2026-06-27,0,248
 Peel Public Health,Entero/Rhinovirus,2025-26,25,2026-06-21,2026-06-27,32,254
 Peel Public Health,Human metapneumovirus,2025-26,25,2026-06-21,2026-06-27,5,249
-Peel Public Health,Influenza A,2025-26,25,2026-06-21,2026-06-27,1,602
-Peel Public Health,Influenza B,2025-26,25,2026-06-21,2026-06-27,3,601
+Peel Public Health,Influenza A,2025-26,25,2026-06-21,2026-06-27,1,601
+Peel Public Health,Influenza B,2025-26,25,2026-06-21,2026-06-27,3,600
 Peel Public Health,Parainfluenza (all types),2025-26,25,2026-06-21,2026-06-27,6,246
 Peel Public Health,Respiratory syncytial virus,2025-26,25,2026-06-21,2026-06-27,1,602
 Peel Public Health,SARS-CoV-2,2025-26,25,2026-06-21,2026-06-27,2,592
@@ -6627,10 +6897,10 @@ Ontario,Adenovirus,2025-26,22,2026-05-31,2026-06-06,22,2865
 Ontario,Entero/Rhinovirus,2025-26,22,2026-05-31,2026-06-06,353,3369
 Ontario,Human metapneumovirus,2025-26,22,2026-05-31,2026-06-06,114,3292
 Ontario,Influenza A,2025-26,22,2026-05-31,2026-06-06,13,6898
-Ontario,Influenza B,2025-26,22,2026-05-31,2026-06-06,73,6855
+Ontario,Influenza B,2025-26,22,2026-05-31,2026-06-06,73,6854
 Ontario,Parainfluenza (all types),2025-26,22,2026-05-31,2026-06-06,129,3385
 Ontario,Respiratory syncytial virus,2025-26,22,2026-05-31,2026-06-06,30,6823
-Ontario,SARS-CoV-2,2025-26,22,2026-05-31,2026-06-06,42,6892
+Ontario,SARS-CoV-2,2025-26,22,2026-05-31,2026-06-06,42,6893
 Ontario,Seasonal human coronavirus,2025-26,22,2026-05-31,2026-06-06,18,2681
 Ottawa Public Health,Adenovirus,2025-26,22,2026-05-31,2026-06-06,3,99
 Ottawa Public Health,Entero/Rhinovirus,2025-26,22,2026-05-31,2026-06-06,23,99
@@ -6645,10 +6915,10 @@ Peel Public Health,Adenovirus,2025-26,22,2026-05-31,2026-06-06,5,278
 Peel Public Health,Entero/Rhinovirus,2025-26,22,2026-05-31,2026-06-06,36,287
 Peel Public Health,Human metapneumovirus,2025-26,22,2026-05-31,2026-06-06,8,281
 Peel Public Health,Influenza A,2025-26,22,2026-05-31,2026-06-06,2,778
-Peel Public Health,Influenza B,2025-26,22,2026-05-31,2026-06-06,22,779
+Peel Public Health,Influenza B,2025-26,22,2026-05-31,2026-06-06,22,778
 Peel Public Health,Parainfluenza (all types),2025-26,22,2026-05-31,2026-06-06,10,278
 Peel Public Health,Respiratory syncytial virus,2025-26,22,2026-05-31,2026-06-06,4,778
-Peel Public Health,SARS-CoV-2,2025-26,22,2026-05-31,2026-06-06,2,772
+Peel Public Health,SARS-CoV-2,2025-26,22,2026-05-31,2026-06-06,2,773
 Peel Public Health,Seasonal human coronavirus,2025-26,22,2026-05-31,2026-06-06,2,265
 Public Health Sudbury & Districts,Adenovirus,2025-26,22,2026-05-31,2026-06-06,1,60
 Public Health Sudbury & Districts,Entero/Rhinovirus,2025-26,22,2026-05-31,2026-06-06,11,60

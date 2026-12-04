@@ -1,4 +1,394 @@
 public_health_unit,outcome,surveillance_period,surveillance_week,start_of_time_period,end_of_time_period,number,population,number_per_100_000_population
+Algoma Public Health,COVID-19 deaths,2026-27,47,2026-11-22,2026-11-28,0,130061,0.0
+Algoma Public Health,COVID-19 hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,130061,0.0
+Algoma Public Health,COVID-19 hospital admissions,2026-27,47,2026-11-22,2026-11-28,0,130061,0.0
+Algoma Public Health,COVID-19 hospital bed occupancy (due to infection),2026-27,47,2026-11-22,2026-11-28,0,130061,0.1
+Algoma Public Health,COVID-19 hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,3,130061,2.3
+Algoma Public Health,"Combined COVID-19, influenza, and RSV hospital bed occupancy (total)",2026-27,47,2026-11-22,2026-11-28,4,130061,2.9
+Algoma Public Health,Influenza hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,130061,0.0
+Algoma Public Health,Influenza hospital admissions,2026-27,47,2026-11-22,2026-11-28,0,130061,0.0
+Algoma Public Health,Influenza hospital bed occupancy (due to infection),2026-27,47,2026-11-22,2026-11-28,0,130061,0.0
+Algoma Public Health,Influenza hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,1,130061,0.5
+Algoma Public Health,RSV hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,130061,0.0
+Algoma Public Health,RSV hospital admissions,2026-27,47,2026-11-22,2026-11-28,0,130061,0.0
+Algoma Public Health,RSV hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,130061,0.0
+Chatham-Kent Public Health,COVID-19 deaths,2026-27,47,2026-11-22,2026-11-28,0,115296,0.0
+Chatham-Kent Public Health,COVID-19 hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,115296,0.0
+Chatham-Kent Public Health,COVID-19 hospital admissions,2026-27,47,2026-11-22,2026-11-28,0,115296,0.0
+Chatham-Kent Public Health,COVID-19 hospital bed occupancy (due to infection),2026-27,47,2026-11-22,2026-11-28,0,115296,0.0
+Chatham-Kent Public Health,COVID-19 hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,115296,0.0
+Chatham-Kent Public Health,"Combined COVID-19, influenza, and RSV hospital bed occupancy (total)",2026-27,47,2026-11-22,2026-11-28,0,115296,0.0
+Chatham-Kent Public Health,Influenza hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,1,115296,0.9
+Chatham-Kent Public Health,Influenza hospital admissions,2026-27,47,2026-11-22,2026-11-28,0,115296,0.0
+Chatham-Kent Public Health,Influenza hospital bed occupancy (due to infection),2026-27,47,2026-11-22,2026-11-28,0,115296,0.0
+Chatham-Kent Public Health,Influenza hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,115296,0.0
+Chatham-Kent Public Health,RSV hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,115296,0.0
+Chatham-Kent Public Health,RSV hospital admissions,2026-27,47,2026-11-22,2026-11-28,0,115296,0.0
+Chatham-Kent Public Health,RSV hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,115296,0.0
+City of Hamilton Public Health Services,COVID-19 deaths,2026-27,47,2026-11-22,2026-11-28,0,653545,0.0
+City of Hamilton Public Health Services,COVID-19 hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,1,653545,0.1
+City of Hamilton Public Health Services,COVID-19 hospital admissions,2026-27,47,2026-11-22,2026-11-28,9,653545,1.4
+City of Hamilton Public Health Services,COVID-19 hospital bed occupancy (due to infection),2026-27,47,2026-11-22,2026-11-28,1,653545,0.1
+City of Hamilton Public Health Services,COVID-19 hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,13,653545,2.0
+City of Hamilton Public Health Services,"Combined COVID-19, influenza, and RSV hospital bed occupancy (total)",2026-27,47,2026-11-22,2026-11-28,23,653545,3.5
+City of Hamilton Public Health Services,Influenza hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,1,653545,0.2
+City of Hamilton Public Health Services,Influenza hospital admissions,2026-27,47,2026-11-22,2026-11-28,14,653545,2.1
+City of Hamilton Public Health Services,Influenza hospital bed occupancy (due to infection),2026-27,47,2026-11-22,2026-11-28,5,653545,0.8
+City of Hamilton Public Health Services,Influenza hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,10,653545,1.5
+City of Hamilton Public Health Services,RSV hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,653545,0.0
+City of Hamilton Public Health Services,RSV hospital admissions,2026-27,47,2026-11-22,2026-11-28,0,653545,0.0
+City of Hamilton Public Health Services,RSV hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,653545,0.0
+Durham Region Health Department,COVID-19 deaths,2026-27,47,2026-11-22,2026-11-28,0,823356,0.0
+Durham Region Health Department,COVID-19 hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,823356,0.0
+Durham Region Health Department,COVID-19 hospital admissions,2026-27,47,2026-11-22,2026-11-28,4,823356,0.5
+Durham Region Health Department,COVID-19 hospital bed occupancy (due to infection),2026-27,47,2026-11-22,2026-11-28,0,823356,0.0
+Durham Region Health Department,COVID-19 hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,3,823356,0.3
+Durham Region Health Department,"Combined COVID-19, influenza, and RSV hospital bed occupancy (total)",2026-27,47,2026-11-22,2026-11-28,15,823356,1.8
+Durham Region Health Department,Influenza hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,823356,0.0
+Durham Region Health Department,Influenza hospital admissions,2026-27,47,2026-11-22,2026-11-28,12,823356,1.5
+Durham Region Health Department,Influenza hospital bed occupancy (due to infection),2026-27,47,2026-11-22,2026-11-28,0,823356,0.0
+Durham Region Health Department,Influenza hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,12,823356,1.4
+Durham Region Health Department,RSV hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,823356,0.0
+Durham Region Health Department,RSV hospital admissions,2026-27,47,2026-11-22,2026-11-28,0,823356,0.0
+Durham Region Health Department,RSV hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,1,823356,0.1
+Eastern Ontario Health Unit,COVID-19 deaths,2026-27,47,2026-11-22,2026-11-28,0,240869,0.0
+Eastern Ontario Health Unit,COVID-19 hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,240869,0.0
+Eastern Ontario Health Unit,COVID-19 hospital admissions,2026-27,47,2026-11-22,2026-11-28,2,240869,0.8
+Eastern Ontario Health Unit,COVID-19 hospital bed occupancy (due to infection),2026-27,47,2026-11-22,2026-11-28,0,240869,0.0
+Eastern Ontario Health Unit,COVID-19 hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,2,240869,0.7
+Eastern Ontario Health Unit,"Combined COVID-19, influenza, and RSV hospital bed occupancy (total)",2026-27,47,2026-11-22,2026-11-28,4,240869,1.5
+Eastern Ontario Health Unit,Influenza hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,240869,0.0
+Eastern Ontario Health Unit,Influenza hospital admissions,2026-27,47,2026-11-22,2026-11-28,2,240869,0.8
+Eastern Ontario Health Unit,Influenza hospital bed occupancy (due to infection),2026-27,47,2026-11-22,2026-11-28,0,240869,0.1
+Eastern Ontario Health Unit,Influenza hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,2,240869,0.8
+Eastern Ontario Health Unit,RSV hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,240869,0.0
+Eastern Ontario Health Unit,RSV hospital admissions,2026-27,47,2026-11-22,2026-11-28,0,240869,0.0
+Eastern Ontario Health Unit,RSV hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,240869,0.0
+Grand Erie Public Health,COVID-19 deaths,2026-27,47,2026-11-22,2026-11-28,1,317257,0.3
+Grand Erie Public Health,COVID-19 hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,317257,0.0
+Grand Erie Public Health,COVID-19 hospital admissions,2026-27,47,2026-11-22,2026-11-28,2,317257,0.6
+Grand Erie Public Health,COVID-19 hospital bed occupancy (due to infection),2026-27,47,2026-11-22,2026-11-28,1,317257,0.4
+Grand Erie Public Health,COVID-19 hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,1,317257,0.4
+Grand Erie Public Health,"Combined COVID-19, influenza, and RSV hospital bed occupancy (total)",2026-27,47,2026-11-22,2026-11-28,3,317257,0.8
+Grand Erie Public Health,Influenza hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,317257,0.0
+Grand Erie Public Health,Influenza hospital admissions,2026-27,47,2026-11-22,2026-11-28,1,317257,0.3
+Grand Erie Public Health,Influenza hospital bed occupancy (due to infection),2026-27,47,2026-11-22,2026-11-28,1,317257,0.4
+Grand Erie Public Health,Influenza hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,1,317257,0.5
+Grand Erie Public Health,RSV hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,317257,0.0
+Grand Erie Public Health,RSV hospital admissions,2026-27,47,2026-11-22,2026-11-28,0,317257,0.0
+Grand Erie Public Health,RSV hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,317257,0.0
+Grey Bruce Public Health,COVID-19 deaths,2026-27,47,2026-11-22,2026-11-28,0,200565,0.0
+Grey Bruce Public Health,COVID-19 hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,200565,0.0
+Grey Bruce Public Health,COVID-19 hospital admissions,2026-27,47,2026-11-22,2026-11-28,0,200565,0.0
+Grey Bruce Public Health,COVID-19 hospital bed occupancy (due to infection),2026-27,47,2026-11-22,2026-11-28,1,200565,0.6
+Grey Bruce Public Health,COVID-19 hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,1,200565,0.6
+Grey Bruce Public Health,"Combined COVID-19, influenza, and RSV hospital bed occupancy (total)",2026-27,47,2026-11-22,2026-11-28,2,200565,0.9
+Grey Bruce Public Health,Influenza hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,200565,0.0
+Grey Bruce Public Health,Influenza hospital admissions,2026-27,47,2026-11-22,2026-11-28,0,200565,0.0
+Grey Bruce Public Health,Influenza hospital bed occupancy (due to infection),2026-27,47,2026-11-22,2026-11-28,0,200565,0.2
+Grey Bruce Public Health,Influenza hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,200565,0.2
+Grey Bruce Public Health,RSV hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,200565,0.0
+Grey Bruce Public Health,RSV hospital admissions,2026-27,47,2026-11-22,2026-11-28,0,200565,0.0
+Grey Bruce Public Health,RSV hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,200565,0.0
+Halton Region Public Health,COVID-19 deaths,2026-27,47,2026-11-22,2026-11-28,0,681945,0.0
+Halton Region Public Health,COVID-19 hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,681945,0.0
+Halton Region Public Health,COVID-19 hospital admissions,2026-27,47,2026-11-22,2026-11-28,0,681945,0.0
+Halton Region Public Health,COVID-19 hospital bed occupancy (due to infection),2026-27,47,2026-11-22,2026-11-28,0,681945,0.0
+Halton Region Public Health,COVID-19 hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,4,681945,0.6
+Halton Region Public Health,"Combined COVID-19, influenza, and RSV hospital bed occupancy (total)",2026-27,47,2026-11-22,2026-11-28,9,681945,1.3
+Halton Region Public Health,Influenza hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,1,681945,0.1
+Halton Region Public Health,Influenza hospital admissions,2026-27,47,2026-11-22,2026-11-28,2,681945,0.3
+Halton Region Public Health,Influenza hospital bed occupancy (due to infection),2026-27,47,2026-11-22,2026-11-28,1,681945,0.2
+Halton Region Public Health,Influenza hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,3,681945,0.5
+Halton Region Public Health,RSV hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,681945,0.0
+Halton Region Public Health,RSV hospital admissions,2026-27,47,2026-11-22,2026-11-28,0,681945,0.0
+Halton Region Public Health,RSV hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,1,681945,0.1
+Huron Perth Public Health,COVID-19 deaths,2026-27,47,2026-11-22,2026-11-28,0,161498,0.0
+Huron Perth Public Health,COVID-19 hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,161498,0.0
+Huron Perth Public Health,COVID-19 hospital admissions,2026-27,47,2026-11-22,2026-11-28,0,161498,0.0
+Huron Perth Public Health,COVID-19 hospital bed occupancy (due to infection),2026-27,47,2026-11-22,2026-11-28,0,161498,0.0
+Huron Perth Public Health,COVID-19 hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,161498,0.1
+Huron Perth Public Health,"Combined COVID-19, influenza, and RSV hospital bed occupancy (total)",2026-27,47,2026-11-22,2026-11-28,3,161498,1.6
+Huron Perth Public Health,Influenza hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,161498,0.3
+Huron Perth Public Health,Influenza hospital admissions,2026-27,47,2026-11-22,2026-11-28,4,161498,2.5
+Huron Perth Public Health,Influenza hospital bed occupancy (due to infection),2026-27,47,2026-11-22,2026-11-28,2,161498,1.2
+Huron Perth Public Health,Influenza hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,2,161498,1.5
+Huron Perth Public Health,RSV hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,161498,0.0
+Huron Perth Public Health,RSV hospital admissions,2026-27,47,2026-11-22,2026-11-28,0,161498,0.0
+Huron Perth Public Health,RSV hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,161498,0.0
+Lakelands Public Health,COVID-19 deaths,2026-27,47,2026-11-22,2026-11-28,0,387061,0.0
+Lakelands Public Health,COVID-19 hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,387061,0.0
+Lakelands Public Health,COVID-19 hospital admissions,2026-27,47,2026-11-22,2026-11-28,3,387061,0.8
+Lakelands Public Health,COVID-19 hospital bed occupancy (due to infection),2026-27,47,2026-11-22,2026-11-28,2,387061,0.4
+Lakelands Public Health,COVID-19 hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,3,387061,0.7
+Lakelands Public Health,"Combined COVID-19, influenza, and RSV hospital bed occupancy (total)",2026-27,47,2026-11-22,2026-11-28,10,387061,2.6
+Lakelands Public Health,Influenza hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,387061,0.0
+Lakelands Public Health,Influenza hospital admissions,2026-27,47,2026-11-22,2026-11-28,5,387061,1.3
+Lakelands Public Health,Influenza hospital bed occupancy (due to infection),2026-27,47,2026-11-22,2026-11-28,0,387061,0.1
+Lakelands Public Health,Influenza hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,7,387061,1.7
+Lakelands Public Health,RSV hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,387061,0.0
+Lakelands Public Health,RSV hospital admissions,2026-27,47,2026-11-22,2026-11-28,0,387061,0.0
+Lakelands Public Health,RSV hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,1,387061,0.1
+Lambton Public Health,COVID-19 deaths,2026-27,47,2026-11-22,2026-11-28,0,147877,0.0
+Lambton Public Health,COVID-19 hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,147877,0.0
+Lambton Public Health,COVID-19 hospital admissions,2026-27,47,2026-11-22,2026-11-28,0,147877,0.0
+Lambton Public Health,COVID-19 hospital bed occupancy (due to infection),2026-27,47,2026-11-22,2026-11-28,0,147877,0.0
+Lambton Public Health,COVID-19 hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,147877,0.0
+Lambton Public Health,"Combined COVID-19, influenza, and RSV hospital bed occupancy (total)",2026-27,47,2026-11-22,2026-11-28,3,147877,1.9
+Lambton Public Health,Influenza hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,147877,0.0
+Lambton Public Health,Influenza hospital admissions,2026-27,47,2026-11-22,2026-11-28,7,147877,4.7
+Lambton Public Health,Influenza hospital bed occupancy (due to infection),2026-27,47,2026-11-22,2026-11-28,2,147877,1.2
+Lambton Public Health,Influenza hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,2,147877,1.2
+Lambton Public Health,RSV hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,147877,0.0
+Lambton Public Health,RSV hospital admissions,2026-27,47,2026-11-22,2026-11-28,0,147877,0.0
+Lambton Public Health,RSV hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,147877,0.0
+Middlesex-London Health Unit,COVID-19 deaths,2026-27,47,2026-11-22,2026-11-28,0,617349,0.0
+Middlesex-London Health Unit,COVID-19 hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,617349,0.0
+Middlesex-London Health Unit,COVID-19 hospital admissions,2026-27,47,2026-11-22,2026-11-28,8,617349,1.3
+Middlesex-London Health Unit,COVID-19 hospital bed occupancy (due to infection),2026-27,47,2026-11-22,2026-11-28,1,617349,0.1
+Middlesex-London Health Unit,COVID-19 hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,11,617349,1.8
+Middlesex-London Health Unit,"Combined COVID-19, influenza, and RSV hospital bed occupancy (total)",2026-27,47,2026-11-22,2026-11-28,30,617349,4.9
+Middlesex-London Health Unit,Influenza hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,617349,0.0
+Middlesex-London Health Unit,Influenza hospital admissions,2026-27,47,2026-11-22,2026-11-28,10,617349,1.6
+Middlesex-London Health Unit,Influenza hospital bed occupancy (due to infection),2026-27,47,2026-11-22,2026-11-28,6,617349,1.0
+Middlesex-London Health Unit,Influenza hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,18,617349,2.9
+Middlesex-London Health Unit,RSV hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,617349,0.0
+Middlesex-London Health Unit,RSV hospital admissions,2026-27,47,2026-11-22,2026-11-28,0,617349,0.0
+Middlesex-London Health Unit,RSV hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,1,617349,0.2
+Niagara Region Public Health,COVID-19 deaths,2026-27,47,2026-11-22,2026-11-28,0,562240,0.0
+Niagara Region Public Health,COVID-19 hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,1,562240,0.1
+Niagara Region Public Health,COVID-19 hospital admissions,2026-27,47,2026-11-22,2026-11-28,8,562240,1.4
+Niagara Region Public Health,COVID-19 hospital bed occupancy (due to infection),2026-27,47,2026-11-22,2026-11-28,1,562240,0.3
+Niagara Region Public Health,COVID-19 hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,5,562240,0.9
+Niagara Region Public Health,"Combined COVID-19, influenza, and RSV hospital bed occupancy (total)",2026-27,47,2026-11-22,2026-11-28,10,562240,1.8
+Niagara Region Public Health,Influenza hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,1,562240,0.1
+Niagara Region Public Health,Influenza hospital admissions,2026-27,47,2026-11-22,2026-11-28,8,562240,1.4
+Niagara Region Public Health,Influenza hospital bed occupancy (due to infection),2026-27,47,2026-11-22,2026-11-28,2,562240,0.4
+Niagara Region Public Health,Influenza hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,5,562240,0.9
+Niagara Region Public Health,RSV hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,562240,0.0
+Niagara Region Public Health,RSV hospital admissions,2026-27,47,2026-11-22,2026-11-28,0,562240,0.0
+Niagara Region Public Health,RSV hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,562240,0.0
+North Bay Parry Sound District Health Unit,COVID-19 deaths,2026-27,47,2026-11-22,2026-11-28,0,149637,0.0
+North Bay Parry Sound District Health Unit,COVID-19 hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,149637,0.0
+North Bay Parry Sound District Health Unit,COVID-19 hospital admissions,2026-27,47,2026-11-22,2026-11-28,0,149637,0.0
+North Bay Parry Sound District Health Unit,COVID-19 hospital bed occupancy (due to infection),2026-27,47,2026-11-22,2026-11-28,0,149637,0.0
+North Bay Parry Sound District Health Unit,COVID-19 hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,149637,0.0
+North Bay Parry Sound District Health Unit,"Combined COVID-19, influenza, and RSV hospital bed occupancy (total)",2026-27,47,2026-11-22,2026-11-28,1,149637,0.6
+North Bay Parry Sound District Health Unit,Influenza hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,149637,0.0
+North Bay Parry Sound District Health Unit,Influenza hospital admissions,2026-27,47,2026-11-22,2026-11-28,0,149637,0.0
+North Bay Parry Sound District Health Unit,Influenza hospital bed occupancy (due to infection),2026-27,47,2026-11-22,2026-11-28,1,149637,0.4
+North Bay Parry Sound District Health Unit,Influenza hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,1,149637,0.6
+North Bay Parry Sound District Health Unit,RSV hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,149637,0.0
+North Bay Parry Sound District Health Unit,RSV hospital admissions,2026-27,47,2026-11-22,2026-11-28,0,149637,0.0
+North Bay Parry Sound District Health Unit,RSV hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,149637,0.0
+Northeastern Public Health,COVID-19 deaths,2026-27,47,2026-11-22,2026-11-28,0,126737,0.0
+Northeastern Public Health,COVID-19 hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,126737,0.1
+Northeastern Public Health,COVID-19 hospital admissions,2026-27,47,2026-11-22,2026-11-28,0,126737,0.0
+Northeastern Public Health,COVID-19 hospital bed occupancy (due to infection),2026-27,47,2026-11-22,2026-11-28,0,126737,0.0
+Northeastern Public Health,COVID-19 hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,126737,0.0
+Northeastern Public Health,"Combined COVID-19, influenza, and RSV hospital bed occupancy (total)",2026-27,47,2026-11-22,2026-11-28,24,126737,19.3
+Northeastern Public Health,Influenza hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,1,126737,0.8
+Northeastern Public Health,Influenza hospital admissions,2026-27,47,2026-11-22,2026-11-28,6,126737,4.7
+Northeastern Public Health,Influenza hospital bed occupancy (due to infection),2026-27,47,2026-11-22,2026-11-28,4,126737,3.0
+Northeastern Public Health,Influenza hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,16,126737,12.9
+Northeastern Public Health,RSV hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,126737,0.0
+Northeastern Public Health,RSV hospital admissions,2026-27,47,2026-11-22,2026-11-28,0,126737,0.0
+Northeastern Public Health,RSV hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,126737,0.0
+Northwestern Health Unit,COVID-19 deaths,2026-27,47,2026-11-22,2026-11-28,0,84156,0.0
+Northwestern Health Unit,COVID-19 hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,84156,0.0
+Northwestern Health Unit,COVID-19 hospital admissions,2026-27,47,2026-11-22,2026-11-28,0,84156,0.0
+Northwestern Health Unit,COVID-19 hospital bed occupancy (due to infection),2026-27,47,2026-11-22,2026-11-28,6,84156,6.8
+Northwestern Health Unit,COVID-19 hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,6,84156,6.8
+Northwestern Health Unit,"Combined COVID-19, influenza, and RSV hospital bed occupancy (total)",2026-27,47,2026-11-22,2026-11-28,7,84156,7.8
+Northwestern Health Unit,Influenza hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,84156,0.0
+Northwestern Health Unit,Influenza hospital admissions,2026-27,47,2026-11-22,2026-11-28,1,84156,1.2
+Northwestern Health Unit,Influenza hospital bed occupancy (due to infection),2026-27,47,2026-11-22,2026-11-28,0,84156,0.3
+Northwestern Health Unit,Influenza hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,84156,0.3
+Northwestern Health Unit,RSV hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,84156,0.0
+Northwestern Health Unit,RSV hospital admissions,2026-27,47,2026-11-22,2026-11-28,1,84156,1.2
+Northwestern Health Unit,RSV hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,1,84156,0.7
+Ontario,COVID-19 deaths,2026-27,47,2026-11-22,2026-11-28,2,16570500,0.0
+Ontario,COVID-19 hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,10,16570500,0.1
+Ontario,COVID-19 hospital admissions,2026-27,47,2026-11-22,2026-11-28,129,16570500,0.8
+Ontario,COVID-19 hospital bed occupancy (due to infection),2026-27,47,2026-11-22,2026-11-28,64,16570500,0.4
+Ontario,COVID-19 hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,204,16570500,1.2
+Ontario,"Combined COVID-19, influenza, and RSV hospital bed occupancy (total)",2026-27,47,2026-11-22,2026-11-28,451,16570500,2.7
+Ontario,Influenza hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,15,16570500,0.1
+Ontario,Influenza hospital admissions,2026-27,47,2026-11-22,2026-11-28,237,16570500,1.4
+Ontario,Influenza hospital bed occupancy (due to infection),2026-27,47,2026-11-22,2026-11-28,98,16570500,0.6
+Ontario,Influenza hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,228,16570500,1.4
+Ontario,RSV hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,1,16570500,0.0
+Ontario,RSV hospital admissions,2026-27,47,2026-11-22,2026-11-28,22,16570500,0.1
+Ontario,RSV hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,20,16570500,0.1
+Ottawa Public Health,COVID-19 deaths,2026-27,47,2026-11-22,2026-11-28,0,1196705,0.0
+Ottawa Public Health,COVID-19 hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,2,1196705,0.1
+Ottawa Public Health,COVID-19 hospital admissions,2026-27,47,2026-11-22,2026-11-28,17,1196705,1.4
+Ottawa Public Health,COVID-19 hospital bed occupancy (due to infection),2026-27,47,2026-11-22,2026-11-28,14,1196705,1.2
+Ottawa Public Health,COVID-19 hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,25,1196705,2.1
+Ottawa Public Health,"Combined COVID-19, influenza, and RSV hospital bed occupancy (total)",2026-27,47,2026-11-22,2026-11-28,45,1196705,3.8
+Ottawa Public Health,Influenza hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,2,1196705,0.2
+Ottawa Public Health,Influenza hospital admissions,2026-27,47,2026-11-22,2026-11-28,20,1196705,1.7
+Ottawa Public Health,Influenza hospital bed occupancy (due to infection),2026-27,47,2026-11-22,2026-11-28,17,1196705,1.4
+Ottawa Public Health,Influenza hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,17,1196705,1.4
+Ottawa Public Health,RSV hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,1196705,0.0
+Ottawa Public Health,RSV hospital admissions,2026-27,47,2026-11-22,2026-11-28,5,1196705,0.4
+Ottawa Public Health,RSV hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,3,1196705,0.3
+Peel Public Health,COVID-19 deaths,2026-27,47,2026-11-22,2026-11-28,0,1686355,0.0
+Peel Public Health,COVID-19 hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,1686355,0.0
+Peel Public Health,COVID-19 hospital admissions,2026-27,47,2026-11-22,2026-11-28,9,1686355,0.5
+Peel Public Health,COVID-19 hospital bed occupancy (due to infection),2026-27,47,2026-11-22,2026-11-28,1,1686355,0.1
+Peel Public Health,COVID-19 hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,25,1686355,1.5
+Peel Public Health,"Combined COVID-19, influenza, and RSV hospital bed occupancy (total)",2026-27,47,2026-11-22,2026-11-28,41,1686355,2.4
+Peel Public Health,Influenza hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,1686355,0.0
+Peel Public Health,Influenza hospital admissions,2026-27,47,2026-11-22,2026-11-28,12,1686355,0.7
+Peel Public Health,Influenza hospital bed occupancy (due to infection),2026-27,47,2026-11-22,2026-11-28,6,1686355,0.3
+Peel Public Health,Influenza hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,13,1686355,0.8
+Peel Public Health,RSV hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,1686355,0.0
+Peel Public Health,RSV hospital admissions,2026-27,47,2026-11-22,2026-11-28,4,1686355,0.2
+Peel Public Health,RSV hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,3,1686355,0.2
+Public Health Sudbury & Districts,COVID-19 deaths,2026-27,47,2026-11-22,2026-11-28,0,230282,0.0
+Public Health Sudbury & Districts,COVID-19 hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,230282,0.0
+Public Health Sudbury & Districts,COVID-19 hospital admissions,2026-27,47,2026-11-22,2026-11-28,2,230282,0.9
+Public Health Sudbury & Districts,COVID-19 hospital bed occupancy (due to infection),2026-27,47,2026-11-22,2026-11-28,1,230282,0.4
+Public Health Sudbury & Districts,COVID-19 hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,1,230282,0.5
+Public Health Sudbury & Districts,"Combined COVID-19, influenza, and RSV hospital bed occupancy (total)",2026-27,47,2026-11-22,2026-11-28,4,230282,1.8
+Public Health Sudbury & Districts,Influenza hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,230282,0.0
+Public Health Sudbury & Districts,Influenza hospital admissions,2026-27,47,2026-11-22,2026-11-28,7,230282,3.0
+Public Health Sudbury & Districts,Influenza hospital bed occupancy (due to infection),2026-27,47,2026-11-22,2026-11-28,2,230282,0.9
+Public Health Sudbury & Districts,Influenza hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,3,230282,1.3
+Public Health Sudbury & Districts,RSV hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,230282,0.0
+Public Health Sudbury & Districts,RSV hospital admissions,2026-27,47,2026-11-22,2026-11-28,0,230282,0.0
+Public Health Sudbury & Districts,RSV hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,230282,0.0
+Region of Waterloo Public Health and Paramedic Services,COVID-19 deaths,2026-27,47,2026-11-22,2026-11-28,0,751767,0.0
+Region of Waterloo Public Health and Paramedic Services,COVID-19 hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,751767,0.0
+Region of Waterloo Public Health and Paramedic Services,COVID-19 hospital admissions,2026-27,47,2026-11-22,2026-11-28,1,751767,0.1
+Region of Waterloo Public Health and Paramedic Services,COVID-19 hospital bed occupancy (due to infection),2026-27,47,2026-11-22,2026-11-28,3,751767,0.3
+Region of Waterloo Public Health and Paramedic Services,COVID-19 hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,3,751767,0.4
+Region of Waterloo Public Health and Paramedic Services,"Combined COVID-19, influenza, and RSV hospital bed occupancy (total)",2026-27,47,2026-11-22,2026-11-28,18,751767,2.4
+Region of Waterloo Public Health and Paramedic Services,Influenza hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,1,751767,0.1
+Region of Waterloo Public Health and Paramedic Services,Influenza hospital admissions,2026-27,47,2026-11-22,2026-11-28,4,751767,0.5
+Region of Waterloo Public Health and Paramedic Services,Influenza hospital bed occupancy (due to infection),2026-27,47,2026-11-22,2026-11-28,6,751767,0.8
+Region of Waterloo Public Health and Paramedic Services,Influenza hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,15,751767,1.9
+Region of Waterloo Public Health and Paramedic Services,RSV hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,751767,0.0
+Region of Waterloo Public Health and Paramedic Services,RSV hospital admissions,2026-27,47,2026-11-22,2026-11-28,0,751767,0.0
+Region of Waterloo Public Health and Paramedic Services,RSV hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,751767,0.0
+Renfrew County and District Health Unit,COVID-19 deaths,2026-27,47,2026-11-22,2026-11-28,0,118815,0.0
+Renfrew County and District Health Unit,COVID-19 hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,118815,0.0
+Renfrew County and District Health Unit,COVID-19 hospital admissions,2026-27,47,2026-11-22,2026-11-28,2,118815,1.7
+Renfrew County and District Health Unit,COVID-19 hospital bed occupancy (due to infection),2026-27,47,2026-11-22,2026-11-28,1,118815,1.0
+Renfrew County and District Health Unit,COVID-19 hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,2,118815,1.8
+Renfrew County and District Health Unit,"Combined COVID-19, influenza, and RSV hospital bed occupancy (total)",2026-27,47,2026-11-22,2026-11-28,2,118815,2.0
+Renfrew County and District Health Unit,Influenza hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,118815,0.0
+Renfrew County and District Health Unit,Influenza hospital admissions,2026-27,47,2026-11-22,2026-11-28,0,118815,0.0
+Renfrew County and District Health Unit,Influenza hospital bed occupancy (due to infection),2026-27,47,2026-11-22,2026-11-28,0,118815,0.2
+Renfrew County and District Health Unit,Influenza hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,118815,0.2
+Renfrew County and District Health Unit,RSV hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,118815,0.0
+Renfrew County and District Health Unit,RSV hospital admissions,2026-27,47,2026-11-22,2026-11-28,0,118815,0.0
+Renfrew County and District Health Unit,RSV hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,118815,0.0
+Simcoe Muskoka District Health Unit,COVID-19 deaths,2026-27,47,2026-11-22,2026-11-28,0,712214,0.0
+Simcoe Muskoka District Health Unit,COVID-19 hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,712214,0.0
+Simcoe Muskoka District Health Unit,COVID-19 hospital admissions,2026-27,47,2026-11-22,2026-11-28,8,712214,1.1
+Simcoe Muskoka District Health Unit,COVID-19 hospital bed occupancy (due to infection),2026-27,47,2026-11-22,2026-11-28,2,712214,0.3
+Simcoe Muskoka District Health Unit,COVID-19 hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,15,712214,2.1
+Simcoe Muskoka District Health Unit,"Combined COVID-19, influenza, and RSV hospital bed occupancy (total)",2026-27,47,2026-11-22,2026-11-28,19,712214,2.7
+Simcoe Muskoka District Health Unit,Influenza hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,712214,0.0
+Simcoe Muskoka District Health Unit,Influenza hospital admissions,2026-27,47,2026-11-22,2026-11-28,3,712214,0.4
+Simcoe Muskoka District Health Unit,Influenza hospital bed occupancy (due to infection),2026-27,47,2026-11-22,2026-11-28,2,712214,0.2
+Simcoe Muskoka District Health Unit,Influenza hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,3,712214,0.5
+Simcoe Muskoka District Health Unit,RSV hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,712214,0.0
+Simcoe Muskoka District Health Unit,RSV hospital admissions,2026-27,47,2026-11-22,2026-11-28,2,712214,0.3
+Simcoe Muskoka District Health Unit,RSV hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,1,712214,0.1
+South East Public Health,COVID-19 deaths,2026-27,47,2026-11-22,2026-11-28,0,635666,0.0
+South East Public Health,COVID-19 hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,1,635666,0.2
+South East Public Health,COVID-19 hospital admissions,2026-27,47,2026-11-22,2026-11-28,15,635666,2.4
+South East Public Health,COVID-19 hospital bed occupancy (due to infection),2026-27,47,2026-11-22,2026-11-28,8,635666,1.2
+South East Public Health,COVID-19 hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,9,635666,1.3
+South East Public Health,"Combined COVID-19, influenza, and RSV hospital bed occupancy (total)",2026-27,47,2026-11-22,2026-11-28,12,635666,1.9
+South East Public Health,Influenza hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,1,635666,0.1
+South East Public Health,Influenza hospital admissions,2026-27,47,2026-11-22,2026-11-28,4,635666,0.6
+South East Public Health,Influenza hospital bed occupancy (due to infection),2026-27,47,2026-11-22,2026-11-28,2,635666,0.3
+South East Public Health,Influenza hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,3,635666,0.4
+South East Public Health,RSV hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,635666,0.0
+South East Public Health,RSV hospital admissions,2026-27,47,2026-11-22,2026-11-28,0,635666,0.0
+South East Public Health,RSV hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,1,635666,0.1
+Southwestern Public Health,COVID-19 deaths,2026-27,47,2026-11-22,2026-11-28,0,251168,0.0
+Southwestern Public Health,COVID-19 hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,251168,0.0
+Southwestern Public Health,COVID-19 hospital admissions,2026-27,47,2026-11-22,2026-11-28,2,251168,0.8
+Southwestern Public Health,COVID-19 hospital bed occupancy (due to infection),2026-27,47,2026-11-22,2026-11-28,0,251168,0.1
+Southwestern Public Health,COVID-19 hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,1,251168,0.5
+Southwestern Public Health,"Combined COVID-19, influenza, and RSV hospital bed occupancy (total)",2026-27,47,2026-11-22,2026-11-28,4,251168,1.6
+Southwestern Public Health,Influenza hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,251168,0.1
+Southwestern Public Health,Influenza hospital admissions,2026-27,47,2026-11-22,2026-11-28,4,251168,1.6
+Southwestern Public Health,Influenza hospital bed occupancy (due to infection),2026-27,47,2026-11-22,2026-11-28,2,251168,0.8
+Southwestern Public Health,Influenza hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,3,251168,1.1
+Southwestern Public Health,RSV hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,251168,0.0
+Southwestern Public Health,RSV hospital admissions,2026-27,47,2026-11-22,2026-11-28,0,251168,0.0
+Southwestern Public Health,RSV hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,251168,0.0
+Thunder Bay District Health Unit,COVID-19 deaths,2026-27,47,2026-11-22,2026-11-28,0,167041,0.0
+Thunder Bay District Health Unit,COVID-19 hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,167041,0.0
+Thunder Bay District Health Unit,COVID-19 hospital admissions,2026-27,47,2026-11-22,2026-11-28,5,167041,3.0
+Thunder Bay District Health Unit,COVID-19 hospital bed occupancy (due to infection),2026-27,47,2026-11-22,2026-11-28,2,167041,1.2
+Thunder Bay District Health Unit,COVID-19 hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,3,167041,2.0
+Thunder Bay District Health Unit,"Combined COVID-19, influenza, and RSV hospital bed occupancy (total)",2026-27,47,2026-11-22,2026-11-28,3,167041,2.0
+Thunder Bay District Health Unit,Influenza hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,1,167041,0.4
+Thunder Bay District Health Unit,Influenza hospital admissions,2026-27,47,2026-11-22,2026-11-28,0,167041,0.0
+Thunder Bay District Health Unit,Influenza hospital bed occupancy (due to infection),2026-27,47,2026-11-22,2026-11-28,0,167041,0.0
+Thunder Bay District Health Unit,Influenza hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,167041,0.0
+Thunder Bay District Health Unit,RSV hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,167041,0.0
+Thunder Bay District Health Unit,RSV hospital admissions,2026-27,47,2026-11-22,2026-11-28,0,167041,0.0
+Thunder Bay District Health Unit,RSV hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,167041,0.0
+Toronto Public Health,COVID-19 deaths,2026-27,47,2026-11-22,2026-11-28,1,3257758,0.0
+Toronto Public Health,COVID-19 hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,4,3257758,0.1
+Toronto Public Health,COVID-19 hospital admissions,2026-27,47,2026-11-22,2026-11-28,26,3257758,0.8
+Toronto Public Health,COVID-19 hospital bed occupancy (due to infection),2026-27,47,2026-11-22,2026-11-28,15,3257758,0.5
+Toronto Public Health,COVID-19 hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,59,3257758,1.8
+Toronto Public Health,"Combined COVID-19, influenza, and RSV hospital bed occupancy (total)",2026-27,47,2026-11-22,2026-11-28,126,3257758,3.9
+Toronto Public Health,Influenza hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,4,3257758,0.1
+Toronto Public Health,Influenza hospital admissions,2026-27,47,2026-11-22,2026-11-28,62,3257758,1.9
+Toronto Public Health,Influenza hospital bed occupancy (due to infection),2026-27,47,2026-11-22,2026-11-28,11,3257758,0.3
+Toronto Public Health,Influenza hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,61,3257758,1.9
+Toronto Public Health,RSV hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,1,3257758,0.0
+Toronto Public Health,RSV hospital admissions,2026-27,47,2026-11-22,2026-11-28,6,3257758,0.2
+Toronto Public Health,RSV hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,6,3257758,0.2
+Wellington-Dufferin-Guelph Public Health,COVID-19 deaths,2026-27,47,2026-11-22,2026-11-28,0,355513,0.0
+Wellington-Dufferin-Guelph Public Health,COVID-19 hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,1,355513,0.3
+Wellington-Dufferin-Guelph Public Health,COVID-19 hospital admissions,2026-27,47,2026-11-22,2026-11-28,1,355513,0.3
+Wellington-Dufferin-Guelph Public Health,COVID-19 hospital bed occupancy (due to infection),2026-27,47,2026-11-22,2026-11-28,1,355513,0.3
+Wellington-Dufferin-Guelph Public Health,COVID-19 hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,1,355513,0.4
+Wellington-Dufferin-Guelph Public Health,"Combined COVID-19, influenza, and RSV hospital bed occupancy (total)",2026-27,47,2026-11-22,2026-11-28,7,355513,1.8
+Wellington-Dufferin-Guelph Public Health,Influenza hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,355513,0.1
+Wellington-Dufferin-Guelph Public Health,Influenza hospital admissions,2026-27,47,2026-11-22,2026-11-28,5,355513,1.4
+Wellington-Dufferin-Guelph Public Health,Influenza hospital bed occupancy (due to infection),2026-27,47,2026-11-22,2026-11-28,5,355513,1.5
+Wellington-Dufferin-Guelph Public Health,Influenza hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,5,355513,1.5
+Wellington-Dufferin-Guelph Public Health,RSV hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,355513,0.0
+Wellington-Dufferin-Guelph Public Health,RSV hospital admissions,2026-27,47,2026-11-22,2026-11-28,0,355513,0.0
+Wellington-Dufferin-Guelph Public Health,RSV hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,355513,0.0
+Windsor-Essex County Health Unit,COVID-19 deaths,2026-27,47,2026-11-22,2026-11-28,0,503024,0.0
+Windsor-Essex County Health Unit,COVID-19 hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,503024,0.0
+Windsor-Essex County Health Unit,COVID-19 hospital admissions,2026-27,47,2026-11-22,2026-11-28,1,503024,0.2
+Windsor-Essex County Health Unit,COVID-19 hospital bed occupancy (due to infection),2026-27,47,2026-11-22,2026-11-28,1,503024,0.1
+Windsor-Essex County Health Unit,COVID-19 hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,1,503024,0.1
+Windsor-Essex County Health Unit,"Combined COVID-19, influenza, and RSV hospital bed occupancy (total)",2026-27,47,2026-11-22,2026-11-28,6,503024,1.2
+Windsor-Essex County Health Unit,Influenza hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,503024,0.0
+Windsor-Essex County Health Unit,Influenza hospital admissions,2026-27,47,2026-11-22,2026-11-28,13,503024,2.6
+Windsor-Essex County Health Unit,Influenza hospital bed occupancy (due to infection),2026-27,47,2026-11-22,2026-11-28,5,503024,1.0
+Windsor-Essex County Health Unit,Influenza hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,5,503024,1.0
+Windsor-Essex County Health Unit,RSV hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,503024,0.0
+Windsor-Essex County Health Unit,RSV hospital admissions,2026-27,47,2026-11-22,2026-11-28,1,503024,0.2
+Windsor-Essex County Health Unit,RSV hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,503024,0.1
+York Region Public Health,COVID-19 deaths,2026-27,47,2026-11-22,2026-11-28,0,1304743,0.0
+York Region Public Health,COVID-19 hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,1304743,0.0
+York Region Public Health,COVID-19 hospital admissions,2026-27,47,2026-11-22,2026-11-28,4,1304743,0.3
+York Region Public Health,COVID-19 hospital bed occupancy (due to infection),2026-27,47,2026-11-22,2026-11-28,3,1304743,0.2
+York Region Public Health,COVID-19 hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,6,1304743,0.5
+York Region Public Health,"Combined COVID-19, influenza, and RSV hospital bed occupancy (total)",2026-27,47,2026-11-22,2026-11-28,30,1304743,2.3
+York Region Public Health,Influenza hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,1304743,0.0
+York Region Public Health,Influenza hospital admissions,2026-27,47,2026-11-22,2026-11-28,31,1304743,2.4
+York Region Public Health,Influenza hospital bed occupancy (due to infection),2026-27,47,2026-11-22,2026-11-28,15,1304743,1.1
+York Region Public Health,Influenza hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,22,1304743,1.7
+York Region Public Health,RSV hospital ICU bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,0,1304743,0.0
+York Region Public Health,RSV hospital admissions,2026-27,47,2026-11-22,2026-11-28,3,1304743,0.2
+York Region Public Health,RSV hospital bed occupancy (total),2026-27,47,2026-11-22,2026-11-28,2,1304743,0.1
 Algoma Public Health,COVID-19 deaths,2026-27,46,2026-11-15,2026-11-21,0,130061,0.0
 Algoma Public Health,COVID-19 hospital ICU bed occupancy (total),2026-27,46,2026-11-15,2026-11-21,0,130061,0.0
 Algoma Public Health,COVID-19 hospital admissions,2026-27,46,2026-11-15,2026-11-21,0,130061,0.0
@@ -144,17 +534,17 @@ Lambton Public Health,RSV hospital admissions,2026-27,46,2026-11-15,2026-11-21,0
 Lambton Public Health,RSV hospital bed occupancy (total),2026-27,46,2026-11-15,2026-11-21,0,147877,0.0
 Middlesex-London Health Unit,COVID-19 deaths,2026-27,46,2026-11-15,2026-11-21,0,617349,0.0
 Middlesex-London Health Unit,COVID-19 hospital ICU bed occupancy (total),2026-27,46,2026-11-15,2026-11-21,0,617349,0.0
-Middlesex-London Health Unit,COVID-19 hospital admissions,2026-27,46,2026-11-15,2026-11-21,4,617349,0.6
+Middlesex-London Health Unit,COVID-19 hospital admissions,2026-27,46,2026-11-15,2026-11-21,5,617349,0.8
 Middlesex-London Health Unit,COVID-19 hospital bed occupancy (due to infection),2026-27,46,2026-11-15,2026-11-21,1,617349,0.2
-Middlesex-London Health Unit,COVID-19 hospital bed occupancy (total),2026-27,46,2026-11-15,2026-11-21,2,617349,0.3
-Middlesex-London Health Unit,"Combined COVID-19, influenza, and RSV hospital bed occupancy (total)",2026-27,46,2026-11-15,2026-11-21,8,617349,1.3
+Middlesex-London Health Unit,COVID-19 hospital bed occupancy (total),2026-27,46,2026-11-15,2026-11-21,5,617349,0.7
+Middlesex-London Health Unit,"Combined COVID-19, influenza, and RSV hospital bed occupancy (total)",2026-27,46,2026-11-15,2026-11-21,15,617349,2.5
 Middlesex-London Health Unit,Influenza hospital ICU bed occupancy (total),2026-27,46,2026-11-15,2026-11-21,0,617349,0.0
-Middlesex-London Health Unit,Influenza hospital admissions,2026-27,46,2026-11-15,2026-11-21,5,617349,0.8
-Middlesex-London Health Unit,Influenza hospital bed occupancy (due to infection),2026-27,46,2026-11-15,2026-11-21,3,617349,0.4
-Middlesex-London Health Unit,Influenza hospital bed occupancy (total),2026-27,46,2026-11-15,2026-11-21,5,617349,0.9
+Middlesex-London Health Unit,Influenza hospital admissions,2026-27,46,2026-11-15,2026-11-21,6,617349,1.0
+Middlesex-London Health Unit,Influenza hospital bed occupancy (due to infection),2026-27,46,2026-11-15,2026-11-21,5,617349,0.7
+Middlesex-London Health Unit,Influenza hospital bed occupancy (total),2026-27,46,2026-11-15,2026-11-21,10,617349,1.6
 Middlesex-London Health Unit,RSV hospital ICU bed occupancy (total),2026-27,46,2026-11-15,2026-11-21,0,617349,0.0
 Middlesex-London Health Unit,RSV hospital admissions,2026-27,46,2026-11-15,2026-11-21,0,617349,0.0
-Middlesex-London Health Unit,RSV hospital bed occupancy (total),2026-27,46,2026-11-15,2026-11-21,0,617349,0.1
+Middlesex-London Health Unit,RSV hospital bed occupancy (total),2026-27,46,2026-11-15,2026-11-21,1,617349,0.1
 Niagara Region Public Health,COVID-19 deaths,2026-27,46,2026-11-15,2026-11-21,0,562240,0.0
 Niagara Region Public Health,COVID-19 hospital ICU bed occupancy (total),2026-27,46,2026-11-15,2026-11-21,1,562240,0.3
 Niagara Region Public Health,COVID-19 hospital admissions,2026-27,46,2026-11-15,2026-11-21,3,562240,0.5
@@ -209,17 +599,17 @@ Northwestern Health Unit,RSV hospital admissions,2026-27,46,2026-11-15,2026-11-2
 Northwestern Health Unit,RSV hospital bed occupancy (total),2026-27,46,2026-11-15,2026-11-21,0,84156,0.0
 Ontario,COVID-19 deaths,2026-27,46,2026-11-15,2026-11-21,2,16570500,0.0
 Ontario,COVID-19 hospital ICU bed occupancy (total),2026-27,46,2026-11-15,2026-11-21,9,16570500,0.1
-Ontario,COVID-19 hospital admissions,2026-27,46,2026-11-15,2026-11-21,122,16570500,0.7
+Ontario,COVID-19 hospital admissions,2026-27,46,2026-11-15,2026-11-21,123,16570500,0.7
 Ontario,COVID-19 hospital bed occupancy (due to infection),2026-27,46,2026-11-15,2026-11-21,46,16570500,0.3
-Ontario,COVID-19 hospital bed occupancy (total),2026-27,46,2026-11-15,2026-11-21,190,16570500,1.1
-Ontario,"Combined COVID-19, influenza, and RSV hospital bed occupancy (total)",2026-27,46,2026-11-15,2026-11-21,369,16570500,2.2
+Ontario,COVID-19 hospital bed occupancy (total),2026-27,46,2026-11-15,2026-11-21,193,16570500,1.2
+Ontario,"Combined COVID-19, influenza, and RSV hospital bed occupancy (total)",2026-27,46,2026-11-15,2026-11-21,378,16570500,2.3
 Ontario,Influenza hospital ICU bed occupancy (total),2026-27,46,2026-11-15,2026-11-21,18,16570500,0.1
-Ontario,Influenza hospital admissions,2026-27,46,2026-11-15,2026-11-21,160,16570500,1.0
-Ontario,Influenza hospital bed occupancy (due to infection),2026-27,46,2026-11-15,2026-11-21,77,16570500,0.5
-Ontario,Influenza hospital bed occupancy (total),2026-27,46,2026-11-15,2026-11-21,171,16570500,1.0
+Ontario,Influenza hospital admissions,2026-27,46,2026-11-15,2026-11-21,163,16570500,1.0
+Ontario,Influenza hospital bed occupancy (due to infection),2026-27,46,2026-11-15,2026-11-21,80,16570500,0.5
+Ontario,Influenza hospital bed occupancy (total),2026-27,46,2026-11-15,2026-11-21,177,16570500,1.1
 Ontario,RSV hospital ICU bed occupancy (total),2026-27,46,2026-11-15,2026-11-21,1,16570500,0.0
 Ontario,RSV hospital admissions,2026-27,46,2026-11-15,2026-11-21,10,16570500,0.1
-Ontario,RSV hospital bed occupancy (total),2026-27,46,2026-11-15,2026-11-21,7,16570500,0.0
+Ontario,RSV hospital bed occupancy (total),2026-27,46,2026-11-15,2026-11-21,8,16570500,0.0
 Ottawa Public Health,COVID-19 deaths,2026-27,46,2026-11-15,2026-11-21,0,1196705,0.0
 Ottawa Public Health,COVID-19 hospital ICU bed occupancy (total),2026-27,46,2026-11-15,2026-11-21,2,1196705,0.2
 Ottawa Public Health,COVID-19 hospital admissions,2026-27,46,2026-11-15,2026-11-21,12,1196705,1.0
@@ -275,9 +665,9 @@ Region of Waterloo Public Health and Paramedic Services,RSV hospital bed occupan
 Renfrew County and District Health Unit,COVID-19 deaths,2026-27,46,2026-11-15,2026-11-21,0,118815,0.0
 Renfrew County and District Health Unit,COVID-19 hospital ICU bed occupancy (total),2026-27,46,2026-11-15,2026-11-21,0,118815,0.0
 Renfrew County and District Health Unit,COVID-19 hospital admissions,2026-27,46,2026-11-15,2026-11-21,3,118815,2.5
-Renfrew County and District Health Unit,COVID-19 hospital bed occupancy (due to infection),2026-27,46,2026-11-15,2026-11-21,2,118815,1.9
-Renfrew County and District Health Unit,COVID-19 hospital bed occupancy (total),2026-27,46,2026-11-15,2026-11-21,4,118815,3.0
-Renfrew County and District Health Unit,"Combined COVID-19, influenza, and RSV hospital bed occupancy (total)",2026-27,46,2026-11-15,2026-11-21,4,118815,3.0
+Renfrew County and District Health Unit,COVID-19 hospital bed occupancy (due to infection),2026-27,46,2026-11-15,2026-11-21,2,118815,2.0
+Renfrew County and District Health Unit,COVID-19 hospital bed occupancy (total),2026-27,46,2026-11-15,2026-11-21,4,118815,3.2
+Renfrew County and District Health Unit,"Combined COVID-19, influenza, and RSV hospital bed occupancy (total)",2026-27,46,2026-11-15,2026-11-21,4,118815,3.2
 Renfrew County and District Health Unit,Influenza hospital ICU bed occupancy (total),2026-27,46,2026-11-15,2026-11-21,0,118815,0.0
 Renfrew County and District Health Unit,Influenza hospital admissions,2026-27,46,2026-11-15,2026-11-21,0,118815,0.0
 Renfrew County and District Health Unit,Influenza hospital bed occupancy (due to infection),2026-27,46,2026-11-15,2026-11-21,0,118815,0.0
@@ -342,24 +732,24 @@ Toronto Public Health,COVID-19 hospital ICU bed occupancy (total),2026-27,46,202
 Toronto Public Health,COVID-19 hospital admissions,2026-27,46,2026-11-15,2026-11-21,20,3257758,0.6
 Toronto Public Health,COVID-19 hospital bed occupancy (due to infection),2026-27,46,2026-11-15,2026-11-21,11,3257758,0.3
 Toronto Public Health,COVID-19 hospital bed occupancy (total),2026-27,46,2026-11-15,2026-11-21,50,3257758,1.5
-Toronto Public Health,"Combined COVID-19, influenza, and RSV hospital bed occupancy (total)",2026-27,46,2026-11-15,2026-11-21,103,3257758,3.2
+Toronto Public Health,"Combined COVID-19, influenza, and RSV hospital bed occupancy (total)",2026-27,46,2026-11-15,2026-11-21,104,3257758,3.2
 Toronto Public Health,Influenza hospital ICU bed occupancy (total),2026-27,46,2026-11-15,2026-11-21,6,3257758,0.2
 Toronto Public Health,Influenza hospital admissions,2026-27,46,2026-11-15,2026-11-21,35,3257758,1.1
 Toronto Public Health,Influenza hospital bed occupancy (due to infection),2026-27,46,2026-11-15,2026-11-21,13,3257758,0.4
-Toronto Public Health,Influenza hospital bed occupancy (total),2026-27,46,2026-11-15,2026-11-21,52,3257758,1.6
+Toronto Public Health,Influenza hospital bed occupancy (total),2026-27,46,2026-11-15,2026-11-21,53,3257758,1.6
 Toronto Public Health,RSV hospital ICU bed occupancy (total),2026-27,46,2026-11-15,2026-11-21,0,3257758,0.0
 Toronto Public Health,RSV hospital admissions,2026-27,46,2026-11-15,2026-11-21,4,3257758,0.1
-Toronto Public Health,RSV hospital bed occupancy (total),2026-27,46,2026-11-15,2026-11-21,1,3257758,0.0
+Toronto Public Health,RSV hospital bed occupancy (total),2026-27,46,2026-11-15,2026-11-21,2,3257758,0.0
 Wellington-Dufferin-Guelph Public Health,COVID-19 deaths,2026-27,46,2026-11-15,2026-11-21,0,355513,0.0
 Wellington-Dufferin-Guelph Public Health,COVID-19 hospital ICU bed occupancy (total),2026-27,46,2026-11-15,2026-11-21,1,355513,0.3
 Wellington-Dufferin-Guelph Public Health,COVID-19 hospital admissions,2026-27,46,2026-11-15,2026-11-21,0,355513,0.0
 Wellington-Dufferin-Guelph Public Health,COVID-19 hospital bed occupancy (due to infection),2026-27,46,2026-11-15,2026-11-21,1,355513,0.2
 Wellington-Dufferin-Guelph Public Health,COVID-19 hospital bed occupancy (total),2026-27,46,2026-11-15,2026-11-21,1,355513,0.3
-Wellington-Dufferin-Guelph Public Health,"Combined COVID-19, influenza, and RSV hospital bed occupancy (total)",2026-27,46,2026-11-15,2026-11-21,5,355513,1.3
+Wellington-Dufferin-Guelph Public Health,"Combined COVID-19, influenza, and RSV hospital bed occupancy (total)",2026-27,46,2026-11-15,2026-11-21,5,355513,1.5
 Wellington-Dufferin-Guelph Public Health,Influenza hospital ICU bed occupancy (total),2026-27,46,2026-11-15,2026-11-21,0,355513,0.0
-Wellington-Dufferin-Guelph Public Health,Influenza hospital admissions,2026-27,46,2026-11-15,2026-11-21,6,355513,1.7
-Wellington-Dufferin-Guelph Public Health,Influenza hospital bed occupancy (due to infection),2026-27,46,2026-11-15,2026-11-21,4,355513,1.0
-Wellington-Dufferin-Guelph Public Health,Influenza hospital bed occupancy (total),2026-27,46,2026-11-15,2026-11-21,4,355513,1.0
+Wellington-Dufferin-Guelph Public Health,Influenza hospital admissions,2026-27,46,2026-11-15,2026-11-21,8,355513,2.3
+Wellington-Dufferin-Guelph Public Health,Influenza hospital bed occupancy (due to infection),2026-27,46,2026-11-15,2026-11-21,4,355513,1.2
+Wellington-Dufferin-Guelph Public Health,Influenza hospital bed occupancy (total),2026-27,46,2026-11-15,2026-11-21,4,355513,1.2
 Wellington-Dufferin-Guelph Public Health,RSV hospital ICU bed occupancy (total),2026-27,46,2026-11-15,2026-11-21,0,355513,0.0
 Wellington-Dufferin-Guelph Public Health,RSV hospital admissions,2026-27,46,2026-11-15,2026-11-21,0,355513,0.0
 Wellington-Dufferin-Guelph Public Health,RSV hospital bed occupancy (total),2026-27,46,2026-11-15,2026-11-21,0,355513,0.0
@@ -535,15 +925,15 @@ Lambton Public Health,RSV hospital bed occupancy (total),2026-27,45,2026-11-08,2
 Middlesex-London Health Unit,COVID-19 deaths,2026-27,45,2026-11-08,2026-11-14,0,617349,0.0
 Middlesex-London Health Unit,COVID-19 hospital ICU bed occupancy (total),2026-27,45,2026-11-08,2026-11-14,0,617349,0.0
 Middlesex-London Health Unit,COVID-19 hospital admissions,2026-27,45,2026-11-08,2026-11-14,0,617349,0.0
-Middlesex-London Health Unit,COVID-19 hospital bed occupancy (due to infection),2026-27,45,2026-11-08,2026-11-14,1,617349,0.2
-Middlesex-London Health Unit,COVID-19 hospital bed occupancy (total),2026-27,45,2026-11-08,2026-11-14,2,617349,0.3
-Middlesex-London Health Unit,"Combined COVID-19, influenza, and RSV hospital bed occupancy (total)",2026-27,45,2026-11-08,2026-11-14,5,617349,0.8
+Middlesex-London Health Unit,COVID-19 hospital bed occupancy (due to infection),2026-27,45,2026-11-08,2026-11-14,2,617349,0.3
+Middlesex-London Health Unit,COVID-19 hospital bed occupancy (total),2026-27,45,2026-11-08,2026-11-14,3,617349,0.5
+Middlesex-London Health Unit,"Combined COVID-19, influenza, and RSV hospital bed occupancy (total)",2026-27,45,2026-11-08,2026-11-14,8,617349,1.2
 Middlesex-London Health Unit,Influenza hospital ICU bed occupancy (total),2026-27,45,2026-11-08,2026-11-14,0,617349,0.0
-Middlesex-London Health Unit,Influenza hospital admissions,2026-27,45,2026-11-08,2026-11-14,2,617349,0.3
-Middlesex-London Health Unit,Influenza hospital bed occupancy (due to infection),2026-27,45,2026-11-08,2026-11-14,1,617349,0.2
-Middlesex-London Health Unit,Influenza hospital bed occupancy (total),2026-27,45,2026-11-08,2026-11-14,3,617349,0.5
+Middlesex-London Health Unit,Influenza hospital admissions,2026-27,45,2026-11-08,2026-11-14,3,617349,0.5
+Middlesex-London Health Unit,Influenza hospital bed occupancy (due to infection),2026-27,45,2026-11-08,2026-11-14,3,617349,0.4
+Middlesex-London Health Unit,Influenza hospital bed occupancy (total),2026-27,45,2026-11-08,2026-11-14,4,617349,0.7
 Middlesex-London Health Unit,RSV hospital ICU bed occupancy (total),2026-27,45,2026-11-08,2026-11-14,0,617349,0.0
-Middlesex-London Health Unit,RSV hospital admissions,2026-27,45,2026-11-08,2026-11-14,0,617349,0.0
+Middlesex-London Health Unit,RSV hospital admissions,2026-27,45,2026-11-08,2026-11-14,1,617349,0.2
 Middlesex-London Health Unit,RSV hospital bed occupancy (total),2026-27,45,2026-11-08,2026-11-14,0,617349,0.0
 Niagara Region Public Health,COVID-19 deaths,2026-27,45,2026-11-08,2026-11-14,0,562240,0.0
 Niagara Region Public Health,COVID-19 hospital ICU bed occupancy (total),2026-27,45,2026-11-08,2026-11-14,1,562240,0.1
@@ -601,15 +991,15 @@ Ontario,COVID-19 deaths,2026-27,45,2026-11-08,2026-11-14,2,16570500,0.0
 Ontario,COVID-19 hospital ICU bed occupancy (total),2026-27,45,2026-11-08,2026-11-14,7,16570500,0.0
 Ontario,COVID-19 hospital admissions,2026-27,45,2026-11-08,2026-11-14,104,16570500,0.6
 Ontario,COVID-19 hospital bed occupancy (due to infection),2026-27,45,2026-11-08,2026-11-14,44,16570500,0.3
-Ontario,COVID-19 hospital bed occupancy (total),2026-27,45,2026-11-08,2026-11-14,172,16570500,1.0
-Ontario,"Combined COVID-19, influenza, and RSV hospital bed occupancy (total)",2026-27,45,2026-11-08,2026-11-14,352,16570500,2.1
+Ontario,COVID-19 hospital bed occupancy (total),2026-27,45,2026-11-08,2026-11-14,173,16570500,1.0
+Ontario,"Combined COVID-19, influenza, and RSV hospital bed occupancy (total)",2026-27,45,2026-11-08,2026-11-14,355,16570500,2.1
 Ontario,Influenza hospital ICU bed occupancy (total),2026-27,45,2026-11-08,2026-11-14,16,16570500,0.1
-Ontario,Influenza hospital admissions,2026-27,45,2026-11-08,2026-11-14,139,16570500,0.8
-Ontario,Influenza hospital bed occupancy (due to infection),2026-27,45,2026-11-08,2026-11-14,73,16570500,0.4
-Ontario,Influenza hospital bed occupancy (total),2026-27,45,2026-11-08,2026-11-14,169,16570500,1.0
+Ontario,Influenza hospital admissions,2026-27,45,2026-11-08,2026-11-14,140,16570500,0.8
+Ontario,Influenza hospital bed occupancy (due to infection),2026-27,45,2026-11-08,2026-11-14,75,16570500,0.5
+Ontario,Influenza hospital bed occupancy (total),2026-27,45,2026-11-08,2026-11-14,171,16570500,1.0
 Ontario,RSV hospital ICU bed occupancy (total),2026-27,45,2026-11-08,2026-11-14,1,16570500,0.0
-Ontario,RSV hospital admissions,2026-27,45,2026-11-08,2026-11-14,15,16570500,0.1
-Ontario,RSV hospital bed occupancy (total),2026-27,45,2026-11-08,2026-11-14,11,16570500,0.1
+Ontario,RSV hospital admissions,2026-27,45,2026-11-08,2026-11-14,16,16570500,0.1
+Ontario,RSV hospital bed occupancy (total),2026-27,45,2026-11-08,2026-11-14,12,16570500,0.1
 Ottawa Public Health,COVID-19 deaths,2026-27,45,2026-11-08,2026-11-14,0,1196705,0.0
 Ottawa Public Health,COVID-19 hospital ICU bed occupancy (total),2026-27,45,2026-11-08,2026-11-14,1,1196705,0.1
 Ottawa Public Health,COVID-19 hospital admissions,2026-27,45,2026-11-08,2026-11-14,9,1196705,0.8
@@ -691,12 +1081,12 @@ Simcoe Muskoka District Health Unit,RSV hospital bed occupancy (total),2026-27,4
 South East Public Health,COVID-19 deaths,2026-27,45,2026-11-08,2026-11-14,1,635666,0.2
 South East Public Health,COVID-19 hospital ICU bed occupancy (total),2026-27,45,2026-11-08,2026-11-14,1,635666,0.2
 South East Public Health,COVID-19 hospital admissions,2026-27,45,2026-11-08,2026-11-14,5,635666,0.8
-South East Public Health,COVID-19 hospital bed occupancy (due to infection),2026-27,45,2026-11-08,2026-11-14,5,635666,0.9
-South East Public Health,COVID-19 hospital bed occupancy (total),2026-27,45,2026-11-08,2026-11-14,7,635666,1.2
-South East Public Health,"Combined COVID-19, influenza, and RSV hospital bed occupancy (total)",2026-27,45,2026-11-08,2026-11-14,20,635666,3.2
+South East Public Health,COVID-19 hospital bed occupancy (due to infection),2026-27,45,2026-11-08,2026-11-14,6,635666,0.9
+South East Public Health,COVID-19 hospital bed occupancy (total),2026-27,45,2026-11-08,2026-11-14,8,635666,1.2
+South East Public Health,"Combined COVID-19, influenza, and RSV hospital bed occupancy (total)",2026-27,45,2026-11-08,2026-11-14,21,635666,3.3
 South East Public Health,Influenza hospital ICU bed occupancy (total),2026-27,45,2026-11-08,2026-11-14,1,635666,0.2
 South East Public Health,Influenza hospital admissions,2026-27,45,2026-11-08,2026-11-14,3,635666,0.5
-South East Public Health,Influenza hospital bed occupancy (due to infection),2026-27,45,2026-11-08,2026-11-14,4,635666,0.6
+South East Public Health,Influenza hospital bed occupancy (due to infection),2026-27,45,2026-11-08,2026-11-14,4,635666,0.7
 South East Public Health,Influenza hospital bed occupancy (total),2026-27,45,2026-11-08,2026-11-14,13,635666,2.0
 South East Public Health,RSV hospital ICU bed occupancy (total),2026-27,45,2026-11-08,2026-11-14,0,635666,0.0
 South East Public Health,RSV hospital admissions,2026-27,45,2026-11-08,2026-11-14,0,635666,0.0
@@ -9827,7 +10217,7 @@ Grand Erie Public Health,Influenza hospital bed occupancy (total),2025-26,21,202
 Grand Erie Public Health,RSV hospital ICU bed occupancy (total),2025-26,21,2026-05-24,2026-05-30,0,310121,0.0
 Grand Erie Public Health,RSV hospital admissions,2025-26,21,2026-05-24,2026-05-30,0,310121,0.0
 Grand Erie Public Health,RSV hospital bed occupancy (total),2025-26,21,2026-05-24,2026-05-30,0,310121,0.0
-Grey Bruce Public Health,COVID-19 deaths,2025-26,21,2026-05-24,2026-05-30,0,195318,0.0
+Grey Bruce Public Health,COVID-19 deaths,2025-26,21,2026-05-24,2026-05-30,1,195318,0.5
 Grey Bruce Public Health,COVID-19 hospital ICU bed occupancy (total),2025-26,21,2026-05-24,2026-05-30,0,195318,0.0
 Grey Bruce Public Health,COVID-19 hospital admissions,2025-26,21,2026-05-24,2026-05-30,1,195318,0.5
 Grey Bruce Public Health,COVID-19 hospital bed occupancy (due to infection),2025-26,21,2026-05-24,2026-05-30,0,195318,0.1
@@ -9957,7 +10347,7 @@ Northwestern Health Unit,Influenza hospital bed occupancy (total),2025-26,21,202
 Northwestern Health Unit,RSV hospital ICU bed occupancy (total),2025-26,21,2026-05-24,2026-05-30,0,83791,0.0
 Northwestern Health Unit,RSV hospital admissions,2025-26,21,2026-05-24,2026-05-30,0,83791,0.0
 Northwestern Health Unit,RSV hospital bed occupancy (total),2025-26,21,2026-05-24,2026-05-30,0,83791,0.0
-Ontario,COVID-19 deaths,2025-26,21,2026-05-24,2026-05-30,0,16258260,0.0
+Ontario,COVID-19 deaths,2025-26,21,2026-05-24,2026-05-30,1,16258260,0.0
 Ontario,COVID-19 hospital ICU bed occupancy (total),2025-26,21,2026-05-24,2026-05-30,3,16258260,0.0
 Ontario,COVID-19 hospital admissions,2025-26,21,2026-05-24,2026-05-30,17,16258260,0.1
 Ontario,COVID-19 hospital bed occupancy (due to infection),2025-26,21,2026-05-24,2026-05-30,9,16258260,0.1
